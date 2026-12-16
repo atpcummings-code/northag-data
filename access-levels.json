@@ -1,0 +1,18 @@
+{ "accessLevels": ["registered", "subscribed"], 
+  "armies": [ 
+    { "id": "uk-northag", "name": "BAOR Armoured Battlegroup - United Kingdom", "access": "registered" }, 
+    { "id": "su-northag", "name": "Soviet Armoured Battlegroup - Soviet", "access": "subscribed" }, 
+    { "id": "wp-lwp-centag", "name": "Warsaw Pact Armoured Battlegroup - Poland", "access": "subscribed" }, 
+    { "id": "wp-nva-centag", "name": "Warsaw Pact Armoured Battlegroup - East German", "access": "subscribed" }, 
+    { "id": "wp-csla-centag", "name": "Warsaw Pact Armoured Battlegroup - Czechoslovakia", "access": "subscribed" }, 
+    { "id": "wp-su-naval-centag", "name": "Soviet Naval Infantry Battlegroup - Soviet", "access": "subscribed" }, 
+    { "id": "wp-su-airborne-centag", "name": "Soviet Airborne Brigade Battlegroup - Soviet", "access": "subscribed" }, 
+    { "id": "usareur-centag", "name": "USAREUR Armored Battlegroup - USA", "access": "subscribed" }, 
+    { "id": "bundeswehr-centag", "name": "Bundeswehr Panzer Battlegroup - West German", "access": "subscribed" }, 
+    { "id": "royal-dutch-centag", "name": "Royal Dutch Army Armoured Battlegroup - Netherlands", "access": "subscribed" }, 
+    { "id": "canadian-centag", "name": "Canadian Army Armoured Battlegroup - Canadian", "access": "subscribed" }, 
+    { "id": "danish-centag", "name": "Danish Armoured Battlegroup - Denmark", "access": "subscribed" }, 
+    { "id": "french-centag", "name": "French Armoured Battlegroup - France", "access": "subscribed" }, 
+    { "id": "sweden-centag", "name": "Swedish Armoured Battlegroup - Sweden", "access": "subscribed" } 
+  ]
+} 
