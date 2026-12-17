@@ -95,7 +95,7 @@
           
           "composition": 
           [ 
-           {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-nva-centag-zsu-23-4-shilka"}
+          {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-nva-centag-sa-9-gaskin" }
           ]
 }
 ]
