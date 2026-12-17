@@ -76,11 +76,7 @@
       "br": 2,
       "morale": "C",
       "unitComposition": [
-        {
-          "qty": 1,
-          "name": "SA-9 Gaskin launcher",
-          "equipmentId": "wp-nva-centag-sa-9-gaskin"
-        },
+        
         {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-nva-centag-zsu-23-4-shilka"}
       ],
       "specialRules": [
