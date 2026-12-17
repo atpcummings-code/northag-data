@@ -5,6 +5,2485 @@
   "group": "CENTAG",
   "year": "1983",
   "colour": "#3F5C34",
+ "units": [
+  {
+      "id": "su-northag-fsu-tank-recce-patrol",
+      "name": "Tank Recce Patrol", 
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 52,
+      "br": 4,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 2,
+          "name": "T-64A",
+          "equipmentId": "su-northag-t-64a"
+        }
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ],
+  "optionGroupLimits": [
+{ "groupName": "Upgrade to:", "options": ["su-northag-fsu-tank-recce-patrol-1", "su-northag-fsu-tank-recce-patrol-2", "su-northag-fsu-tank-recce-patrol-3"], "min": 0, "max": 1 }  
+
+],
+  "options": [
+{
+          "id": "su-northag-fsu-tank-recce-patrol-1",
+          "name": "T-64B",
+          "points": 18,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "T-64B","equipmentId": "su-northag-t-64b"}
+          ]
+},
+{
+          "id": "su-northag-fsu-tank-recce-patrol-2",
+          "name": "T-80",
+          "points": 6,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "T-80","equipmentId": "su-northag-t-80"}
+          ]
+},
+{
+          "id": "su-northag-fsu-tank-recce-patrol-3",
+          "name": "T-80B",
+          "points": 30,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "T-80B","equipmentId": "su-northag-t-80b"}
+          ]
+}
+
+]
+    },  
+  {
+      "id": "su-northag-fsu-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 22,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 1,
+          "name": "SA-9 Gaskin launcher",
+          "equipmentId": "su-northag-sa-9-gaskin"
+        },
+        {
+          "qty": 1,
+          "name": "ZSU-23-4 Shilka",
+          "equipmentId": "su-northag-zsu-23-4-shilka"
+        }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+       "optionGroupLimits": [
+{ "options": ["su-northag-fsu-air-defence-battery-1", "su-northag-fsu-air-defence-battery-2"], "min": 0, "max": 1 } 
+
+],  
+    "options": [
+{
+          "id": "su-northag-fsu-air-defence-battery-1",
+          "name": "Replace both SA-9 and ZSU-23-4 with two SA-8 Gecko",
+          "points": 6,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "SA-8 Gecko","equipmentId": "su-northag-sa-8-gecko"}
+          ]
+},
+{
+          "id": "su-northag-fsu-air-defence-battery-2",
+          "name": "Replace SA-9 with SA-13 Gopher",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "SA-13 Gopher","equipmentId": "su-northag-sa-13-gopher", "mode": "modify", "replaces": "SA-9 Gaskin launcher"}
+          ]
+}
+
+]
+    },
+    {
+      "id": "su-northag-fsu-dismounted-motor-rifle-platoon",
+      "name": "Dismounted Motor Rifle Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 30,
+      "br": 6,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "Infantry Fire Teams in foxholes",
+          "equipmentId": "su-northag-infantry-fire-team" 
+        },
+        {
+          "qty": 3,
+          "name": "Infantry Anti-Tank Teams in foxholes",
+          "equipmentId": "su-northag-infantry-anti-tank-team" 
+        }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+            
+      "options": []
+    },
+   {
+      "id": "su-northag-fsu-forward-observation-officer",
+      "name": "Forward Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "su-northag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+        {
+          "id": "su-northag-fsu-forward-observation-officer-1",
+          "name": "Upgrade to Artillery Spotter",
+          "points": 5,
+          "br": 0,
+          "specialRules": { "mode": "modify", "replaces": "Mortar Spotter", "rules": ["Artillery Spotter"] }      
+        }
+      ]
+    },
+{
+      "id": "su-northag-fsu-sniper-hideout",
+      "name": "Sniper-Hideout",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "su-northag-infantry-sniper-team"}
+      ],
+      "specialRules": [
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+         {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "su-northag-fsu-armoured-car-patrol",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 24,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-2","equipmentId": "su-northag-brdm-2" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ]
+},
+  {
+      "id": "su-northag-fsu-brm-1-patrol",
+      "name": "BRM-1 Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 22,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "su-northag-infantry-anti-tank-team" },
+        {"qty": 1, "name": "BRM-1","equipmentId": "su-northag-brm-1" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Ground Surveillance Radar"}
+      ]
+},
+{
+      "id": "su-northag-fsu-spetnatz-long-range-patrol",
+      "name": "Spetnatz Long Range Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 20,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Fire Teams","equipmentId": "su-northag-infantry-fire-team" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"},
+        {"name": "Behind Enemy Lines"}
+      ],
+  "optionGroupLimits": [
+{ "groupName": "Choose vehicle", "options": ["su-northag-fsu-spetnatz-long-range-patrol-1", "su-northag-fsu-spetnatz-long-range-patrol-2"], "min": 0, "max": 1 } 
+],    
+  "options": [
+        {
+          "id": "su-northag-fsu-spetnatz-long-range-patrol-1",
+          "name": "Rides in Land Rover",
+          "points": 0,
+          "br": 0,
+          "composition": 
+          [ 
+          {"qty": 1, "name": "Land Rover","equipmentId": "su-northag-land-rover", "mode": "append"}
+          ]
+        },
+      {
+          "id": "su-northag-fsu-spetnatz-long-range-patrol-2",
+          "name": "Rides in IuAZ-967",
+          "points": 0,
+          "br": 0,
+          "composition": 
+          [ 
+            {"qty": 1, "name": "IuAZ-967","equipmentId": "su-northag-iuaz-967", "mode": "append"}
+          ]
+          
+}
+      ]
+},
+{
+      "id": "su-northag-fsu-armoured-reconnaissance-patrol",
+      "name": "Armoured Reconnaissance Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 18,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "su-northag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "su-northag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ], 
+      "optionGroupLimits": [
+{ "groupName": "Choose Infantry Teams transport:","options": ["su-northag-fsu-armoured-reconnaissance-patrol-1", "su-northag-fsu-armoured-reconnaissance-patrol-2","su-northag-fsu-armoured-reconnaissance-patrol-3","su-northag-fsu-armoured-reconnaissance-patrol-4"], "min": 0, "max": 1 } 
+],  
+  "options": [
+{
+          "id": "su-northag-fsu-armoured-reconnaissance-patrol-1",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "BTR-60","equipmentId": "su-northag-btr-60", "mode": "append"}
+          ]
+},
+{
+          "id": "su-northag-fsu-armoured-reconnaissance-patrol-2",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "BTR-70","equipmentId": "su-northag-btr-70", "mode": "append"}
+          ]
+},
+    {
+          "id": "su-northag-fsu-armoured-reconnaissance-patrol-3",
+          "name": "BMP-1",
+          "points": 9,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "BMP-1","equipmentId": "su-northag-bmp-1", "mode": "append"}
+          ]
+},
+    {
+          "id": "su-northag-fsu-armoured-reconnaissance-patrol-4",
+          "name": "BMP-2",
+          "points": 13,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "BMP-2","equipmentId": "su-northag-bmp-2", "mode": "append"}
+          ]
+}
+]
+},
+{
+      "id": "su-northag-fsu-marked-minefield",
+      "name": "Marked Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+{
+      "id": "su-northag-fsu-hidden-minefield",
+      "name": "Hidden Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 0,
+      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+{
+      "id": "su-northag-fsu-bridge-demolition",
+      "name": "Bridge Demolition",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 teh demolition charge fails to go off.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "su-northag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 17,
+      "br": 1,
+      "morale": "C",
+      "Notes":"The cover is lost of the unit moves.", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "su-northag-infantry-weapons-team"},
+        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "su-northag-at-3-sagger"}
+      ],
+  
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+{
+          "id": "su-northag-fsu-atgm-dug-out-1",
+          "name": "Replace AT-3 Sagger with AT-4 Spigot",
+          "points": 4,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "su-northag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
+          ]
+}
+]
+    },
+{
+      "id": "su-northag-fsu-anti-tank-gun-battery-dug-out",
+      "name": "Anti-Tank Gun Battery Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 26,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "T-12 100mm anti-tank guns","equipmentId": "su-northag-100mm-t-12" }
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ]
+},
+{
+      "id": "su-northag-fsu-fortified-building",
+      "name": "Fortified Building",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 20,
+      "br": 0,
+      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+        {
+      "id": "su-northag-fsu-smg-dug-out",
+      "name": "sMG Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 9,
+      "morale": "C",
+      "br": 1,
+      "notes": "",
+      "unitComposition": [
+         {"qty": 1, "name": "Infantry Weapons Team with a tripod PKM (Infantry sPKM Team) deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "su-northag-infantry-spkm-team"}
+        
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ],
+      "options": []
+    },
+    
+
+
+
+
+
+ {
+      "id": "su-northag-vu-tank-company",
+      "name": "Tank Company",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 180,
+      "br": 20,
+      "morale": "C",
+      "unitComposition": [{"qty": 10, "name": "T-62","equipmentId": "su-northag-t-62"}],
+      "specialRules": [],
+      "optionGroupLimits": [
+{ "groupName": "Upgrades:","options": ["su-northag-vu-tank-company-1", "su-northag-vu-tank-company-2","su-northag-vu-tank-company-3","su-northag-vu-tank-company-4"], "min": 0, "max": 1 } 
+],
+      "options": [
+        { "id": "su-northag-vu-tank-company-1", "name": "Replace all T-62 with T-64A", "points": 30, "br": 0, "composition": [{"qty": 10, "name": "T-64A", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-64a" }] }, 
+        { "id": "su-northag-vu-tank-company-2", "name": "Replace all T-62 with T-64B", "points": 120, "br": 0, "composition": [{"qty": 10, "name": "T-64B", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-64b" }] },
+        { "id": "su-northag-vu-tank-company-3", "name": "Replace all T-62 with T-80", "points": 60, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-80" }] },
+        { "id": "su-northag-vu-tank-company-4", "name": "Replace all T-62 with T-80B", "points": 180, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80B", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-80b" }] },
+        { "id": "su-northag-vu-tank-company-5", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
+      ]
+    },
+    {
+      "id": "su-northag-vu-motor-rifle-company",
+      "name": "Motor Rifle Company",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 132,
+      "br": 30,
+      "morale": "C",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Infantry Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-60 or BTR-70",
+      "optionGroupLimits": [
+
+{ "groupName": "Choose Transports Platoon 1", "options": ["su-northag-vu-motor-rifle-company-1", "su-northag-vu-motor-rifle-company-2"], "min": 1, "max": 1 }, 
+{ "groupName": "Choose Transports Platoon 2", "options": ["su-northag-vu-motor-rifle-company-1a", "su-northag-vu-motor-rifle-company-2a"], "min": 1, "max": 1 }, 
+{ "groupName": "Choose Transports Platoon 3", "options": ["su-northag-vu-motor-rifle-company-1b", "su-northag-vu-motor-rifle-company-2b"], "min": 1, "max": 1 },         
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["su-northag-vu-motor-rifle-company-4", "su-northag-vu-motor-rifle-company-5", "su-northag-vu-motor-rifle-company-6", "su-northag-vu-motor-rifle-company-7", "su-northag-vu-motor-rifle-company-8", "su-northag-vu-motor-rifle-company-9"], "min": 0, "max": 2 },
+{ "groupName": "Choose Transports for Platoon 1 Weapons Teams", "options": ["su-northag-vu-motor-rifle-company-1c", "su-northag-vu-motor-rifle-company-2c"], "min": 1, "max": 1 }, 
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 2", "options": ["su-northag-vu-motor-rifle-company-10", "su-northag-vu-motor-rifle-company-11", "su-northag-vu-motor-rifle-company-12", "su-northag-vu-motor-rifle-company-13", "su-northag-vu-motor-rifle-company-14", "su-northag-vu-motor-rifle-company-15"], "min": 0, "max": 2 } ,
+{ "groupName": "Choose Transports for Platoon 2 Weapons Teams", "options": ["su-northag-vu-motor-rifle-company-1d", "su-northag-vu-motor-rifle-company-2d"], "min": 1, "max": 1 }, 
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 3", "options": ["su-northag-vu-motor-rifle-company-16", "su-northag-vu-motor-rifle-company-17", "su-northag-vu-motor-rifle-company-18", "su-northag-vu-motor-rifle-company-19", "su-northag-vu-motor-rifle-company-20", "su-northag-vu-motor-rifle-company-21"], "min": 0, "max": 2 },
+{ "groupName": "Choose Transports for Platoon 3 Weapons Teams", "options": ["su-northag-vu-motor-rifle-company-1e", "su-northag-vu-motor-rifle-company-2e"], "min": 1, "max": 1 }, 
+{ "groupName": "Replace all BTRs with:", "options": ["su-northag-vu-motor-rifle-company-3"], "min": 0, "max": 1 }
+],
+      "unitComposition": [
+        {"qty": 9, "name": "Infantry Fire Teams","equipmentId": "su-northag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "su-northag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "id": "su-northag-vu-motor-rifle-company-1",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-1a",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-1b",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-1c",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-vu-motor-rifle-company-4", "su-northag-vu-motor-rifle-company-5", "su-northag-vu-motor-rifle-company-6", "su-northag-vu-motor-rifle-company-7", "su-northag-vu-motor-rifle-company-8", "su-northag-vu-motor-rifle-company-9"],
+          "composition": [ 
+          {"qty": 1, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-1d",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-vu-motor-rifle-company-10", "su-northag-vu-motor-rifle-company-11", "su-northag-vu-motor-rifle-company-12", "su-northag-vu-motor-rifle-company-13", "su-northag-vu-motor-rifle-company-14", "su-northag-vu-motor-rifle-company-15"],
+          "composition": [ 
+          {"qty": 1, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-1e",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-vu-motor-rifle-company-16", "su-northag-vu-motor-rifle-company-17", "su-northag-vu-motor-rifle-company-18", "su-northag-vu-motor-rifle-company-19", "su-northag-vu-motor-rifle-company-20", "su-northag-vu-motor-rifle-company-21"], 
+          "composition": [ 
+          {"qty": 1, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-2",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "composition": [
+            {"qty": 3, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-2a",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "composition": [
+            {"qty": 3, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-2b",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "composition": [
+            {"qty": 3, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-2c",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-vu-motor-rifle-company-4", "su-northag-vu-motor-rifle-company-5", "su-northag-vu-motor-rifle-company-6", "su-northag-vu-motor-rifle-company-7", "su-northag-vu-motor-rifle-company-8", "su-northag-vu-motor-rifle-company-9"],
+          "composition": [
+            {"qty": 1, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+         {
+          "id": "su-northag-vu-motor-rifle-company-2d",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+           "requiresAny": ["su-northag-vu-motor-rifle-company-10", "su-northag-vu-motor-rifle-company-11", "su-northag-vu-motor-rifle-company-12", "su-northag-vu-motor-rifle-company-13", "su-northag-vu-motor-rifle-company-14", "su-northag-vu-motor-rifle-company-15"],
+          "composition": [
+            {"qty": 1, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-2e",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-vu-motor-rifle-company-16", "su-northag-vu-motor-rifle-company-17", "su-northag-vu-motor-rifle-company-18", "su-northag-vu-motor-rifle-company-19", "su-northag-vu-motor-rifle-company-20", "su-northag-vu-motor-rifle-company-21"], 
+          "composition": [
+            {"qty": 1, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-3",
+          "name": "BMP-1",
+          "points": 108,
+          "br": 0,
+          "composition": [
+            { "name": "BMP-1", "mode": "replace", "replaces": ["BTR-60", "BTR-70"], "keepQty": true, "equipmentId": "su-northag-bmp-1" }
+          ]
+        },
+
+        
+         {
+          "id": "su-northag-vu-motor-rifle-company-4",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-5",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-6",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 10,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-7",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-8",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "su-northag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-9",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "su-northag-infantry-sniper-team"}  
+          ]
+         },
+        {
+          "id": "su-northag-vu-motor-rifle-company-10",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-11",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-12",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 10,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-13",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-14",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "su-northag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-15",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "su-northag-infantry-sniper-team"}  
+          ]
+         },
+{
+          "id": "su-northag-vu-motor-rifle-company-16",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-17",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-18",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 10,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "su-northag-vu-motor-rifle-company-19",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-20",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "su-northag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "su-northag-vu-motor-rifle-company-21",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "su-northag-infantry-sniper-team"}  
+          ]
+         }
+      ]
+    },     
+    {
+      "id": "su-northag-mc-tank-company",
+      "name": "Tank Company",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 180,
+      "br": 20,
+      "morale": "C",
+      "unitComposition": [{"qty": 10, "name": "T-62","equipmentId": "su-northag-t-62"}],
+      "specialRules": [],
+      "optionGroupLimits": [
+{ "groupName": "Upgrades:","options": ["su-northag-mc-tank-company-1", "su-northag-mc-tank-company-2","su-northag-mc-tank-company-3","su-northag-mc-tank-company-4"], "min": 0, "max": 1 } 
+],
+      "options": [
+        { "id": "su-northag-mc-tank-company-1", "name": "Replace all T-62 with T-64A", "points": 30, "br": 0, "composition": [{"qty": 10, "name": "T-64A", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-64a" }] }, 
+        { "id": "su-northag-mc-tank-company-2", "name": "Replace all T-62 with T-64B", "points": 120, "br": 0, "composition": [{"qty": 10, "name": "T-64B", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-64b" }] },
+        { "id": "su-northag-mc-tank-company-3", "name": "Replace all T-62 with T-80", "points": 60, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-80" }] },
+        { "id": "su-northag-mc-tank-company-4", "name": "Replace all T-62 with T-80B", "points": 180, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80B", "mode": "modify", "replaces": "T-62","equipmentId": "su-northag-t-80b" }] },
+        { "id": "su-northag-mc-tank-company-5", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
+      ]
+    },
+   
+   {
+      "id": "su-northag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 4,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team" }
+      ],
+      "specialRules": [{"name": "Senior Officer"}],
+     "options": [
+        { "id": "su-northag-mc-battlegroup-commander-1", "name": "BMP-1K", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "BMP-1k","mode": "append", "equipmentId": "su-northag-bmp-1k"}] }, 
+        { "id": "su-northag-mc-battlegroup-commander-2", "name": "BMP-2K", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "BMP-2k", "mode": "append","equipmentId": "su-northag-bmp-2k"}] },
+       { "id": "su-northag-mc-battlegroup-commander-3", "name": "T-62k", "points": 2, "br": 1, "composition": [{"qty": 1, "name": "T-62K", "equipmentId": "su-northag-t-62k" }] }, 
+        { "id": "su-northag-mc-battlegroup-commander-4", "name": "T-64AK", "points": 5, "br": 1, "composition": [{"qty": 1, "name": "T-64AK", "equipmentId": "su-northag-t-64ak" }] },
+{ "id": "su-northag-mc-battlegroup-commander-5", "name": "T-64BK", "points": 14, "br": 1, "composition": [{"qty": 1, "name": "T-64BK", "equipmentId": "su-northag-t-64b" }] },
+        { "id": "su-northag-mc-battlegroup-commander-6", "name": "T-80K", "points": 8, "br": 1, "restricted": "yes", "composition": [{"qty": 1, "name": "T-80K",  "equipmentId": "su-northag-t-80k" }] },
+        { "id": "su-northag-mc-battlegroup-commander-7", "name": "T-80BK", "points": 20, "br": 0, "restricted": "yes", "composition": [{"qty": 1, "name": "T-80BK", "equipmentId": "su-northag-t-80bk" }] }
+       
+      ],
+"optionGroupLimits": [
+
+{ "groupName": "Choose transport:","options": ["su-northag-mc-battlegroup-commander-1", "su-northag-mc-battlegroup-commander-2"], "min": 1, "max": 1 },
+{ "groupName": "Replace Infantry Command Team and BMP with:","options": ["su-northag-mc-battlegroup-commander-3", "su-northag-mc-battlegroup-commander-4", "su-northag-mc-battlegroup-commander-5", "su-northag-mc-battlegroup-commander-6", "su-northag-mc-battlegroup-commander-7"], "min": 0, "max": 1 }
+]
+    },
+{
+      "id": "su-northag-mc-forward-observation-officer",
+      "name": "Forward Observation Officer",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team" },
+	{"qty": 1, "name": "UAZ 469","equipmentId": "su-northag-uaz-469" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
+      ],
+      "optionGroupLimits": [
+
+{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["su-northag-mc-forward-observation-officer-1", "su-northag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "su-northag-mc-forward-observation-officer-1",
+          "name": "BTR-60",
+          "points": 4,
+          "br": 1,
+           "composition": [ 
+          {"qty": 1, "name": "BTR-60", "equipmentId": "su-northag-btr-60"}    
+		   ]
+		},
+			{
+          "id": "su-northag-mc-forward-observation-officer-2",
+          "name": "ARCV-2",
+          "points": 4,
+          "br": 1,
+           "composition": [ 
+          {"qty": 1, "name": "ARCV-2","equipmentId": "su-northag-arcv-2"}
+		   ]
+        }
+
+      ]
+    },
+   {
+      "id": "su-northag-mc-air-defence-tank",
+      "name": "Air Defence Tank",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 12,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "ZSU-23-4 Shilka","equipmentId": "su-northag-zsu-234-shilka" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ]
+},
+{
+      "id": "su-northag-mc-motor-rifle-platoon",
+      "name": "Motor Rifle Platoon",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 44,
+      "br": 10,
+      "morale": "C",
+      "notes": "3 Infantry Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-60 or BTR-70.",
+      "optionGroupLimits": [
+
+{ "groupName": "Choose Platoon Transports:", "options": ["su-northag-mc-motor-rifle-platoon-1", "su-northag-mc-motor-rifle-platoon-2"], "min": 1, "max": 1 }, 
+{ "groupName": "Add up to 2 Infantry Weapons Teams:", "options": ["su-northag-mc-motor-rifle-platoon-4", "su-northag-mc-motor-rifle-platoon-5", "su-northag-mc-motor-rifle-platoon-6", "su-northag-mc-motor-rifle-platoon-7", "su-northag-mc-motor-rifle-platoon-8", "su-northag-mc-motor-rifle-platoon-9"], "min": 0, "max": 2 },
+{ "groupName": "Choose Transports for Platoon 1 Weapons Teams", "options": ["su-northag-mc-motor-rifle-platoon-1c", "su-northag-mc-motor-rifle-platoon-2c"], "min": 1, "max": 1 }, 
+{ "groupName": "Replace all BTRs with:", "options": ["su-northag-mc-motor-rifle-platoon-3"], "min": 0, "max": 1 },
+{ "groupName": "Replace BMP-1s with BMP-2 (max 1 platoon):", "options": ["su-northag-mc-motor-rifle-platoon-3a"], "min": 0, "max": 1 }
+
+],
+      "unitComposition": [
+        {"qty": 3, "name": "Infantry Fire Teams","equipmentId": "su-northag-infantry-fire-team" },
+        {"qty": 3, "name": "Infantry Anti-Tank Teams","equipmentId": "su-northag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-1",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-1c",
+          "name": "BTR-60",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-mc-motor-rifle-platoon-4", "su-northag-mc-motor-rifle-platoon-5", "su-northag-mc-motor-rifle-platoon-6", "su-northag-mc-motor-rifle-platoon-7", "su-northag-mc-motor-rifle-platoon-8", "su-northag-mc-motor-rifle-platoon-9"],
+          "composition": [ 
+          {"qty": 1, "name": "BTR-60", "mode": "append","equipmentId": "su-northag-btr-60"}
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-2",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "composition": [
+            {"qty": 3, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-2c",
+          "name": "BTR-70",
+          "points": 0,
+          "br": 0,
+          "requiresAny": ["su-northag-mc-motor-rifle-platoon-4", "su-northag-mc-motor-rifle-platoon-5", "su-northag-mc-motor-rifle-platoon-6", "su-northag-mc-motor-rifle-platoon-7", "su-northag-mc-motor-rifle-platoon-8", "su-northag-mc-motor-rifle-platoon-9"],
+          "composition": [
+            {"qty": 1, "name": "BTR-70", "mode": "append","equipmentId": "su-northag-btr-70"}
+          ]
+        },
+         
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-3",
+          "name": "BMP-1",
+          "points": 36,
+          "br": 0,
+          "composition": [
+            { "name": "BMP-1", "mode": "replace", "replaces": ["BTR-60", "BTR-70"], "keepQty": true,"equipmentId": "su-northag-bmp-1" }
+          ]
+        },
+		  {
+          "id": "su-northag-mc-motor-rifle-platoon-3a",
+          "name": "BMP-2",
+          "points": 16,
+          "br": 0,
+		"requiresAny": ["su-northag-mc-motor-rifle-platoon-3"],
+		  "instanceLimit": 1,  
+          "composition": [
+            { "name": "BMP-2", "mode": "replace", "replaces": ["BTR-60", "BTR-70","BMP-1"], "keepQty": true,"equipmentId": "su-northag-bmp-2" }
+          ]
+        },
+
+        
+         {
+          "id": "su-northag-mc-motor-rifle-platoon-4",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "su-northag-mc-motor-rifle-platoon-5",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-6",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 10,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "su-northag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "su-northag-mc-motor-rifle-platoon-7",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "su-northag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-8",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "su-northag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "su-northag-mc-motor-rifle-platoon-9",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "su-northag-infantry-sniper-team"}  
+          ]
+         }
+        
+      ]
+    },
+{
+      "id": "su-northag-mc-military-police-team",
+      "name": "Military Police Team",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team" },
+        {"qty": 1, "name": "UAZ 469","equipmentId": "su-northag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Traffic Control"}
+      ],
+      
+      "options": []
+    },
+	 {
+      "id": "su-northag-mc-guided-weapons-carrier-section",
+      "name": "Guided Weapons Carrier Section", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 36,
+      "br": 4,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "su-northag-brdm-2-malyutka" }
+      ],
+      "specialRules": [{"name": "Ambush"}],
+      "optionGroupLimits": [
+
+{ "groupName": "replace both with:", "options": ["su-northag-mc-guided-weapons-carrier-section-1"], "min": 0, "max": 1 }
+	  ],
+      "options": [
+		  {
+          "id": "su-northag-mc-guided-weapons-carrier-section-1",
+          "name": "BRDM-2 AT-5 Konkurs",
+          "points": 16,
+          "br": 0, 
+          "composition": [
+           {"qty": 2, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "su-northag-brdm-2-konkurs"}  
+          ]
+        }
+	  ]
+    },
+{
+      "id": "su-northag-mc-tactical-command-centre",
+      "name": "Tactical Command Centre",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"},
+{"qty": 1, "name": "ARCV-2","equipmentId": "su-northag-arcv-2"}
+
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Communications"}
+      ],
+      "unlocks": [
+"su-northag-mc-forward-air-controller",
+"su-northag-mc-electronic-warfare-team",
+"su-northag-mc-supply-truck",
+"su-northag-mc-ambulance"
+      ],
+      
+      "options": []
+        },
+{
+      "id": "su-northag-mc-forward-air-controller",
+      "name": "Forward Air Controller",
+      "category": "Main Column",
+    "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"},
+        {"qty": 1, "name": "UAZ 469","equipmentId": "su-northag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Air Spotter"}
+      ],
+      "optionGroupLimits": [
+
+{ "groupName": "Replace UAZ 469 with:", "options": ["su-northag-mc-forward-air-controller-1", "su-northag-mc-forward-air-controller-2", "su-northag-mc-forward-air-controller-3"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "su-northag-mc-forward-air-controller-1",
+          "name": "BTR-60R",
+          "points": 5,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "BTR-60R", "mode": "modify", "replaces": "UAZ 469",  "equipmentId": "su-northag-btr-60r" }  
+            ]
+          },
+       {
+          "id": "su-northag-mc-forward-air-controller-2",
+          "name": "BMP-1K",
+          "points": 11,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "BMP-1K","mode": "modify", "replaces": "UAZ 469","equipmentId": "su-northag-bmp-1k" }
+          ]
+            },
+		  {
+          "id": "su-northag-mc-forward-air-controller-3",
+          "name": "BMP-2K",
+          "points": 11,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "BMP-2K","mode": "modify", "replaces": "UAZ 469","equipmentId": "su-northag-bmp-2k" }
+          ]
+            }
+          ]
+  },  
+{
+      "id": "su-northag-mc-electronic-warfare-team",
+      "name": "Electronic Warfare Team",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}
+       ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Electronic Warfare"}
+      ],
+      "optionGroupLimits": [
+
+{ "groupName": "Choose Transport:","options": ["su-northag-mc-electronic-warfare-team-1", "su-northag-mc-electronic-warfare-team-2", "su-northag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
+
+],
+      "options": [
+    {
+          "id": "su-northag-mc-electronic-warfare-team-1",
+          "name": "BMP-1K",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BMP-1K", "mode": "append","equipmentId": "su-northag-bmp-1k" }  
+            ]
+          },
+      {
+          "id": "su-northag-mc-electronic-warfare-team-2",
+          "name": "BMP-2K",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BMP-2K", "mode": "append","equipmentId": "su-northag-bmp-2k" }  
+            ]
+          },
+		  {
+          "id": "su-northag-mc-electronic-warfare-team-3",
+          "name": "BTR-60PU",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BTR-60PU", "mode": "append","equipmentId": "su-northag-btr-60pu" }  
+            ]
+          }
+          ]
+},
+{
+      "id": "su-northag-mc-supply-truck",
+      "name": "Supply Truck",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 9,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [],
+	"optionGroupLimits": [
+	{ "groupName": "Choose Truck:","options": ["su-northag-mc-supply-truck-1", "su-northag-mc-supply-truck-2"], "min": 1, "max": 1 }
+
+],
+      "options": [
+    {
+          "id": "su-northag-mc-supply-truck-1",
+          "name": "URAL-4320",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "URAL-4320", "mode": "append","equipmentId": "su-northag-ural-4320" }  
+            ]
+          },
+      {
+          "id": "su-northag-mc-supply-truck-2",
+          "name": "URAL-375",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "URAL-375", "mode": "append","equipmentId": "su-northag-ural-375" }  
+            ]
+          }
+		  
+          ],
+      "specialRules": [
+        {"name": "Resupply"}
+      ]
+},
+{
+      "id": "su-northag-mc-ambulance",
+      "name": "Ambulance",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [
+       ],
+      "specialRules": [
+        {"name": "Ambulance"}
+      ],
+      "optionGroupLimits": [],
+      "options": []
+},
+    
+    
+
+    {
+      "id": "su-northag-mc-surface-to-air-missile-launcher",
+      "name": "Surface to Air Missile Launcher", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "SA-9 Gaskin","equipmentId": "su-northag-sa-9-gaskin" }
+      ],
+      "specialRules": [{"name": "AA"}],
+      "optionGroupLimits": [
+	{ "groupName": "Replace SA-9 with:","options": ["su-northag-mc-surface-to-air-missile-launcher-1","su-northag-mc-surface-to-air-missile-launcher-2","su-northag-mc-surface-to-air-missile-launcher-3","su-northag-mc-surface-to-air-missile-launcher-4"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "su-northag-mc-surface-to-air-missile-launcher-1",
+          "name": "SA-13 Gopher",
+          "points": 0,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "SA-9 Gopher","equipmentId": "su-northag-sa-13-gopher"}
+          ]
+        },
+		  {
+          "id": "su-northag-mc-surface-to-air-missile-launcher-2",
+          "name": "SA-8 Gecko",
+          "points": 4,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "SA-9 Gopher","equipmentId": "su-northag-sa-8-gecko"}
+          ]
+        },
+		  {
+          "id": "su-northag-mc-surface-to-air-missile-launcher-3",
+          "name": "SA-8 Gainful",
+          "points": 6,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "SA-6 Gainful","equipmentId": "su-northag-sa-6-gainful"}
+          ]
+        },
+		   {
+          "id": "su-northag-mc-surface-to-air-missile-launcher-4",
+          "name": "SA-11 Gadfly",
+          "points": 10,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "SA-11 Gadfly","equipmentId": "su-northag-sa-11-gadfly"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "su-northag-mc-armoured-engineer-vehicle",
+      "name": "Armoured Engineer Vehicle", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "UR-67 Mine Clearance vehicle","equipmentId": "su-northag-ur-67" }
+      ],
+      "specialRules": [
+        {"name": "Engineer"}
+      ],
+      
+     "optionGroupLimits": [
+	{ "groupName": "Replace UR-67 with:","options": ["su-northag-mc-armoured-engineer-vehicle-1", "su-northag-mc-armoured-engineer-vehicle-2"], "min": 0, "max": 1 }
+
+],
+      "options": [
+    {
+          "id": "su-northag-mc-armoured-engineer-vehicle-1",
+          "name": "T-62 with KMT Mine Plough",
+          "points": 10,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "T-62 with KMT Mine Plough","equipmentId": "su-northag-t-62" }  
+            ]
+          },
+      {
+          "id": "su-northag-mc-armoured-engineer-vehicle-2",
+          "name": "T-64A with KMT Mine Plough",
+          "points": 22,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "T-64A with KMT Mine Plough", "equipmentId": "su-northag-t-64a" }  
+            ]
+          }
+		  
+          ]
+    },
+{
+      "id": "su-northag-mc-82mm-mortar-battery",
+      "name": "82mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 32,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "82mm Mortar","equipmentId": "su-northag-82mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+  {
+      "id": "su-northag-mc-120mm-mortar-battery",
+      "name": "120mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "120mm Mortar","equipmentId": "su-northag-120mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+ {
+      "id": "su-northag-afs-cleared-for-chemical-attack",
+      "name": "Cleared for Chemical Attack", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+	 {
+      "id": "su-northag-afs-breakthrough",
+      "name": "Breakthrough", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+	  {
+      "id": "su-northag-afs-advance-and-hold",
+      "name": "Advance and Hold", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-critical-battlefield",
+      "name": "Critical Battlefield", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-deployed-smoke-screen",
+      "name": "Deployed Smoke Screen", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,  
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+     {
+      "id": "su-northag-afs-vital-objective",
+      "name": "Vital Objective", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 25,
+      
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },	 
+    {
+      "id": "su-northag-afs-timed-su-25-frogfoot-air-strike",
+      "name": "Timed SU-25 Frogfoot Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-25 armed with 8 medium bombs or 4 large bombs or 4 UB32 rocket pods.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["su-northag-afs-timed-su-25-frogfoot-air-strike-1", "su-northag-afs-timed-su-25-frogfoot-air-strike-2","su-northag-afs-timed-su-25-frogfoot-air-strike-3"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "su-northag-afs-timed-su-25-frogfoot-air-strike-1",
+          "name": "8x Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "su-northag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "su-northag-afs-timed-su-25-frogfoot-air-strike-2",
+          "name": "4x Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "su-northag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
+          ]
+        },
+		    {
+          "id": "su-northag-afs-timed-su-25-frogfoot-air-strike-3",
+          "name": "4x UB32 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "su-northag-su-25-3"},{"qty": 4, "name": "UB32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+	 {
+      "id": "su-northag-afs-timed-su-17-fitter-air-strike",
+      "name": "Timed SU-17 Fitter Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 40,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-17 armed with 8 medium bombs or 12 medium bombs or 4 cluster bombs.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["su-northag-afs-timed-su-17-fitter-air-strike-1", "su-northag-afs-timed-su-17-fitter-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "su-northag-afs-timed-su-17-fitter-air-strike-1",
+          "name": "12 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "su-northag-su-17-1"},{"qty": 12, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "su-northag-afs-timed-su-17-fitter-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "su-northag-su-17-2"},{"qty": 4, "name": "Cluster Bombs"}
+          ]
+        }
+      ]
+    },
+	 {
+      "id": "su-northag-afs-timed-mi-23-flogger-air-strike",
+      "name": "Timed MI-23 Flogger Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a MI-23 armed with 8 medium bombs or 2 large bombs or 2 UB32 multiple rocket pods",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["su-northag-afs-timed-mi-23-flogger-air-strike-1", "su-northag-afs-timed-mi-23-flogger-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "su-northag-afs-timed-mi-23-flogger-air-strike-1",
+          "name": "2 Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MI-23 Flogger","equipmentId": "su-northag-mi-23-1"},{"qty": 2, "name": "Large Bombs"}
+          ]
+        },
+          {
+          "id": "su-northag-afs-timed-mi-23-flogger-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Flogger","equipmentId": "su-northag-mi-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "su-northag-afs-combat-air-patrol",
+      "name": "Combat Air Patrol", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-off-table-sam-cover",
+      "equipmentId": "su-northag-rapier", 
+      "name": "Off-table SAM Cover", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "SA-11 Gadfly long range anti-aircraft missiles are in palce up to 10km behond the front line of the battle.",
+      "unitComposition": [],
+      "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
+      
+      "options": []
+    },
+{
+      "id": "su-northag-afs-counter-battery-fire-mission",
+      "name": "Counter Battery Fire Mission (3+)", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 5,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "su-northag-afs-timed-122mm-artillery-strike",
+  "equipmentId": "su-northag-122mm",
+      "name": "Timed 122mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 8,
+      "points": 14,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 122mm field guns or 2S1 Gvozdika self propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-timed-152mm-artillery-strike",
+      "equipmentId": "su-northag-152mm", 
+      "name": "Timed 152mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 21,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 152mm field guns or 2S3 Akasiya self propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-timed-203mm-artillery-strike",
+      "equipmentId": "su-northag-203mm", 
+      "name": "Timed 203mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 34,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 203mm 2S7 Pion self-propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    {
+      "id": "su-northag-afs-timed-bm-21-grad-rocket-launcher-strike",
+      "equipmentId": "su-northag-bm-21",
+      "name": "Timed BM-21 Grad Rocket launcher strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 3 BM-21 rocket launchers.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+   {
+      "id": "su-northag-afs-timed-bm-27-uragan-rocket-launcher-strike",
+      "equipmentId": "su-northag-bm-27",
+      "name": "Timed BM-27 Uragan Rocket launcher strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 50,
+      "br": 0,
+      "morale": "",
+	  "restricted": "yes",
+      "notes": "A single strike by a battery of 3 BM-27 rocket launchers.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    
+{
+      "id": "reinforcement-request",
+      "name": "Reinforcement Request", 
+      "category": "(Optional) Reinforcement Requests",
+      "minQty": 1,
+      "maxQty": 1,
+      "points": 0,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "su-northag-orr-additional-reinforcement-request",
+      "name": "Additional Reinforcement Request", 
+      "category": "(Optional) Reinforcement Requests",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    }  
+  ],
+  
+  "equipment": [ 
+  { 
+    "equipmentId": "su-northag-brdm-2", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret","rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Scout","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "su-northag-brdm-2-malyutka", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2 Malyutka", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "AT-3 Sagger", "mount": "Hull","equipmentId": "su-northag-at-3-sagger"}],
+    "specialRules": ["ATGM","Amphibious"] 
+  },
+	    { 
+    "equipmentId": "su-northag-brdm-2-konkurs", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2 Konkurs", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "AT-5 Spandrel", "mount": "Hull","equipmentId": "su-northag-at-5-spandrel"}],
+    "specialRules": ["ATGM","Amphibious"] 
+  },
+	    { 
+    "equipmentId": "su-northag-brm-1", 
+    "type": "vehicle", 
+    "vehicleName": "BRM-1s", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "su-northag-73mm-grom"}],
+    "specialRules": ["Scout","Capacity 1","Ground Surveillance Radar"] 
+  },
+	  { 
+    "equipmentId": "su-northag-t-62", 
+    "type": "vehicle", 
+    "vehicleName": "T-62", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "115U5TS", "mount": "Turret","equipmentId": "su-northag-115u5ts"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
+  { 
+    "equipmentId": "su-northag-t-64a", 
+    "type": "vehicle", 
+    "vehicleName": "T-64A", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "su-northag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  }, 
+	  { 
+    "equipmentId": "su-northag-t-64b", 
+    "type": "vehicle", 
+    "vehicleName": "T-64B", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "su-northag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "su-northag-at-8-songster"}],
+    "specialRules": ["ATGM"] 
+  }, 
+	  { 
+    "equipmentId": "su-northag-t-80", 
+    "type": "vehicle", 
+    "vehicleName": "T-80", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "su-northag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  }, 
+	    { 
+    "equipmentId": "su-northag-t-80b", 
+    "type": "vehicle", 
+    "vehicleName": "T-80b", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "su-northag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "su-northag-at-8-songster"}],
+    "specialRules": ["ATGM"] 
+  }, 
+{ 
+    "equipmentId": "su-northag-bmp-1", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-1", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "su-northag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "su-northag-at-3-sagger"}],
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "su-northag-bmp-1k", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-1K", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "su-northag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "su-northag-at-3-sagger"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "su-northag-bmp-2", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-2", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "30mm", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "su-northag-30mm"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "su-northag-at-5-spandrel"}],
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "su-northag-bmp-2k", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-2K", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "30mm", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "su-northag-30mm"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "su-northag-at-5-spandrel"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "su-northag-btr-60", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+{ 
+    "equipmentId": "su-northag-btr-70", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-70", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+{ 
+    "equipmentId": "su-northag-btr-60k", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60K", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+{ 
+    "equipmentId": "su-northag-btr-70k", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-70K", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "su-northag-arcv-2", 
+    "type": "vehicle", 
+    "vehicleName": "ARCV-2", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+{ 
+    "equipmentId": "su-northag-bts-4v", 
+    "type": "vehicle", 
+    "vehicleName": "BTS-4V", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+{ 
+    "equipmentId": "su-northag-brem-1", 
+    "type": "vehicle", 
+    "vehicleName": "BREM-1", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+{ 
+    "equipmentId": "su-northag-brem-2", 
+    "type": "vehicle", 
+    "vehicleName": "BREM-2", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+	  { 
+    "equipmentId": "su-northag-mtu-55-avlb", 
+    "type": "vehicle", 
+    "vehicleName": "MTU-55 AVLB", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": ["Soft-skin"], 
+    "weapons": [],
+    "specialRules": ["Bridging"] 
+  },
+{ 
+    "equipmentId": "su-northag-to-55", 
+    "type": "vehicle", 
+    "vehicleName": "TO-55", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "100mmD10", "mount": "Turret", "equipmentId": "su-northag-100mm-d10"  },{"weapon": "Flamethrower", "mount": "Co-axial"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Flamethrower: Very Heavy HE"] 
+  },
+{ 
+    "equipmentId": "su-northag-to-62", 
+    "type": "vehicle", 
+    "vehicleName": "TO-62", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "115mmU5TS", "mount": "Turret", "equipmentId": "su-northag-115mm-u5ts"  },{"weapon": "Flamethrower", "mount": "Co-axial","equipmentId": "su-northag-flamethrower"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Flamethrower: Very Heavy HE"] 
+  },
+	  	  { 
+    "equipmentId": "su-northag-ptsm", 
+    "type": "vehicle", 
+    "vehicleName": "PTSM", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": ["Soft-skin"], 
+    "weapons": [],
+    "specialRules": ["Capacity 10","Amphibious"] 
+  },
+{ 
+    "equipmentId": "su-northag-sa-6-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-6 Gainful", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-6 (3)", "mount": "Hull", "equipmentId": "su-northag-sa-6-gainful"  }],
+    "specialRules": ["AA"] 
+  },
+{ 
+    "equipmentId": "su-northag-sa-8-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-8 Gecko", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-8 (6)", "mount": "Turret", "equipmentId": "su-northag-sa-8-gecko"  }],
+    "specialRules": ["AA","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "su-northag-sa-9-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-9 Gaskin", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-9 (4)", "mount": "Turret", "equipmentId": "su-northag-sa-9-gaskin"  }],
+    "specialRules": ["AA","Amphibious"] 
+  },
+ { 
+    "equipmentId": "su-northag-sa-11-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-11 Gadfly", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-11 (4)", "mount": "Hull", "equipmentId": "su-northag-sa-11-gadfly"  }],
+    "specialRules": ["AA (High)"] 
+  },
+{ 
+    "equipmentId": "su-northag-sa-13-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-13 Gopher", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-13 (6)", "mount": "Turret", "equipmentId": "su-northag-sa-13-gopher"  }],
+    "specialRules": ["AA"] 
+  },
+{ 
+    "equipmentId": "su-northag-zsu-23-4-shilka", 
+    "type": "vehicle", 
+    "vehicleName": "ZSU-23-4 Shilka", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "Quad 23mm Cannons", "mount": "Turret", "rof": "High*", "range": 50,"equipmentId": "su-northag-23mm"  }],
+    "specialRules": ["AA","*Roll twice for each attack"] 
+  },
+{ 
+    "equipmentId": "su-northag-2s1-gvozdika", 
+    "type": "vehicle", 
+    "vehicleName": "2S1 Gvozdika", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "122mm*", "mount": "Turret", "equipmentId": "su-northag-122mm"}],
+    "notes": "When deployed on table a 2S1 cannot use indirect fire, only Suppressing Fire or Aimed Fire with its HE shells.",
+	"specialRules": [] 
+  },
+  { 
+    "equipmentId": "su-northag-mi8-hip", 
+    "type": "helicopter", 
+    "helicopterName": "Mi,8 Hip", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [{"weapon": "", "mount": "", "rof": ""}], 
+    "specialRules": ["Capacity 6", "Helicopter"] 
+  },
+  { 
+    "equipmentId": "su-northag-mi24d-hind", 
+    "type": "helicopter", 
+    "helicopterName": "Mi.24D Hind", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+      {"weapon": "Gatling MG", "mount": "Hull", "rof": "High*", "range": 30},
+      {"weapon": "UB-32 rockets (2)", "mount": "Hull"},
+      {"weapon": "S24 Missiles (2)", "mount": "Hull"},
+      {"weapon": "AT-6 Spiral (2)", "mount": "Hull"},
+      {"weapon": "MG", "mount": "Hull", "rof": "Medium", "range": 30}
+    ], 
+    "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
+  },
+  { 
+    "equipmentId": "su-northag-su-25-1", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["8 Medium Bombs"] 
+  },
+	  { 
+    "equipmentId": "su-northag-su-25-2", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Large Bombs"] 
+  },
+   { 
+    "equipmentId": "su-northag-su-25-3", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
+    "weapons": ["4 UB 32 rocket pods"] 
+  },
+  { 
+    "equipmentId": "su-northag-su-17-1", 
+    "type": "aircraft", 
+    "aircraftName": "SU17", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
+    "weapons": ["12 Medium Bombs"] 
+  },
+  { 
+    "equipmentId": "su-northag-su-17-2", 
+    "type": "aircraft", 
+    "aircraftName": "SU17", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Cluster Bombs"] 
+  },
+  { 
+    "equipmentId": "su-northag-su-23-1", 
+    "type": "aircraft", 
+    "aircraftName": "SU23", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 Large Bombs"] 
+  },
+  { 
+    "equipmentId": "su-northag-su-23-2", 
+    "type": "aircraft", 
+    "aircraftName": "SU23", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["1 UB-32 rocket pods"] 
+  },
+  { 
+    "equipmentId": "su-northag-23mm", 
+    "type": "weapon", 
+    "weaponName": "23mm", 
+    "ammo": [{"AP": "1,1,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
+  },
+  { 
+    "equipmentId": "su-northag-30mm", 
+    "type": "weapon", 
+    "weaponName": "30mm", 
+    "ammo": [{"AP": "2,1,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
+  },
+  { 
+    "equipmentId": "su-northag-73mm-grom", 
+    "type": "weapon", 
+    "weaponName": "73mm Grom", 
+    "ammo": [{"AP": "2,2,2,-,-"}, {"HE": "Light, 1,1,1,-,-"}] 
+  },
+  { 
+    "equipmentId": "su-northag-100mm-d10", 
+    "type": "weapon", 
+    "weaponName": "100mm D10", 
+    "ammo": [{"AP": "6,5,4,3,2"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "su-northag-100mm-t-12", 
+    "type": "weapon", 
+    "weaponName": "100mm T-12", 
+    "ammo": [{"AP": "6,5,4,3,2"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "su-northag-115mm-u5ts", 
+    "type": "weapon", 
+    "weaponName": "115mmU5TS", 
+    "ammo": [{"AP": "7,6,5,4,3"}, {"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "su-northag-125mmd81", 
+    "type": "weapon", 
+    "weaponName": "125mmD81", 
+    "ammo": [{"AP": "8,7,6,5,4"}, {"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "su-northag-at-3-sagger", 
+    "type": "weapon", 
+    "weaponName": "AT-3 Sagger", 
+    "ammo": [{"AP": "-,-,5,5,5"}],
+    "notes": "*No effect under 30\"" 
+  },
+  { 
+    "equipmentId": "su-northag-at-4-spigot", 
+    "type": "weapon", 
+    "weaponName": "AT-4 Spigot", 
+    "ammo": [{"AP": "-,6,6,6,6"}],
+    "notes": "No effect under 30\""
+  },
+  { 
+    "equipmentId": "su-northag-at-5-spandrel", 
+    "type": "weapon", 
+    "weaponName": "AT-5 Spandrel", 
+    "ammo": [{"AP": "-,7,7,7,7"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "su-northag-at-6-spiral", 
+    "type": "weapon", 
+    "weaponName": "AT-6 Spiral", 
+    "ammo": [{"AP": "-,8,8,8,8"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "su-northag-at-8-songster", 
+    "type": "weapon", 
+    "weaponName": "AT-8 Songster", 
+    "ammo": [{"AP": "-,7,7,7,7"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "su-northag-rpg-7", 
+    "type": "weapon", 
+    "weaponName": "RPG-7", 
+    "ammo": [{"AP": "3,-,-,-,-"}]
+  },
+  { 
+    "equipmentId": "su-northag-ub-32-57mm", 
+    "type": "weapon", 
+    "weaponName": "UB-32 (57mm)", 
+    "ammo": [{"HE": "Various, 2,2,2,2,2"}] 
+  },
+  { 
+    "equipmentId": "su-northag-s24-240mm", 
+    "type": "weapon", 
+    "weaponName": "S24 (240mm)", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+  { 
+    "equipmentId": "su-northag-bm-21-122mm", 
+    "type": "weapon", 
+    "weaponName": "BM 21 (122mm)", 
+    "ammo": [{"HE": "Heavy, 4,4,4,4,4"}] 
+  }, 
+  { 
+    "equipmentId": "su-northag-bm-27-220mm", 
+    "type": "weapon", 
+    "weaponName": "BM 27 (220mm)", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+ { 
+    "equipmentId": "su-northag-sa-6-gainful", 
+    "type": "weapon", 
+    "weaponName": "SA 6 Gainful", 
+    "ammo": [{"HE": "Heavy, 6,6,6,6,6"}] 
+  }, 
+    { 
+    "equipmentId": "su-northag-sa-7-grail", 
+    "type": "weapon", 
+    "weaponName": "SA 7 Grail", 
+    "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
+  }, 
+     { 
+    "equipmentId": "su-northag-sa-8-gecko", 
+    "type": "weapon", 
+    "weaponName": "SA 8 Gecko", 
+    "ammo": [{"HE": "Light, 5,5,5,5,5"}] 
+  },
+    { 
+    "equipmentId": "su-northag-sa-9-gaskin", 
+    "type": "weapon", 
+    "weaponName": "SA 9 Gaskin", 
+    "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
+  }, 
+      { 
+    "equipmentId": "su-northag-sa-11-gadfly", 
+    "type": "weapon", 
+    "weaponName": "SA 11 Gadfly", 
+    "ammo": [{"HE": "Very Heavy, 8,8,8,8,8"}] 
+  }, 
+    { 
+    "equipmentId": "su-northag-sa-13-gopher", 
+    "type": "weapon", 
+    "weaponName": "SA 13 Gopher", 
+    "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "su-northag-82mm-mortar", 
+    "type": "weapon", 
+    "weaponName": "82mm Mortar", 
+    "ammo": [{"HE": "Light, 1,1,1,1,1"}] 
+  },
+    { 
+    "equipmentId": "su-northag-120mm-mortar", 
+    "type": "weapon", 
+    "weaponName": "120mm Mortar", 
+    "ammo": [{"HE": "Medium, 2,2,2,2,2"}] 
+  },
+  { 
+    "equipmentId": "su-northag-132mm", 
+    "type": "weapon", 
+    "weaponName": "132mm", 
+    "ammo": [{"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "su-northag-152mm", 
+    "type": "weapon", 
+    "weaponName": "152mm", 
+    "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
+  },
+  { 
+    "equipmentId": "su-northag-203mm", 
+    "type": "weapon", 
+    "weaponName": "203mm", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+
+  { 
+    "equipmentId": "su-northag-infantry-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+     { 
+    "equipmentId": "su-northag-infantry-anti-tank-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Anti-Tank Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+  { 
+    "equipmentId": "su-northag-infantry-command-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Command Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20}] 
+  },
+  { 
+    "equipmentId": "su-northag-infantry-weapons-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Command Team (without wepaon)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20}] 
+  },
+  { 
+    "equipmentId": "su-northag-infantry-spkm-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry sPKM Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "High", "range": 40}] 
+  },
+    { 
+    "equipmentId": "su-northag-infantry-ag-17-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry AG-17 Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium (or Light HE)", "range": 30}] 
+  },
+  { 
+    "equipmentId": "su-northag-infantry-sniper-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Sniper Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+  { 
+    "equipmentId": "su-northag-vehicle-mg-1", 
+    "type": "infantry", 
+    "infantryName": "Vehicle MG (Co-axial/Hull)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+     { 
+    "equipmentId": "su-northag-vehicle-mg-2", 
+    "type": "infantry", 
+    "infantryName": "Vehicle MG (Pintle/Turret/Door)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+       { 
+    "equipmentId": "su-northag-vehicle-mg-3", 
+    "type": "infantry", 
+    "infantryName": "Vehicle Multiple MGs", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+        { 
+    "equipmentId": "su-northag-vehicle-gatling-mg", 
+    "type": "Aircraft", 
+    "infantryName": "Gatling MGs", 
+    "weapons": [{"rof": "High*", "range": 30}],
+    "notes": "*May roll twice for each attack"
+  },
+    { 
+    "equipmentId": "su-northag-vehicle-quad-23mm", 
+    "type": "Vehicle", 
+    "infantryName": "Quad 23mm Cannons", 
+    "weapons": [{"rof": "High*", "range": 50}],
+    "notes": "*May roll twice for each attack"
+  },
+    { 
+    "equipmentId": "su-northag-vehicle-30mm-cannon", 
+    "type": "Vehicle", 
+    "infantryName": "30mmm Cannon", 
+    "weapons": [{"rof": "High*", "range": 50}]
+  },
+     { 
+    "equipmentId": "su-northag-vehicle-flamethrower", 
+    "infantryName": "Flamethrower", 
+    "weapons": [{"rof": "Very Heaavy HE", "range": 10}]
+  },
+  { 
+    "equipmentId": "su-northag-iuaz-967", 
+    "type": "vehicle", 
+    "vehicleName": "IuAZ-967", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+     { 
+    "equipmentId": "su-northag-land-rover", 
+    "type": "vehicle", 
+    "vehicleName": "Land Rover", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+    { 
+    "equipmentId": "su-northag-uaz-469", 
+    "type": "vehicle", 
+    "vehicleName": "UAZ-469", 
+    "movement": [{"cat": "Wheeled Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+  { 
+    "equipmentId": "su-northag-ural-4320", 
+    "type": "vehicle", 
+    "vehicleName": "URAL-4320", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  },
+    { 
+    "equipmentId": "su-northag-ural-375", 
+    "type": "vehicle", 
+    "vehicleName": "URAL-375", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  }
+  ]
+}
+  
+  
+  
+  
+  
   "units": [
     {
       "id": "wp-nva-centag-fsu-armoured-car-patrol",
