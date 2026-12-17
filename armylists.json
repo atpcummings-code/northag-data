@@ -2,7 +2,7 @@
  "accessLevels": ["registered", "subscribed"],
   "armyList": 
   [ 
- { "id": "uk-northag", "name": "BAOR Armoured Battlegroup - United Kingdom", "supplement": "NORTHAG", "year": "1983", "url": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/uk-northag.json""access": "registered" }, 
+ { "id": "uk-northag", "name": "BAOR Armoured Battlegroup - United Kingdom", "supplement": "NORTHAG", "year": "1983", "url": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/uk-northag.json","access": "registered" }, 
   { "id": "su-northag", "name": "Soviet Armoured Battlegroup - Soviet", "supplement": "NORTHAG", "year": "1983", "url": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/su-northag.json", "access": "subscribed" }, 
     { "id": "wp-lwp-centag", "name": "Warsaw Pact Armoured Battlegroup - Poland", "supplement": "CENTAG", "year": "1983", "url": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-lwp-centag.json", "access": "subscribed" }, 
     { "id": "wp-nva-centag", "name": "Warsaw Pact Armoured Battlegroup - East German","supplement": "CENTAG", "year": "1983", "url": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-nva-centag.json", "access": "subscribed"}, 
