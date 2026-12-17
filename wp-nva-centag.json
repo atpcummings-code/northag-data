@@ -72,7 +72,7 @@
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 22,
+      "points": 24,
       "br": 2,
       "morale": "C",
       "unitComposition": [
@@ -81,43 +81,27 @@
           "name": "SA-9 Gaskin launcher",
           "equipmentId": "wp-nva-centag-sa-9-gaskin"
         },
-        {
-          "qty": 1,
-          "name": "ZSU-23-4 Shilka",
-          "equipmentId": "wp-nva-centag-zsu-23-4-shilka"
-        }
+        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-nva-centag-zsu-23-4-shilka"}
       ],
       "specialRules": [
         {"name": "AA"}
       ],
        "optionGroupLimits": [
-{ "options": ["wp-nva-centag-fsu-air-defence-battery-1", "wp-nva-centag-fsu-air-defence-battery-2"], "min": 0, "max": 1 } 
+{ "options": ["wp-nva-centag-fsu-air-defence-battery-1"], "min": 0, "max": 1 } 
 
 ],  
     "options": [
 {
           "id": "wp-nva-centag-fsu-air-defence-battery-1",
-          "name": "Replace both SA-9 and ZSU-23-4 with two SA-8 Gecko",
-          "points": 6,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "SA-8 Gecko","equipmentId": "wp-nva-centag-sa-8-gecko"}
-          ]
-},
-{
-          "id": "wp-nva-centag-fsu-air-defence-battery-2",
-          "name": "Replace SA-9 with SA-13 Gopher",
+          "name": "Replace both ZSU-23-4 with two SA-9 Gaskin",
           "points": 0,
           "br": 0,
           
           "composition": 
           [ 
-          {"qty": 2, "name": "SA-13 Gopher","equipmentId": "wp-nva-centag-sa-13-gopher", "mode": "modify", "replaces": "SA-9 Gaskin launcher"}
+           {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-nva-centag-zsu-23-4-shilka"}
           ]
 }
-
 ]
     },
     {
