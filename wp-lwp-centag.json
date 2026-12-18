@@ -24,25 +24,8 @@
       ],
       "specialRules": [
         {"name": "Scout"}
-      ],
-  "optionGroupLimits": [
-{ "groupName": "Upgrade to:", "options": ["wp-lwp-centag-fsu-tank-recce-patrol-1"], "min": 0, "max": 1 }  
-
-],
-  "options": [
-{
-          "id": "wp-lwp-centag-fsu-tank-platoon-1",
-          "name": "Replace all PT-76Bs with T-72Ms",
-          "points": 6,
-          "br": 1,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "T-72M","equipmentId": "wp-lwp-centag-t-72m"}
-          ]
-}
-
-]
+      ]
+  
     }, 
 {
       "id": "wp-lwp-centag-fsu-armoured-reconnaissance-patrol",
@@ -130,28 +113,7 @@
 }
 ]
 },
-{
-      "id": "wp-lwp-centag-fsu-special-warfare-infiltration-patrol",
-      "name": "Special Warfare Infiltration Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 54,
-      "br": 5,
-      "morale": "E",
-      "unitComposition": [
-        {"qty": 1, "name": "M48","equipmentId": "wp-lwp-centag-m-48" },
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-lwp-centag-infantry-fire-team" },
-        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" },
-        {"qty": 1, "name": "M113","equipmentId": "wp-lwp-centag-m-113"}
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"},
-        {"name": "Behind Enemy Lines"}
-      ]
-  
-}, 
+
     {
       "id": "wp-lwp-centag-fsu-dismounted-motor-rifle-platoon",
       "name": "Dismounted Motor Rifle Platoon",
@@ -377,7 +339,7 @@
 { "groupName": "Upgrades:","options": ["wp-lwp-centag-vu-tank-company-1", "wp-lwp-centag-vu-tank-company-2"], "min": 0, "max": 2 } 
 ],
       "options": [
-        { "id": "wp-lwp-centag-vu-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m1" }] }, 
+        { "id": "wp-lwp-centag-vu-tank-company-1", "name": "Replace all T-55 with T-72M", "points": 60, "br": 0, "composition": [{"qty": 10, "name": "T-72M", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m" }] }, 
         { "id": "wp-lwp-centag-vu-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
       ]
     },
@@ -390,10 +352,10 @@
       "points": 132,
       "br": 30,
       "morale": "C",
-      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 OT-64",
       "optionGroupLimits": [
 
-{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-lwp-centag-vu-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
+{ "groupName": "Replace all OT-64 with OT-62", "options": ["wp-lwp-centag-vu-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
          
 { "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-lwp-centag-vu-motorised-rifle-company-4", "wp-lwp-centag-vu-motorised-rifle-company-5", "wp-lwp-centag-vu-motorised-rifle-company-6", "wp-lwp-centag-vu-motorised-rifle-company-7", "wp-lwp-centag-vu-motorised-rifle-company-8", "wp-lwp-centag-vu-motorised-rifle-company-9"], "min": 0, "max": 2 },
  
@@ -403,7 +365,7 @@
 
 ],
       "unitComposition": [
-        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"},
+        {"qty": 9, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},
         {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
       ],
@@ -411,11 +373,11 @@
       "options": [
         {
           "id": "wp-lwp-centag-vu-motorised-rifle-company-1",
-          "name": "BMP-1",
-          "points": 108,
+          "name": "OT-62",
+          "points": 18,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-lwp-centag-bmp-1"}
+          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"}
           ]
         },
 
@@ -600,7 +562,7 @@
 { "groupName": "Upgrades:","options": ["wp-lwp-centag-mc-tank-company-1", "wp-lwp-centag-mc-tank-company-2"], "min": 0, "max": 2 } 
 ],
       "options": [
-        { "id": "wp-lwp-centag-mc-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m1" }] }, 
+        { "id": "wp-lwp-centag-mc-tank-company-1", "name": "Replace all T-55 with T-72M", "points": 60, "br": 0, "composition": [{"qty": 10, "name": "T-72M", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m" }] }, 
         { "id": "wp-lwp-centag-mc-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
       ]
     },
@@ -617,7 +579,7 @@
       "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },
-        {"qty": 1, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"}
+        {"qty": 1, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"}
       ],
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
