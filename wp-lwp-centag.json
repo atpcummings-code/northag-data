@@ -583,12 +583,13 @@
       ],
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
+		 { "id": "wp-lwp-centag-mc-battlegroup-commander-2", "name": "OT-62", "points": 2, "br": 0, "composition": [{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },{"qty": 1, "name": "OT-62", "equipmentId": "wp-lwp-centag-ot-62" }] }, 
        { "id": "wp-lwp-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1, "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-lwp-centag-t-55ak" }] }, 
-        { "id": "wp-lwp-centag-mc-battlegroup-commander-4", "name": "T-72M1k", "points": 11, "br": 1, "composition": [{"qty": 1, "name": "T-72M1K", "equipmentId": "wp-lwp-centag-t-72M1k" }] }
+        { "id": "wp-lwp-centag-mc-battlegroup-commander-4", "name": "T-72Mk", "points": 10, "br": 1, "composition": [{"qty": 1, "name": "T-72MK", "equipmentId": "wp-lwp-centag-t-72mk" }] }
        
       ],
 "optionGroupLimits": [
-
+{ "groupName": "Replace OT-64 with T-62:","options": ["wp-lwp-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 },
 { "groupName": "Replace Infantry Command Team and BTR with:","options": ["wp-lwp-centag-mc-battlegroup-commander-3", "wp-lwp-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
 ]
     },
