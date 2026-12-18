@@ -894,17 +894,26 @@
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["wp-lwp-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace UAZ 469 with:", "options": ["wp-lwp-centag-mc-forward-air-controller-1","wp-lwp-centag-mc-forward-air-controller-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
           "id": "wp-lwp-centag-mc-forward-air-controller-1",
-          "name": "BTR-70",
+          "name": "OT-64",
           "points": 5,
           "br": 1,
            "composition": [ 
-          {"qty": 1, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"}    
+          {"qty": 1, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" }   
+		   ]
+		},
+		  {
+          "id": "wp-lwp-centag-mc-forward-air-controller-2",
+          "name": "OT-62",
+          "points": 7,
+          "br": 1,
+           "composition": [ 
+          {"qty": 1, "name": "OT-62", "equipmentId": "wp-lwp-centag-ot-62"},{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" }   
 		   ]
 		}
       ]
@@ -1003,14 +1012,14 @@
       "br": 1,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "SPW 50PK (MRF)","equipmentId": "wp-lwp-centag-spw-50pk-mrf" }
+        {"qty": 1, "name": "T-55A Engineer Tank","equipmentId": "wp-lwp-centag-t-55a-engineer" }
       ],
       "specialRules": [
         {"name": "Engineer"}
       ],
       
      "optionGroupLimits": [
-	{ "groupName": "Replace UR-67 with:","options": ["wp-lwp-centag-mc-armoured-engineer-vehicle-1", "wp-lwp-centag-mc-armoured-engineer-vehicle-2"], "min": 0, "max": 1 }
+	{ "groupName": "Replace T-55A Engineer Tank with:","options": ["wp-lwp-centag-mc-armoured-engineer-vehicle-1", "wp-lwp-centag-mc-armoured-engineer-vehicle-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
@@ -1025,11 +1034,11 @@
           },
       {
           "id": "wp-lwp-centag-mc-armoured-engineer-vehicle-2",
-          "name": "T-72M1 with KMT Mine Plough",
-          "points": 22,
+          "name": "T-72M with KMT Mine Plough",
+          "points": 21,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "T-72M1 with KMT Mine Plough", "equipmentId": "wp-lwp-centag-t-72m1" }  
+              {"qty": 1, "name": "T-72M with KMT Mine Plough", "equipmentId": "wp-lwp-centag-t-72m" }  
             ]
           }
 		  
