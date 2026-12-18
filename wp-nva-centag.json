@@ -207,7 +207,21 @@
         }
       ]
     },
-
+{
+      "id": "wp-nva-centag-fsu-bridge-demolition",
+      "name": "Bridge Demolition",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At the start if any of his turns, the player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 the demolition charge fails to go off.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
 
 
    {
@@ -251,7 +265,106 @@
       
       "options": []
     },
+   {
+      "id": "wp-nva-centag-fsu-marked-minefield",
+      "name": "Marked Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+{
+      "id": "wp-nva-centag-fsu-hidden-minefield",
+      "name": "Hidden Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 0,
+      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+   {
+      "id": "wp-nva-centag-fsu-fortified-building",
+      "name": "Fortified Building",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 20,
+      "br": 0,
+      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "wp-nva-centag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 17,
+      "br": 1,
+      "morale": "C",
+      "Notes":"The cover is lost of the unit moves.", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "wp-nva-centag-infantry-weapons-team"},
+        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "wp-nva-centag-at-3-sagger"}
+      ],
+  
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+{
+          "id": "wp-nva-centag-fsu-atgm-dug-out-1",
+          "name": "Replace AT-3 Sagger with AT-4 Spigot",
+          "points": 4,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "wp-nva-centag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
+          ]
+}
+]
+    },
 
+{
+      "id": "wp-nva-centag-fsu-anti-tank-gun-battery-dug-out",
+      "name": "Anti-Tank Gun Battery Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 26,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "T-12 100mm anti-tank guns","equipmentId": "wp-nva-centag-100mm-t-12" }
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ]
+},
+
+
+
+   
 
   {
       "id": "wp-nva-centag-fsu-brm-1-patrol",
@@ -316,116 +429,11 @@
       ]
 },
 
-{
-      "id": "wp-nva-centag-fsu-marked-minefield",
-      "name": "Marked Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-  "options": []
-    },
-{
-      "id": "wp-nva-centag-fsu-hidden-minefield",
-      "name": "Hidden Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 30,
-      "br": 0,
-      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-  "options": []
-    },
-{
-      "id": "wp-nva-centag-fsu-bridge-demolition",
-      "name": "Bridge Demolition",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 teh demolition charge fails to go off.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-{
-      "id": "wp-nva-centag-fsu-atgm-dug-out",
-      "name": "ATGM Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 17,
-      "br": 1,
-      "morale": "C",
-      "Notes":"The cover is lost of the unit moves.", 
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "wp-nva-centag-infantry-weapons-team"},
-        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "wp-nva-centag-at-3-sagger"}
-      ],
-  
-      "specialRules": [
-        {"name": "Ambush"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": [
-{
-          "id": "wp-nva-centag-fsu-atgm-dug-out-1",
-          "name": "Replace AT-3 Sagger with AT-4 Spigot",
-          "points": 4,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "wp-nva-centag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
-          ]
-}
-]
-    },
-{
-      "id": "wp-nva-centag-fsu-anti-tank-gun-battery-dug-out",
-      "name": "Anti-Tank Gun Battery Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 26,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "T-12 100mm anti-tank guns","equipmentId": "wp-nva-centag-100mm-t-12" }
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-        {"name": "Dug-in"}
-      ]
-},
-{
-      "id": "wp-nva-centag-fsu-fortified-building",
-      "name": "Fortified Building",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 20,
-      "br": 0,
-      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
+
+
+
+
+
         
     
 
