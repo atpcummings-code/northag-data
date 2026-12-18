@@ -1,1 +1,2227 @@
+{
+  "id": "wp-lwp-centag",
+  "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-lwp.svg",
+  "name": "Warsaw Pact Armoured Battlegroup - Poland",
+  "group": "CENTAG",
+  "year": "1983",
+  "colour": "#3F5C34",
+ "units": [
+  {
+      "id": "wp-lwp-centag-fsu-tank-platoon",
+      "name": "Tank Platoon", 
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 42,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "PT-76B",
+          "equipmentId": "wp-lwp-centag-pt-76b"
+        }
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ],
+  "optionGroupLimits": [
+{ "groupName": "Upgrade to:", "options": ["wp-lwp-centag-fsu-tank-recce-patrol-1"], "min": 0, "max": 1 }  
 
+],
+  "options": [
+{
+          "id": "wp-lwp-centag-fsu-tank-platoon-1",
+          "name": "Replace all PT-76Bs with T-72Ms",
+          "points": 6,
+          "br": 1,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "T-72M","equipmentId": "wp-lwp-centag-t-72m"}
+          ]
+}
+
+]
+    }, 
+{
+      "id": "wp-lwp-centag-fsu-armoured-reconnaissance-patrol",
+      "name": "Armoured Reconnaissance Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 27,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" },
+        {"qty": 1, "name": "BMP-1","equipmentId": "wp-lwp-centag-bmp-1"}
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ]
+},
+  {
+      "id": "wp-lwp-centag-fsu-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        
+        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-lwp-centag-zsu-23-4-shilka"}
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+       "optionGroupLimits": [
+{ "options": ["wp-lwp-centag-fsu-air-defence-battery-1"], "min": 0, "max": 1 } 
+
+],  
+    "options": [
+{
+          "id": "wp-lwp-centag-fsu-air-defence-battery-1",
+          "name": "Replace both ZSU-23-4 with two SA-9 Gaskin",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-lwp-centag-sa-9-gaskin" }
+          ]
+}
+]
+    },
+   {
+      "id": "wp-lwp-centag-fsu-armoured-car-patrol",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-1","equipmentId": "wp-lwp-centag-brdm-1" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ],
+  "optionGroupLimits": [
+{ "options": ["wp-lwp-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 } 
+
+],  
+    "options": [
+{
+          "id": "wp-lwp-centag-fsu-armoured-car-patrol-1",
+          "name": "Replace both BRDM-1s with BRDM-2s.",
+          "points": 12,
+          "br": 0,
+          
+          "composition": 
+          [ 
+            {"qty": 2, "name": "BRDM-2","equipmentId": "wp-lwp-centag-brdm-2" }
+          ]
+}
+]
+},
+{
+      "id": "wp-lwp-centag-fsu-special-warfare-infiltration-patrol",
+      "name": "Special Warfare Infiltration Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 54,
+      "br": 5,
+      "morale": "E",
+      "unitComposition": [
+        {"qty": 1, "name": "M48","equipmentId": "wp-lwp-centag-m-48" },
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" },
+        {"qty": 1, "name": "M113","equipmentId": "wp-lwp-centag-m-113"}
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"},
+        {"name": "Behind Enemy Lines"}
+      ]
+  
+}, 
+    {
+      "id": "wp-lwp-centag-fsu-dismounted-motor-rifle-platoon",
+      "name": "Dismounted Motor Rifle Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 30,
+      "br": 6,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "Infantry Fire Teams in foxholes",
+          "equipmentId": "wp-lwp-centag-infantry-fire-team" 
+        },
+        {
+          "qty": 3,
+          "name": "Infantry Anti-Tank Teams in foxholes",
+          "equipmentId": "wp-lwp-centag-infantry-anti-tank-team" 
+        }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+            
+      "options": []
+    },
+   {
+      "id": "wp-lwp-centag-fsu-forward-observation-officer",
+      "name": "Forward Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "wp-lwp-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+        {
+          "id": "wp-lwp-centag-fsu-forward-observation-officer-1",
+          "name": "Upgrade to Artillery Spotter",
+          "points": 5,
+          "br": 0,
+          "specialRules": { "mode": "modify", "replaces": "Mortar Spotter", "rules": ["Artillery Spotter"] }      
+        }
+      ]
+    },
+{
+      "id": "wp-lwp-centag-fsu-bridge-demolition",
+      "name": "Bridge Demolition",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At the start if any of his turns, the player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 the demolition charge fails to go off.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+
+
+   {
+      "id": "wp-lwp-centag-fsu-smg-dug-out",
+      "name": "sMG Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 9,
+      "morale": "C",
+      "br": 1,
+      "notes": "",
+      "unitComposition": [
+         {"qty": 1, "name": "Infantry Weapons Team with a tripod PKM sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "wp-lwp-centag-infantry-spkm-team"}
+        
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ],
+      "options": []
+    },
+   {
+      "id": "wp-lwp-centag-fsu-sniper-hideout",
+      "name": "Sniper Hideout",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "wp-lwp-centag-infantry-sniper-team"}
+      ],
+      "specialRules": [
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+        {"name": "Ambush"},
+         {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+   {
+      "id": "wp-lwp-centag-fsu-marked-minefield",
+      "name": "Marked Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+{
+      "id": "wp-lwp-centag-fsu-hidden-minefield",
+      "name": "Hidden Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 0,
+      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+  "options": []
+    },
+   {
+      "id": "wp-lwp-centag-fsu-fortified-building",
+      "name": "Fortified Building",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 20,
+      "br": 0,
+      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "wp-lwp-centag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 17,
+      "br": 1,
+      "morale": "C",
+      "Notes":"The cover is lost of the unit moves.", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "wp-lwp-centag-infantry-weapons-team"},
+        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "wp-lwp-centag-at-3-sagger"}
+      ],
+  
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+{
+          "id": "wp-lwp-centag-fsu-atgm-dug-out-1",
+          "name": "Replace AT-3 Sagger with AT-4 Spigot",
+          "points": 4,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "wp-lwp-centag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
+          ]
+}
+]
+    },
+
+{
+      "id": "wp-lwp-centag-fsu-anti-tank-gun-battery-dug-out",
+      "name": "Anti-Tank Gun Battery Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 26,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "T-12 100mm anti-tank guns","equipmentId": "wp-lwp-centag-100mm-t-12" }
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ]
+},
+
+ {
+      "id": "wp-lwp-centag-vu-tank-company",
+      "name": "Tank Company",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 170,
+      "br": 20,
+      "morale": "C",
+      "unitComposition": [{"qty": 10, "name": "T-55","equipmentId": "wp-lwp-centag-t-55"}],
+      "specialRules": [],
+      "optionGroupLimits": [
+{ "groupName": "Upgrades:","options": ["wp-lwp-centag-vu-tank-company-1", "wp-lwp-centag-vu-tank-company-2"], "min": 0, "max": 2 } 
+],
+      "options": [
+        { "id": "wp-lwp-centag-vu-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m1" }] }, 
+        { "id": "wp-lwp-centag-vu-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
+      ]
+    },
+    {
+      "id": "wp-lwp-centag-vu-motorised-rifle-company",
+      "name": "Motorised Rifle Company",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 132,
+      "br": 30,
+      "morale": "C",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
+      "optionGroupLimits": [
+
+{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-lwp-centag-vu-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
+         
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-lwp-centag-vu-motorised-rifle-company-4", "wp-lwp-centag-vu-motorised-rifle-company-5", "wp-lwp-centag-vu-motorised-rifle-company-6", "wp-lwp-centag-vu-motorised-rifle-company-7", "wp-lwp-centag-vu-motorised-rifle-company-8", "wp-lwp-centag-vu-motorised-rifle-company-9"], "min": 0, "max": 2 },
+ 
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 2", "options": ["wp-lwp-centag-vu-motorised-rifle-company-10", "wp-lwp-centag-vu-motorised-rifle-company-11", "wp-lwp-centag-vu-motorised-rifle-company-12", "wp-lwp-centag-vu-motorised-rifle-company-13", "wp-lwp-centag-vu-motorised-rifle-company-14", "wp-lwp-centag-vu-motorised-rifle-company-15"], "min": 0, "max": 2 } ,
+
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 3", "options": ["wp-lwp-centag-vu-motorised-rifle-company-16", "wp-lwp-centag-vu-motorised-rifle-company-17", "wp-lwp-centag-vu-motorised-rifle-company-18", "wp-lwp-centag-vu-motorised-rifle-company-19", "wp-lwp-centag-vu-motorised-rifle-company-20", "wp-lwp-centag-vu-motorised-rifle-company-21"], "min": 0, "max": 2 }
+
+],
+      "unitComposition": [
+        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"},
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-1",
+          "name": "BMP-1",
+          "points": 108,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-lwp-centag-bmp-1"}
+          ]
+        },
+
+        
+         {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-4",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-5",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-6",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-7",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-8",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-9",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-10",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-11",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-12",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-13",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-14",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-15",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-16",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-17",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-18",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-19",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-20",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-vu-motorised-rifle-company-21",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         }
+      ]
+    },  
+
+{
+      "id": "wp-lwp-centag-mc-tank-company",
+      "name": "Tank Company",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 170,
+      "br": 20,
+      "morale": "C",
+      "unitComposition": [{"qty": 10, "name": "T-55","equipmentId": "wp-lwp-centag-t-55"}],
+      "specialRules": [],
+      "optionGroupLimits": [
+{ "groupName": "Upgrades:","options": ["wp-lwp-centag-mc-tank-company-1", "wp-lwp-centag-mc-tank-company-2"], "min": 0, "max": 2 } 
+],
+      "options": [
+        { "id": "wp-lwp-centag-mc-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-lwp-centag-t-72m1" }] }, 
+        { "id": "wp-lwp-centag-mc-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
+      ]
+    },
+
+   
+   {
+      "id": "wp-lwp-centag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 4,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },
+        {"qty": 1, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"}
+      ],
+      "specialRules": [{"name": "Senior Officer"}],
+     "options": [
+       { "id": "wp-lwp-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1, "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-lwp-centag-t-55ak" }] }, 
+        { "id": "wp-lwp-centag-mc-battlegroup-commander-4", "name": "T-72M1k", "points": 11, "br": 1, "composition": [{"qty": 1, "name": "T-72M1K", "equipmentId": "wp-lwp-centag-t-72M1k" }] }
+       
+      ],
+"optionGroupLimits": [
+
+{ "groupName": "Replace Infantry Command Team and BTR with:","options": ["wp-lwp-centag-mc-battlegroup-commander-3", "wp-lwp-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
+]
+    },
+{
+      "id": "wp-lwp-centag-mc-military-police-team",
+      "name": "Military Police Team",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },
+        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-lwp-centag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Traffic Control"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "wp-lwp-centag-mc-motorised-rifle-company",
+      "name": "Motorised Rifle Company",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 132,
+      "br": 30,
+      "morale": "C",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
+      "optionGroupLimits": [
+
+{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-lwp-centag-mc-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
+         
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-lwp-centag-mc-motorised-rifle-company-4", "wp-lwp-centag-mc-motorised-rifle-company-5", "wp-lwp-centag-mc-motorised-rifle-company-6", "wp-lwp-centag-mc-motorised-rifle-company-7", "wp-lwp-centag-mc-motorised-rifle-company-8", "wp-lwp-centag-mc-motorised-rifle-company-9"], "min": 0, "max": 2 },
+ 
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 2", "options": ["wp-lwp-centag-mc-motorised-rifle-company-10", "wp-lwp-centag-mc-motorised-rifle-company-11", "wp-lwp-centag-mc-motorised-rifle-company-12", "wp-lwp-centag-mc-motorised-rifle-company-13", "wp-lwp-centag-mc-motorised-rifle-company-14", "wp-lwp-centag-mc-motorised-rifle-company-15"], "min": 0, "max": 2 } ,
+
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 3", "options": ["wp-lwp-centag-mc-motorised-rifle-company-16", "wp-lwp-centag-mc-motorised-rifle-company-17", "wp-lwp-centag-mc-motorised-rifle-company-18", "wp-lwp-centag-mc-motorised-rifle-company-19", "wp-lwp-centag-mc-motorised-rifle-company-20", "wp-lwp-centag-mc-motorised-rifle-company-21"], "min": 0, "max": 2 }
+
+],
+      "unitComposition": [
+        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"},
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-1",
+          "name": "BMP-1",
+          "points": 108,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-lwp-centag-bmp-1"}
+          ]
+        },
+
+        
+         {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-4",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-5",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-6",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-7",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-8",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-9",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-10",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-11",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-12",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-13",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-14",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-15",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-16",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-17",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-18",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-19",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-20",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-lwp-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-lwp-centag-mc-motorised-rifle-company-21",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-lwp-centag-infantry-sniper-team"}  
+          ]
+         }
+      ]
+    },  
+{
+      "id": "wp-lwp-centag-mc-self-propelled-guided-weapons-carrier-section",
+      "name": "Self Propelled Guided Weapons Carrier Section", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 36,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "wp-lwp-centag-brdm-2-malyutka" }
+      ],
+      "specialRules": [{"name": "Ambush"}]
+      
+    },
+   {
+      "id": "wp-lwp-centag-mc-close-support self-propelled-gun-battery",
+      "name": "Close Support Self Propelled Gun Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 26,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "2S1 Gvozdika SPG","equipmentId": "wp-lwp-centag-2s1-gvozdika" }
+      ],
+      "specialRules": [{"name": "May not use indirect fire"}]
+      
+    },
+{
+      "id": "wp-lwp-centag-mc-tactical-operations-centre",
+      "name": "Tactical Operations Centre",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team"},
+{"qty": 1, "name": "OT-64A","equipmentId": "wp-lwp-centag-ot-64a"}
+
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Communications"}
+      ],
+      "unlocks": [
+"wp-lwp-centag-mc-forward-air-controller",
+"wp-lwp-centag-mc-electronic-warfare-team",
+"wp-lwp-centag-mc-supply-truck",
+"wp-lwp-centag-mc-ambulance"
+      ],
+      
+      "options": []
+        },
+ 
+{
+      "id": "wp-lwp-centag-mc-forward-air-controller",
+      "name": "Forward Air Controller",
+      "category": "Main Column",
+    "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },
+	{"qty": 1, "name": "UAZ 469","equipmentId": "wp-lwp-centag-uaz-469" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Air Spotter"}
+      ],
+      "optionGroupLimits": [
+
+{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["wp-lwp-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "wp-lwp-centag-mc-forward-air-controller-1",
+          "name": "BTR-70",
+          "points": 5,
+          "br": 1,
+           "composition": [ 
+          {"qty": 1, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"}    
+		   ]
+		}
+      ]
+    },
+{
+      "id": "wp-lwp-centag-mc-supply-truck",
+      "name": "Supply Truck",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 9,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [{"qty": 1, "name": "URAL-4320", "equipmentId": "wp-lwp-centag-ural-4320" }],
+      "specialRules": [
+        {"name": "Resupply"}
+      ]
+},
+{
+      "id": "wp-lwp-centag-mc-ambulance",
+      "name": "Ambulance",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "MT-LB Ambulance", "equipmentId": "wp-lwp-centag-mt-lb-ambulance" }
+       ],
+      "specialRules": [
+        {"name": "Ambulance"}
+      ],
+      "optionGroupLimits": [],
+      "options": []
+},
+{
+      "id": "wp-lwp-centag-mc-120mm-mortar-battery",
+      "name": "120mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "120mm Mortar","equipmentId": "wp-lwp-centag-120mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+
+   {
+      "id": "wp-lwp-centag-mc-air-defence-tank",
+      "name": "Air Defence Tank",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 12,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "ZSU-23-4 Shilka","equipmentId": "wp-lwp-centag-zsu-234-shilka" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ]
+},
+    {
+      "id": "wp-lwp-centag-mc-surface-to-air-missile-launcher",
+      "name": "Surface to Air Missile Launcher", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "SA-9 Gaskin","equipmentId": "wp-lwp-centag-sa-9-gaskin" }
+      ],
+      "specialRules": [{"name": "AA"}]
+    },
+    {
+      "id": "wp-lwp-centag-mc-armoured-engineer-vehicle",
+      "name": "Armoured Engineer Vehicle", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "SPW 50PK (MRF)","equipmentId": "wp-lwp-centag-spw-50pk-mrf" }
+      ],
+      "specialRules": [
+        {"name": "Engineer"}
+      ],
+      
+     "optionGroupLimits": [
+	{ "groupName": "Replace UR-67 with:","options": ["wp-lwp-centag-mc-armoured-engineer-vehicle-1", "wp-lwp-centag-mc-armoured-engineer-vehicle-2"], "min": 0, "max": 1 }
+
+],
+      "options": [
+    {
+          "id": "wp-lwp-centag-mc-armoured-engineer-vehicle-1",
+          "name": "T-55 with KMT Mine Plough",
+          "points": 10,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "T-55 with KMT Mine Plough","equipmentId": "wp-lwp-centag-t-55" }  
+            ]
+          },
+      {
+          "id": "wp-lwp-centag-mc-armoured-engineer-vehicle-2",
+          "name": "T-72M1 with KMT Mine Plough",
+          "points": 22,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "T-72M1 with KMT Mine Plough", "equipmentId": "wp-lwp-centag-t-72m1" }  
+            ]
+          }
+		  
+          ]
+    },
+{
+      "id": "wp-lwp-centag-mc-82mm-mortar-battery",
+      "name": "82mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 32,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "82mm Mortar","equipmentId": "wp-lwp-centag-82mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+  
+ {
+      "id": "wp-lwp-centag-afs-cleared-for-chemical-attack",
+      "name": "Cleared for Chemical Attack", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+	 {
+      "id": "wp-lwp-centag-afs-breakthrough",
+      "name": "Breakthrough", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+	  {
+      "id": "wp-lwp-centag-afs-advance-and-hold",
+      "name": "Advance and Hold", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+   {
+      "id": "wp-lwp-centag-afs-deployed-smoke-screen",
+      "name": "Deployed Smoke Screen", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,  
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+     {
+      "id": "wp-lwp-centag-afs-vital-objective",
+      "name": "Vital Objective", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 25,
+      
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "wp-lwp-centag-afs-critical-battlefield",
+      "name": "Critical Battlefield", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    	 {
+      "id": "wp-lwp-centag-afs-counter-battery-fire-mission",
+      "name": "Counter Battery Fire Mission (3+)", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 5,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "wp-lwp-centag-afs-timed-122mm-artillery-strike",
+  "equipmentId": "wp-lwp-centag-122mm",
+      "name": "Timed 122mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 8,
+      "points": 14,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 122mm field guns or 2S1 Gvozdika self propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    {
+      "id": "wp-lwp-centag-afs-timed-152mm-artillery-strike",
+      "equipmentId": "wp-lwp-centag-152mm", 
+      "name": "Timed 152mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 21,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 152mm field guns or 2S3 Akasiya self propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "wp-lwp-centag-afs-timed-bm-21-grad-rocket-launcher-strike",
+      "equipmentId": "wp-lwp-centag-bm-21",
+      "name": "Timed BM-21 Grad Rocket launcher strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 3 BM-21 rocket launchers.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+   
+   
+	 {
+      "id": "wp-lwp-centag-afs-timed-su-17-fitter-air-strike",
+      "name": "Timed SU-17 Fitter Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 40,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-17 armed with 12 medium bombs or 4 cluster bombs.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-lwp-centag-afs-timed-su-17-fitter-air-strike-1", "wp-lwp-centag-afs-timed-su-17-fitter-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-lwp-centag-afs-timed-su-17-fitter-air-strike-1",
+          "name": "12 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-lwp-centag-su-17-1"},{"qty": 12, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-lwp-centag-afs-timed-su-17-fitter-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-lwp-centag-su-17-2"},{"qty": 4, "name": "Cluster Bombs"}
+          ]
+        }
+      ]
+    },
+	 {
+      "id": "wp-lwp-centag-afs-timed-mig-23-flogger-air-strike",
+      "name": "Timed MIG-23 Flogger Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a MIG-23 armed with 2 large bombs or 2 UB32 multiple rocket pods",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-lwp-centag-afs-timed-mig-23-flogger-air-strike-1", "wp-lwp-centag-afs-timed-mig-23-flogger-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-lwp-centag-afs-timed-mig-23-flogger-air-strike-1",
+          "name": "2 Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-23 Flogger","equipmentId": "wp-lwp-centag-mig-23-1"},{"qty": 2, "name": "Large Bombs"}
+          ]
+        },
+          {
+          "id": "wp-lwp-centag-afs-timed-mi-23-flogger-air-strike-2",
+          "name": "2 UB 32 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Flogger","equipmentId": "wp-lwp-centag-mi-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+{
+      "id": "wp-lwp-centag-afs-timed-mig-21-fishbed-air-strike",
+      "name": "Timed MIG-21 Fishbed Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a MIG-21 armed with 2 medium bombs  or 2 UB32 multiple rocket pods",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-lwp-centag-afs-timed-mig-21-fishbed-air-strike-1", "wp-lwp-centag-afs-timed-mig-21-fishbed-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-lwp-centag-afs-timed-mig-21-fishbed-air-strike-1",
+          "name": "2 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-lwp-centag-mig-21-1"},{"qty": 2, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-lwp-centag-afs-timed-mig-21-fishbed-air-strike-2",
+          "name": "2 UB32 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-lwp-centag-mig-21-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+
+
+   
+    {
+      "id": "wp-lwp-centag-afs-combat-air-patrol",
+      "name": "Combat Air Patrol", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "wp-lwp-centag-afs-off-table-sam-cover",
+      "equipmentId": "wp-lwp-centag-rapier", 
+      "name": "Off-table SAM Cover", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "SA-6 Gainful long range anti-aircraft missiles are in place up to 10km behind the front line of the battle area.",
+      "unitComposition": [],
+      "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
+      
+      "options": []
+    },
+
+    
+{
+      "id": "reinforcement-request",
+      "name": "Reinforcement Request", 
+      "category": "(Optional) Reinforcement Requests",
+      "minQty": 1,
+      "maxQty": 1,
+      "points": 0,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "wp-lwp-centag-orr-additional-reinforcement-request",
+      "name": "Additional Reinforcement Request", 
+      "category": "(Optional) Reinforcement Requests",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    }  
+  ],
+  
+  "equipment": [ 
+  { 
+    "equipmentId": "wp-lwp-centag-brdm-2", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret","rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Scout","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-brdm-2-malyutka", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2 Malyutka", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "AT-3 Sagger", "mount": "Hull","equipmentId": "wp-lwp-centag-at-3-sagger"}],
+    "specialRules": ["ATGM","Amphibious"] 
+  },
+	    { 
+    "equipmentId": "wp-lwp-centag-brdm-2-konkurs", 
+    "type": "vehicle", 
+    "vehicleName": "BRDM-2 Konkurs", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "AT-5 Spandrel", "mount": "Hull","equipmentId": "wp-lwp-centag-at-5-spandrel"}],
+    "specialRules": ["ATGM","Amphibious"] 
+  },
+	    { 
+    "equipmentId": "wp-lwp-centag-brm-1", 
+    "type": "vehicle", 
+    "vehicleName": "BRM-1s", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "wp-lwp-centag-73mm-grom"}],
+    "specialRules": ["Scout","Capacity 1","Ground Surveillance Radar"] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-t-55", 
+    "type": "vehicle", 
+    "vehicleName": "T-55", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "100mm-D10", "mount": "Turret","equipmentId": "wp-lwp-centag-100mm-d10"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-t-55ak", 
+    "type": "vehicle", 
+    "vehicleName": "T-55AK", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "100mm-D10", "mount": "Turret","equipmentId": "wp-lwp-centag-100mm-d10"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-t-62", 
+    "type": "vehicle", 
+    "vehicleName": "T-62", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "115U5TS", "mount": "Turret","equipmentId": "wp-lwp-centag-115u5ts"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-t-64a", 
+    "type": "vehicle", 
+    "vehicleName": "T-64A", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  }, 
+	  { 
+    "equipmentId": "wp-lwp-centag-t-64b", 
+    "type": "vehicle", 
+    "vehicleName": "T-64B", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-8-songster"}],
+    "specialRules": ["ATGM"] 
+  }, 
+
+{ 
+    "equipmentId": "wp-lwp-centag-t-72m", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-t-72m1", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+      { 
+    "equipmentId": "wp-lwp-centag-t-72m1k", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1K", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-pt-76b", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1K", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "76mmD-56T", "mount": "Turret","equipmentId": "wp-lwp-centag-76mm-d56t"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+      "specialRules": ["Scout","Amphibious"] 
+  },
+    
+  { 
+    "equipmentId": "wp-lwp-centag-t-80", 
+    "type": "vehicle", 
+    "vehicleName": "T-80", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  }, 
+	    { 
+    "equipmentId": "wp-lwp-centag-t-80b", 
+    "type": "vehicle", 
+    "vehicleName": "T-80b", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-lwp-centag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-8-songster"}],
+    "specialRules": ["ATGM"] 
+  }, 
+       { 
+    "equipmentId": "wp-lwp-centag-m-48", 
+    "type": "vehicle", 
+    "vehicleName": "M48", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "wp-lwp-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Advanced Gunnery"] 
+  }, 
+       { 
+    "equipmentId": "wp-lwp-centag-m-113", 
+    "type": "vehicle", 
+    "vehicleName": "M113", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Cap2"] 
+  }, 
+{ 
+    "equipmentId": "wp-lwp-centag-bmp-1", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-1", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "wp-lwp-centag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-3-sagger"}],
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-bmp-1k", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-1K", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "wp-lwp-centag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-3-sagger"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-bmp-2", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-2", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "30mm", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "wp-lwp-centag-30mm"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-5-spandrel"}],
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-bmp-2k", 
+    "type": "vehicle", 
+    "vehicleName": "BMP-2K", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "30mm", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "wp-lwp-centag-30mm"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "wp-lwp-centag-at-5-spandrel"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-btr-60", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-btr-70", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-70", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-btr-60k", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60K", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-btr-70k", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-70K", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-arcv-2", 
+    "type": "vehicle", 
+    "vehicleName": "ARCV-2", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Cap2"] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-mt-lb-ambulance", 
+    "type": "vehicle", 
+    "vehicleName": "MT-LB ambulance", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Ambulance"] 
+  },
+    	  { 
+    "equipmentId": "wp-lwp-centag-ot-64", 
+    "type": "vehicle", 
+    "vehicleName": "OT-64", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+       	  { 
+    "equipmentId": "wp-lwp-centag-ot-64a", 
+    "type": "vehicle", 
+    "vehicleName": "OT-64A", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-bts-4v", 
+    "type": "vehicle", 
+    "vehicleName": "BTS-4V", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-brem-1", 
+    "type": "vehicle", 
+    "vehicleName": "BREM-1", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-brem-2", 
+    "type": "vehicle", 
+    "vehicleName": "BREM-2", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Repair","Recovery"] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-mtu-55-avlb", 
+    "type": "vehicle", 
+    "vehicleName": "MTU-55 AVLB", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": ["Soft-skin"], 
+    "weapons": [],
+    "specialRules": ["Bridging"] 
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-spw-50pk-mrf", 
+    "type": "vehicle", 
+    "vehicleName": "SPW 50PK (MRF)", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Engineer"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-to-55", 
+    "type": "vehicle", 
+    "vehicleName": "TO-55", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "100mmD10", "mount": "Turret", "equipmentId": "wp-lwp-centag-100mm-d10"  },{"weapon": "Flamethrower", "mount": "Co-axial"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Flamethrower: Very Heavy HE"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-to-62", 
+    "type": "vehicle", 
+    "vehicleName": "TO-62", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "115mmU5TS", "mount": "Turret", "equipmentId": "wp-lwp-centag-115mm-u5ts"  },{"weapon": "Flamethrower", "mount": "Co-axial","equipmentId": "wp-lwp-centag-flamethrower"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Flamethrower: Very Heavy HE"] 
+  },
+	  	  { 
+    "equipmentId": "wp-lwp-centag-ptsm", 
+    "type": "vehicle", 
+    "vehicleName": "PTSM", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": ["Soft-skin"], 
+    "weapons": [],
+    "specialRules": ["Capacity 10","Amphibious"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-sa-6-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-6 Gainful", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-6 (3)", "mount": "Hull", "equipmentId": "wp-lwp-centag-sa-6-gainful"  }],
+    "specialRules": ["AA"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-sa-8-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-8 Gecko", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-8 (6)", "mount": "Turret", "equipmentId": "wp-lwp-centag-sa-8-gecko"  }],
+    "specialRules": ["AA","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-sa-9-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-9 Gaskin", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-9 (4)", "mount": "Turret", "equipmentId": "wp-lwp-centag-sa-9-gaskin"  }],
+    "specialRules": ["AA","Amphibious"] 
+  },
+ { 
+    "equipmentId": "wp-lwp-centag-sa-11-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-11 Gadfly", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-11 (4)", "mount": "Hull", "equipmentId": "wp-lwp-centag-sa-11-gadfly"  }],
+    "specialRules": ["AA (High)"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-sa-13-aav", 
+    "type": "vehicle", 
+    "vehicleName": "SA-13 Gopher", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "SA-13 (6)", "mount": "Turret", "equipmentId": "wp-lwp-centag-sa-13-gopher"  }],
+    "specialRules": ["AA"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-zsu-23-4-shilka", 
+    "type": "vehicle", 
+    "vehicleName": "ZSU-23-4 Shilka", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "Quad 23mm Cannons", "mount": "Turret", "rof": "High*", "range": 50,"equipmentId": "wp-lwp-centag-23mm"  }],
+    "specialRules": ["AA","*Roll twice for each attack"] 
+  },
+{ 
+    "equipmentId": "wp-lwp-centag-2s1-gvozdika", 
+    "type": "vehicle", 
+    "vehicleName": "2S1 Gvozdika", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "122mm*", "mount": "Turret", "equipmentId": "wp-lwp-centag-122mm"}],
+    "notes": "When deployed on table a 2S1 cannot use indirect fire, only Suppressing Fire or Aimed Fire with its HE shells.",
+	"specialRules": [] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-mi8-hip", 
+    "type": "helicopter", 
+    "helicopterName": "Mi,8 Hip", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [{"weapon": "", "mount": "", "rof": ""}], 
+    "specialRules": ["Capacity 6", "Helicopter"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-mi24d-hind", 
+    "type": "helicopter", 
+    "helicopterName": "Mi.24D Hind", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+      {"weapon": "Gatling MG", "mount": "Hull", "rof": "High*", "range": 30},
+      {"weapon": "UB-32 rockets (2)", "mount": "Hull"},
+      {"weapon": "S24 Missiles (2)", "mount": "Hull"},
+      {"weapon": "AT-6 Spiral (2)", "mount": "Hull"},
+      {"weapon": "MG", "mount": "Hull", "rof": "Medium", "range": 30}
+    ], 
+    "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-su-25-1", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["8 Medium Bombs"] 
+  },
+	  { 
+    "equipmentId": "wp-lwp-centag-su-25-2", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Large Bombs"] 
+  },
+   { 
+    "equipmentId": "wp-lwp-centag-su-25-3", 
+    "type": "aircraft", 
+    "aircraftName": "SU25", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
+    "weapons": ["4 UB 32 rocket pods"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-su-17-1", 
+    "type": "aircraft", 
+    "aircraftName": "SU17", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
+    "weapons": ["12 Medium Bombs"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-su-17-2", 
+    "type": "aircraft", 
+    "aircraftName": "SU17", 
+    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Cluster Bombs"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-mig-23-1", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-23", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 Large Bombs"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-mig-23-2", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-23", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 UB-32 rocket pods"] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-mig-21-1", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-21", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 Large Bombs"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-mig-21-2", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-21", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 UB-32 rocket pods"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-23mm", 
+    "type": "weapon", 
+    "weaponName": "23mm", 
+    "ammo": [{"AP": "1,1,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-30mm", 
+    "type": "weapon", 
+    "weaponName": "30mm", 
+    "ammo": [{"AP": "2,1,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-73mm-grom", 
+    "type": "weapon", 
+    "weaponName": "73mm Grom", 
+    "ammo": [{"AP": "2,2,2,-,-"}, {"HE": "Light, 1,1,1,-,-"}] 
+  },
+    
+{ 
+    "equipmentId": "wp-lwp-centag-76mm-d56t", 
+    "type": "weapon", 
+    "weaponName": "76mmD-56T", 
+    "ammo": [{"AP": "3,2,2,1,-"}, {"HE": "Light, 1,1,1,1,1"}] 
+  },
+    
+  { 
+    "equipmentId": "wp-lwp-centag-100mm-d10", 
+    "type": "weapon", 
+    "weaponName": "100mm D10", 
+    "ammo": [{"AP": "6,5,4,3,2"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-100mm-t-12", 
+    "type": "weapon", 
+    "weaponName": "100mm T-12", 
+    "ammo": [{"AP": "6,5,4,3,2"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-105mml52", 
+    "type": "weapon", 
+    "weaponName": "105mmL52", 
+    "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-115mm-u5ts", 
+    "type": "weapon", 
+    "weaponName": "115mmU5TS", 
+    "ammo": [{"AP": "7,6,5,4,3"}, {"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-125mmd81", 
+    "type": "weapon", 
+    "weaponName": "125mmD81", 
+    "ammo": [{"AP": "8,7,6,5,4"}, {"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-at-3-sagger", 
+    "type": "weapon", 
+    "weaponName": "AT-3 Sagger", 
+    "ammo": [{"AP": "-,-,5,5,5"}],
+    "notes": "*No effect under 30\"" 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-at-4-spigot", 
+    "type": "weapon", 
+    "weaponName": "AT-4 Spigot", 
+    "ammo": [{"AP": "-,6,6,6,6"}],
+    "notes": "No effect under 30\""
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-at-5-spandrel", 
+    "type": "weapon", 
+    "weaponName": "AT-5 Spandrel", 
+    "ammo": [{"AP": "-,7,7,7,7"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-at-6-spiral", 
+    "type": "weapon", 
+    "weaponName": "AT-6 Spiral", 
+    "ammo": [{"AP": "-,8,8,8,8"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-at-8-songster", 
+    "type": "weapon", 
+    "weaponName": "AT-8 Songster", 
+    "ammo": [{"AP": "-,7,7,7,7"}],
+    "notes": "**No effect under 20\""
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-rpg-7", 
+    "type": "weapon", 
+    "weaponName": "RPG-7", 
+    "ammo": [{"AP": "3,-,-,-,-"}]
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-ub-32-57mm", 
+    "type": "weapon", 
+    "weaponName": "UB-32 (57mm)", 
+    "ammo": [{"HE": "Various, 2,2,2,2,2"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-s24-240mm", 
+    "type": "weapon", 
+    "weaponName": "S24 (240mm)", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-bm-21-122mm", 
+    "type": "weapon", 
+    "weaponName": "BM 21 (122mm)", 
+    "ammo": [{"HE": "Heavy, 4,4,4,4,4"}] 
+  }, 
+  { 
+    "equipmentId": "wp-lwp-centag-bm-27-220mm", 
+    "type": "weapon", 
+    "weaponName": "BM 27 (220mm)", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+ { 
+    "equipmentId": "wp-lwp-centag-sa-6-gainful", 
+    "type": "weapon", 
+    "weaponName": "SA 6 Gainful", 
+    "ammo": [{"HE": "Heavy, 6,6,6,6,6"}] 
+  }, 
+    { 
+    "equipmentId": "wp-lwp-centag-sa-7-grail", 
+    "type": "weapon", 
+    "weaponName": "SA 7 Grail", 
+    "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
+  }, 
+     { 
+    "equipmentId": "wp-lwp-centag-sa-8-gecko", 
+    "type": "weapon", 
+    "weaponName": "SA 8 Gecko", 
+    "ammo": [{"HE": "Light, 5,5,5,5,5"}] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-sa-9-gaskin", 
+    "type": "weapon", 
+    "weaponName": "SA 9 Gaskin", 
+    "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
+  }, 
+      { 
+    "equipmentId": "wp-lwp-centag-sa-11-gadfly", 
+    "type": "weapon", 
+    "weaponName": "SA 11 Gadfly", 
+    "ammo": [{"HE": "Very Heavy, 8,8,8,8,8"}] 
+  }, 
+    { 
+    "equipmentId": "wp-lwp-centag-sa-13-gopher", 
+    "type": "weapon", 
+    "weaponName": "SA 13 Gopher", 
+    "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-82mm-mortar", 
+    "type": "weapon", 
+    "weaponName": "82mm Mortar", 
+    "ammo": [{"HE": "Light, 1,1,1,1,1"}] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-120mm-mortar", 
+    "type": "weapon", 
+    "weaponName": "120mm Mortar", 
+    "ammo": [{"HE": "Medium, 2,2,2,2,2"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-132mm", 
+    "type": "weapon", 
+    "weaponName": "132mm", 
+    "ammo": [{"HE": "Medium, 4,4,4,4,4"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-152mm", 
+    "type": "weapon", 
+    "weaponName": "152mm", 
+    "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-203mm", 
+    "type": "weapon", 
+    "weaponName": "203mm", 
+    "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
+  },
+
+  { 
+    "equipmentId": "wp-lwp-centag-infantry-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-infantry-anti-tank-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Anti-Tank Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-infantry-command-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Command Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-infantry-weapons-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Command Team (without wepaon)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-infantry-spkm-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry sPKM Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "High", "range": 40}] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-infantry-ag-17-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry AG-17 Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium (or Light HE)", "range": 30}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-infantry-sniper-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry Sniper Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-vehicle-mg-1", 
+    "type": "infantry", 
+    "infantryName": "Vehicle MG (Co-axial/Hull)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 30}] 
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-vehicle-mg-2", 
+    "type": "infantry", 
+    "infantryName": "Vehicle MG (Pintle/Turret/Door)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+       { 
+    "equipmentId": "wp-lwp-centag-vehicle-mg-3", 
+    "type": "infantry", 
+    "infantryName": "Vehicle Multiple MGs", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+        { 
+    "equipmentId": "wp-lwp-centag-vehicle-gatling-mg", 
+    "type": "Aircraft", 
+    "infantryName": "Gatling MGs", 
+    "weapons": [{"rof": "High*", "range": 30}],
+    "notes": "*May roll twice for each attack"
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-vehicle-quad-23mm", 
+    "type": "Vehicle", 
+    "infantryName": "Quad 23mm Cannons", 
+    "weapons": [{"rof": "High*", "range": 50}],
+    "notes": "*May roll twice for each attack"
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-vehicle-30mm-cannon", 
+    "type": "Vehicle", 
+    "infantryName": "30mmm Cannon", 
+    "weapons": [{"rof": "High*", "range": 50}]
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-vehicle-flamethrower", 
+    "infantryName": "Flamethrower", 
+    "weapons": [{"rof": "Very Heaavy HE", "range": 10}]
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-iuaz-967", 
+    "type": "vehicle", 
+    "vehicleName": "IuAZ-967", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+     { 
+    "equipmentId": "wp-lwp-centag-land-rover", 
+    "type": "vehicle", 
+    "vehicleName": "Land Rover", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-uaz-469", 
+    "type": "vehicle", 
+    "vehicleName": "UAZ-469", 
+    "movement": [{"cat": "Wheeled Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+  { 
+    "equipmentId": "wp-lwp-centag-ural-4320", 
+    "type": "vehicle", 
+    "vehicleName": "URAL-4320", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  },
+    { 
+    "equipmentId": "wp-lwp-centag-ural-375", 
+    "type": "vehicle", 
+    "vehicleName": "URAL-375", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  }
+    
+
+
+
+
+    
+  ]
+}
