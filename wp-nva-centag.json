@@ -403,7 +403,7 @@
 
 ],
       "unitComposition": [
-        {"qty": 3, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"},
+        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"},
         {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
       ],
@@ -583,29 +583,28 @@
           ]
          }
       ]
-    },     
-    {
+    },  
+
+{
       "id": "wp-nva-centag-mc-tank-company",
       "name": "Tank Company",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 180,
+      "points": 170,
       "br": 20,
       "morale": "C",
-      "unitComposition": [{"qty": 10, "name": "T-62","equipmentId": "wp-nva-centag-t-62"}],
+      "unitComposition": [{"qty": 10, "name": "T-55","equipmentId": "wp-nva-centag-t-55"}],
       "specialRules": [],
       "optionGroupLimits": [
-{ "groupName": "Upgrades:","options": ["wp-nva-centag-mc-tank-company-1", "wp-nva-centag-mc-tank-company-2","wp-nva-centag-mc-tank-company-3","wp-nva-centag-mc-tank-company-4"], "min": 0, "max": 1 } 
+{ "groupName": "Upgrades:","options": ["wp-nva-centag-mc-tank-company-1", "wp-nva-centag-mc-tank-company-2"], "min": 0, "max": 2 } 
 ],
       "options": [
-        { "id": "wp-nva-centag-mc-tank-company-1", "name": "Replace all T-62 with T-64A", "points": 30, "br": 0, "composition": [{"qty": 10, "name": "T-64A", "mode": "modify", "replaces": "T-62","equipmentId": "wp-nva-centag-t-64a" }] }, 
-        { "id": "wp-nva-centag-mc-tank-company-2", "name": "Replace all T-62 with T-64B", "points": 120, "br": 0, "composition": [{"qty": 10, "name": "T-64B", "mode": "modify", "replaces": "T-62","equipmentId": "wp-nva-centag-t-64b" }] },
-        { "id": "wp-nva-centag-mc-tank-company-3", "name": "Replace all T-62 with T-80", "points": 60, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80", "mode": "modify", "replaces": "T-62","equipmentId": "wp-nva-centag-t-80" }] },
-        { "id": "wp-nva-centag-mc-tank-company-4", "name": "Replace all T-62 with T-80B", "points": 180, "br": 0, "restricted": "yes", "composition": [{"qty": 10, "name": "T-80B", "mode": "modify", "replaces": "T-62","equipmentId": "wp-nva-centag-t-80b" }] },
-        { "id": "wp-nva-centag-mc-tank-company-5", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
+        { "id": "wp-nva-centag-mc-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-nva-centag-t-72m1" }] }, 
+        { "id": "wp-nva-centag-mc-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
       ]
     },
+
    
    {
       "id": "wp-nva-centag-mc-battlegroup-commander",
@@ -617,25 +616,262 @@
       "br": 4,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team" }
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team" },
+        {"qty": 1, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"}
       ],
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
-        { "id": "wp-nva-centag-mc-battlegroup-commander-1", "name": "BMP-1K", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "BMP-1k","mode": "append", "equipmentId": "wp-nva-centag-bmp-1k"}] }, 
-        { "id": "wp-nva-centag-mc-battlegroup-commander-2", "name": "BMP-2K", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "BMP-2k", "mode": "append","equipmentId": "wp-nva-centag-bmp-2k"}] },
-       { "id": "wp-nva-centag-mc-battlegroup-commander-3", "name": "T-62k", "points": 2, "br": 1, "composition": [{"qty": 1, "name": "T-62K", "equipmentId": "wp-nva-centag-t-62k" }] }, 
-        { "id": "wp-nva-centag-mc-battlegroup-commander-4", "name": "T-64AK", "points": 5, "br": 1, "composition": [{"qty": 1, "name": "T-64AK", "equipmentId": "wp-nva-centag-t-64ak" }] },
-{ "id": "wp-nva-centag-mc-battlegroup-commander-5", "name": "T-64BK", "points": 14, "br": 1, "composition": [{"qty": 1, "name": "T-64BK", "equipmentId": "wp-nva-centag-t-64b" }] },
-        { "id": "wp-nva-centag-mc-battlegroup-commander-6", "name": "T-80K", "points": 8, "br": 1, "restricted": "yes", "composition": [{"qty": 1, "name": "T-80K",  "equipmentId": "wp-nva-centag-t-80k" }] },
-        { "id": "wp-nva-centag-mc-battlegroup-commander-7", "name": "T-80BK", "points": 20, "br": 0, "restricted": "yes", "composition": [{"qty": 1, "name": "T-80BK", "equipmentId": "wp-nva-centag-t-80bk" }] }
+       { "id": "wp-nva-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1, "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-nva-centag-t-55ak" }] }, 
+        { "id": "wp-nva-centag-mc-battlegroup-commander-4", "name": "T-72M1k", "points": 11, "br": 1, "composition": [{"qty": 1, "name": "T-72M1K", "equipmentId": "wp-nva-centag-t-72M1k" }] }
        
       ],
 "optionGroupLimits": [
 
-{ "groupName": "Choose transport:","options": ["wp-nva-centag-mc-battlegroup-commander-1", "wp-nva-centag-mc-battlegroup-commander-2"], "min": 1, "max": 1 },
-{ "groupName": "Replace Infantry Command Team and BMP with:","options": ["wp-nva-centag-mc-battlegroup-commander-3", "wp-nva-centag-mc-battlegroup-commander-4", "wp-nva-centag-mc-battlegroup-commander-5", "wp-nva-centag-mc-battlegroup-commander-6", "wp-nva-centag-mc-battlegroup-commander-7"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and BMP with:","options": ["wp-nva-centag-mc-battlegroup-commander-3", "wp-nva-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
 ]
     },
+{
+      "id": "wp-nva-centag-mc-military-police-team",
+      "name": "Military Police Team",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team" },
+        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-nva-centag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Traffic Control"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "wp-nva-centag-mc-motorised-rifle-company",
+      "name": "Motorised Rifle Company",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 132,
+      "br": 30,
+      "morale": "C",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
+      "optionGroupLimits": [
+
+{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-nva-centag-mc-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
+         
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-nva-centag-mc-motorised-rifle-company-4", "wp-nva-centag-mc-motorised-rifle-company-5", "wp-nva-centag-mc-motorised-rifle-company-6", "wp-nva-centag-mc-motorised-rifle-company-7", "wp-nva-centag-mc-motorised-rifle-company-8", "wp-nva-centag-mc-motorised-rifle-company-9"], "min": 0, "max": 2 },
+ 
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 2", "options": ["wp-nva-centag-mc-motorised-rifle-company-10", "wp-nva-centag-mc-motorised-rifle-company-11", "wp-nva-centag-mc-motorised-rifle-company-12", "wp-nva-centag-mc-motorised-rifle-company-13", "wp-nva-centag-mc-motorised-rifle-company-14", "wp-nva-centag-mc-motorised-rifle-company-15"], "min": 0, "max": 2 } ,
+
+{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 3", "options": ["wp-nva-centag-mc-motorised-rifle-company-16", "wp-nva-centag-mc-motorised-rifle-company-17", "wp-nva-centag-mc-motorised-rifle-company-18", "wp-nva-centag-mc-motorised-rifle-company-19", "wp-nva-centag-mc-motorised-rifle-company-20", "wp-nva-centag-mc-motorised-rifle-company-21"], "min": 0, "max": 2 }
+
+],
+      "unitComposition": [
+        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"},
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-1",
+          "name": "BMP-1",
+          "points": 108,
+          "br": 0,
+          "composition": [ 
+          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-nva-centag-bmp-1"}
+          ]
+        },
+
+        
+         {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-4",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-5",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-6",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-7",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-8",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-9",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-sniper-team"}  
+          ]
+         },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-10",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-11",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-12",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-13",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-14",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-15",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-sniper-team"}  
+          ]
+         },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-16",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-spkm-team"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-17",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-3-sagger"} 
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-18",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-4-spigot"}  
+          ]
+        },
+{
+          "id": "wp-nva-centag-mc-motorised-rifle-company-19",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-ag-17-team"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-20",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-sa-7-grail"}  
+          ]
+        },
+        {
+          "id": "wp-nva-centag-mc-motorised-rifle-company-21",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-sniper-team"}  
+          ]
+         }
+      ]
+    },  
+{
+      "id": "wp-nva-centag-mc-self-propelled-guided-weapons-carrier-section",
+      "name": "Self Propelled Guided Weapons Carrier Section", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 36,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "wp-nva-centag-brdm-2-malyutka" }
+      ],
+      "specialRules": [{"name": "Ambush"}]
+      
+    },
+   
+
+
+   
 {
       "id": "wp-nva-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
@@ -839,55 +1075,8 @@
         
       ]
     },
-{
-      "id": "wp-nva-centag-mc-military-police-team",
-      "name": "Military Police Team",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team" },
-        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-nva-centag-uaz-469"}
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Traffic Control"}
-      ],
-      
-      "options": []
-    },
-	 {
-      "id": "wp-nva-centag-mc-guided-weapons-carrier-section",
-      "name": "Guided Weapons Carrier Section", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 36,
-      "br": 4,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "wp-nva-centag-brdm-2-malyutka" }
-      ],
-      "specialRules": [{"name": "Ambush"}],
-      "optionGroupLimits": [
 
-{ "groupName": "replace both with:", "options": ["wp-nva-centag-mc-guided-weapons-carrier-section-1"], "min": 0, "max": 1 }
-	  ],
-      "options": [
-		  {
-          "id": "wp-nva-centag-mc-guided-weapons-carrier-section-1",
-          "name": "BRDM-2 AT-5 Konkurs",
-          "points": 16,
-          "br": 0, 
-          "composition": [
-           {"qty": 2, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "wp-nva-centag-brdm-2-konkurs"}  
-          ]
-        }
-	  ]
-    },
+	 
 {
       "id": "wp-nva-centag-mc-tactical-command-centre",
       "name": "Tactical Command Centre",
@@ -1619,6 +1808,15 @@
     "weapons": [{"weapon": "100mm-D10", "mount": "Turret","equipmentId": "wp-nva-centag-100mm-d10"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": [] 
   },
+     { 
+    "equipmentId": "wp-nva-centag-t-55ak", 
+    "type": "vehicle", 
+    "vehicleName": "T-55AK", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "100mm-D10", "mount": "Turret","equipmentId": "wp-nva-centag-100mm-d10"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
 	  { 
     "equipmentId": "wp-nva-centag-t-62", 
     "type": "vehicle", 
@@ -1659,6 +1857,14 @@
     "equipmentId": "wp-nva-centag-t-72m1", 
     "type": "vehicle", 
     "vehicleName": "T-72M1", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+      { 
+    "equipmentId": "wp-nva-centag-t-72m1k", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1K", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
     "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
