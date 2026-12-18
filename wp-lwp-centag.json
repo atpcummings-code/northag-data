@@ -622,10 +622,10 @@
       "points": 132,
       "br": 30,
       "morale": "C",
-      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
+      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 OT-64",
       "optionGroupLimits": [
 
-{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-lwp-centag-mc-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
+{ "groupName": "Replace all OT-64 with OT-62", "options": ["wp-lwp-centag-mc-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
          
 { "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-lwp-centag-mc-motorised-rifle-company-4", "wp-lwp-centag-mc-motorised-rifle-company-5", "wp-lwp-centag-mc-motorised-rifle-company-6", "wp-lwp-centag-mc-motorised-rifle-company-7", "wp-lwp-centag-mc-motorised-rifle-company-8", "wp-lwp-centag-mc-motorised-rifle-company-9"], "min": 0, "max": 2 },
  
@@ -635,7 +635,7 @@
 
 ],
       "unitComposition": [
-        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-lwp-centag-btr-70"},
+        {"qty": 9, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},
         {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
       ],
@@ -643,11 +643,11 @@
       "options": [
         {
           "id": "wp-lwp-centag-mc-motorised-rifle-company-1",
-          "name": "BMP-1",
-          "points": 108,
+          "name": "OT-62",
+          "points": 18,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-lwp-centag-bmp-1"}
+          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"}
           ]
         },
 
@@ -815,7 +815,7 @@
           ]
          }
       ]
-    },  
+    },   
 {
       "id": "wp-lwp-centag-mc-self-propelled-guided-weapons-carrier-section",
       "name": "Self Propelled Guided Weapons Carrier Section", 
