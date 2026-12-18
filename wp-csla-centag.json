@@ -36,7 +36,7 @@
       "morale": "C",
       "unitComposition": [
         
-        {"qty": 2, "name": "M57 57mm Autocannon","equipmentId": "wp-csla-centag-m57-praga"},{"qty": 2, "name": "Praga v3 Prime Movers","equipmentId": "wp-csla-centag-ural-4320"},
+        {"qty": 2, "name": "M57 57mm Autocannon","equipmentId": "wp-csla-centag-m57-praga"},{"qty": 2, "name": "Praga v3 Prime Movers","equipmentId": "wp-csla-centag-ural-4320"}
       ],
       "specialRules": [
         {"name": "AA"}
@@ -47,7 +47,7 @@
 ],  
     "options": [
 		{
-		  "qty": 2
+		  "qty": 2,
           "id": "wp-csla-centag-fsu-air-defence-battery-1",
           "name": "Replace both M57 57mm Praga v3 Prime Movers with two M53/59 30mm Cannons",
           "points": 0,
@@ -79,7 +79,8 @@
   "optionGroupLimits": [
 { "options": ["wp-csla-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 } 
 
-],
+]
+   },
 	   {
       "id": "wp-csla-centag-fsu-armoured-car-patrol-a",
       "name": "Armoured Car Patrol",
@@ -1623,7 +1624,6 @@
     "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Capacity 1","Amphibious"] 
   },
-	  wp-csla-centag-ur-67
 	  { 
     "equipmentId": "wp-csla-centag-ur-67", 
     "type": "vehicle", 
@@ -1693,9 +1693,8 @@
     "vehicleName": "BPzV", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [],
     "specialRules": ["Ground Survelliance Radar","Scout","ATGM"],
-	"weapons": [ {"weapon": "73mm", "mount": "Turret", "equipmentId": "wp-csla-centag-73mm-grom"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "wp-csla-centag-at-3-sagger"}],	 
+	"weapons": [ {"weapon": "73mm", "mount": "Turret", "equipmentId": "wp-csla-centag-73mm-grom"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "wp-csla-centag-at-3-sagger"}]
   },
 { 
     "equipmentId": "wp-csla-centag-brem-1", 
