@@ -32,35 +32,13 @@
   "options": [
 {
           "id": "wp-nva-centag-fsu-tank-platoon-1",
-          "name": "Replace all PT-76Bs with:",
+          "name": "Replace all PT-76Bs with T-72Ms",
           "points": 6,
           "br": 1,
           
           "composition": 
           [ 
           {"qty": 2, "name": "T-72M","equipmentId": "wp-nva-centag-t-72m"}
-          ]
-},
-{
-          "id": "wp-nva-centag-fsu-tank-recce-patrol-2",
-          "name": "T-80",
-          "points": 6,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "T-80","equipmentId": "wp-nva-centag-t-80"}
-          ]
-},
-{
-          "id": "wp-nva-centag-fsu-tank-recce-patrol-3",
-          "name": "T-80B",
-          "points": 30,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "T-80B","equipmentId": "wp-nva-centag-t-80b"}
           ]
 }
 
@@ -1849,7 +1827,24 @@
     "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "wp-nva-centag-at-8-songster"}],
     "specialRules": ["ATGM"] 
   }, 
-	  { 
+
+{ 
+    "equipmentId": "wp-nva-centag-t-72m", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+    { 
+    "equipmentId": "wp-nva-centag-t-72m1", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
+  },
+  { 
     "equipmentId": "wp-nva-centag-t-80", 
     "type": "vehicle", 
     "vehicleName": "T-80", 
@@ -2457,5 +2452,11 @@
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 4"] 
   }
+    
+
+
+
+
+    
   ]
 }
