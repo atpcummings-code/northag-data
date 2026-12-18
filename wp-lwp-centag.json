@@ -586,8 +586,8 @@
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
 		 { "id": "wp-lwp-centag-mc-battlegroup-commander-2", "name": "OT-62", "points": 2, "br": 0, "composition": [{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },{"qty": 1, "name": "OT-62", "equipmentId": "wp-lwp-centag-ot-62" }] }, 
-       { "id": "wp-lwp-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1, "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-lwp-centag-t-55ak" }] }, 
-        { "id": "wp-lwp-centag-mc-battlegroup-commander-4", "name": "T-72Mk", "points": 10, "br": 1, "composition": [{"qty": 1, "name": "T-72MK", "equipmentId": "wp-lwp-centag-t-72mk" }] }
+       { "id": "wp-lwp-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1,"excludes": ["OT-62"], "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-lwp-centag-t-55ak" }] }, 
+        { "id": "wp-lwp-centag-mc-battlegroup-commander-4", "name": "T-72Mk", "points": 10, "br": 1,"excludes": ["OT-62"], "composition": [{"qty": 1, "name": "T-72MK", "equipmentId": "wp-lwp-centag-t-72mk" }] }
        
       ],
 "optionGroupLimits": [
