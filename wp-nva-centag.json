@@ -381,6 +381,8 @@
         { "id": "wp-nva-centag-vu-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
       ]
     },
+
+	 
     {
       "id": "wp-nva-centag-vu-motorised-rifle-company",
       "name": "Motorised Rifle Company",
@@ -415,7 +417,9 @@
           "points": 108,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-nva-centag-bmp-1"}
+          {"qty": 9, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1"},
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
           ]
         },
 
@@ -684,7 +688,9 @@
           "points": 108,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "BMP-1", "mode": "append","equipmentId": "wp-nva-centag-bmp-1"}
+          {"qty": 3, "name": "BMP-1", "equipmentId": "wp-nva-centag-bmp-1"},
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
           ]
         },
 
