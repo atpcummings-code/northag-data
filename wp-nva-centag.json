@@ -622,7 +622,7 @@
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
        { "id": "wp-nva-centag-mc-battlegroup-commander-3", "name": "T-55AK", "points": 4, "br": 1, "composition": [{"qty": 1, "name": "T-55AK", "equipmentId": "wp-nva-centag-t-55ak" }] }, 
-        { "id": "wp-nva-centag-mc-battlegroup-commander-4", "name": "T-72M1k", "points": 11, "br": 1, "composition": [{"qty": 1, "name": "T-72M1K", "equipmentId": "wp-nva-centag-t-72M1k" }] }
+        { "id": "wp-nva-centag-mc-battlegroup-commander-4", "name": "T-72M1K", "points": 11, "br": 1, "composition": [{"qty": 1, "name": "T-72M1K", "equipmentId": "wp-nva-centag-t-72m1k" }] }
        
       ],
 "optionGroupLimits": [
