@@ -932,7 +932,7 @@
       "br": 0,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "MT-LB Ambulance", "equipmentId": "wp-csla-centag-mt-lb-ambulance" }
+        {"qty": 1, "name": "BMP-1 Ambulance (AMB-S)", "equipmentId": "wp-csla-centag-bmp-1-ambulance-amb-s" }
        ],
       "specialRules": [
         {"name": "Ambulance"}
@@ -966,31 +966,17 @@
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 2,
-      "points": 12,
+      "points": 7,
       "br": 1,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "ZSU-23-4 Shilka","equipmentId": "wp-csla-centag-zsu-234-shilka" }
+        {"qty": 2, "name": "M53/59 twin 30mm Cannons.","equipmentId": "wp-csla-centag-m53-59" }
       ],
       "specialRules": [
         {"name": "AA"}
       ]
 },
-    {
-      "id": "wp-csla-centag-mc-surface-to-air-missile-launcher",
-      "name": "Surface to Air Missile Launcher", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "SA-9 Gaskin","equipmentId": "wp-csla-centag-sa-9-gaskin" }
-      ],
-      "specialRules": [{"name": "AA"}]
-    },
-    {
+     {
       "id": "wp-csla-centag-mc-armoured-engineer-vehicle",
       "name": "Armoured Engineer Vehicle", 
       "category": "Main Column",
@@ -1000,7 +986,7 @@
       "br": 1,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "T-55A Engineer Tank","equipmentId": "wp-csla-centag-t-55a-engineer" }
+        {"qty": 1, "name": "UR-67","equipmentId": "wp-csla-centag-ur-67" }
       ],
       "specialRules": [
         {"name": "Engineer"}
@@ -1202,7 +1188,49 @@
       "specialRules": [],
       "options": []
     },
-   
+   {
+      "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike",
+      "name": "Timed SU-25 Frogfoot Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-25 armed with 8 medium bombs or 4 large bombs, or four UB 32 rocket pods bombs.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-csla-centag-afs-timed-su-25-fitter-air-strike-1", "wp-csla-centag-afs-timed-su-25-fitter-air-strike-2","wp-csla-centag-afs-timed-su-25-fitter-air-strike-3"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-1",
+          "name": "12 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
+          ]
+        },
+
+		  {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-3",
+          "name": "four UB 32 rocket pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-3"},{"qty": 4, "name": "four UB 32 rocket pods"}
+          ]
+        }
+      ]
+    },
    
 	 {
       "id": "wp-csla-centag-afs-timed-su-17-fitter-air-strike",
@@ -1595,7 +1623,17 @@
     "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Capacity 1","Amphibious"] 
   },
+	  wp-csla-centag-ur-67
 	  { 
+    "equipmentId": "wp-csla-centag-ur-67", 
+    "type": "vehicle", 
+    "vehicleName": "UR-67", 
+    "movement": [{"cat": "Slow Track", "move": "86\"/10\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Mine Clearance"] 
+  },
+{ 
     "equipmentId": "wp-csla-centag-arcv-2", 
     "type": "vehicle", 
     "vehicleName": "ARCV-2", 
@@ -1612,6 +1650,15 @@
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [],
     "specialRules": ["Ambulance"] 
+  },
+	  { 
+    "equipmentId": "wp-csla-centag-ot-810", 
+    "type": "vehicle", 
+    "vehicleName": "OT-810", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Scout"] 
   },
     	  { 
     "equipmentId": "wp-csla-centag-ot-64", 
