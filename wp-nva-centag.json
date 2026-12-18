@@ -96,7 +96,7 @@
 }
 ]
     },
-{
+   {
       "id": "wp-nva-centag-fsu-armoured-car-patrol",
       "name": "Armoured Car Patrol",
       "category": "Forward Screen Units",
@@ -130,16 +130,28 @@
 }
 ]
 },
-
-
-
-
-
-
-
-
-
-   
+{
+      "id": "wp-nva-centag-fsu-special-warfare-infiltration-patrol",
+      "name": "Special Warfare Infiltration Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 54,
+      "br": 5,
+      "morale": "E",
+      "unitComposition": [
+        {"qty": 1, "name": "M48","equipmentId": "wp-nva-centag-m-48" },
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-nva-centag-infantry-anti-tank-team" },
+        {"qty": 1, "name": "M113","equipmentId": "wp-nva-centag-m-113"}
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"},
+        {"name": "Behind Enemy Lines"}
+      ]
+  
+}, 
     {
       "id": "wp-nva-centag-fsu-dismounted-motor-rifle-platoon",
       "name": "Dismounted Motor Rifle Platoon",
@@ -195,7 +207,30 @@
         }
       ]
     },
-{
+
+
+
+   {
+      "id": "wp-nva-centag-fsu-smg-dug-out",
+      "name": "sMG Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 9,
+      "morale": "C",
+      "br": 1,
+      "notes": "",
+      "unitComposition": [
+         {"qty": 1, "name": "Infantry Weapons Team with a tripod PKM sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "wp-nva-centag-infantry-spkm-team"}
+        
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+        {"name": "Dug-in"}
+      ],
+      "options": []
+    },
+   {
       "id": "wp-nva-centag-fsu-sniper-hideout",
       "name": "Sniper-Hideout",
       "category": "Forward Screen Units",
@@ -210,11 +245,13 @@
       "specialRules": [
         {"name": "Sniper"},
          {"name": "Behind Enemy Lines"},
+        {"name": "Ambush"},
          {"name": "Forward Deployed"}
       ],
       
       "options": []
     },
+
 
   {
       "id": "wp-nva-centag-fsu-brm-1-patrol",
@@ -389,26 +426,7 @@
       
       "options": []
     },
-        {
-      "id": "wp-nva-centag-fsu-smg-dug-out",
-      "name": "sMG Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 9,
-      "morale": "C",
-      "br": 1,
-      "notes": "",
-      "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a tripod PKM (Infantry sPKM Team) deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "wp-nva-centag-infantry-spkm-team"}
         
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-        {"name": "Dug-in"}
-      ],
-      "options": []
-    },
     
 
 
@@ -1843,6 +1861,24 @@
     "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "AT-8 Kobra (2)", "mount": "Turret","equipmentId": "wp-nva-centag-at-8-songster"}],
     "specialRules": ["ATGM"] 
   }, 
+       { 
+    "equipmentId": "wp-nva-centag-m-48", 
+    "type": "vehicle", 
+    "vehicleName": "M48", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "wp-nva-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Advanced Gunnery"] 
+  }, 
+       { 
+    "equipmentId": "wp-nva-centag-m-113", 
+    "type": "vehicle", 
+    "vehicleName": "M113", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Cap2"] 
+  }, 
 { 
     "equipmentId": "wp-nva-centag-bmp-1", 
     "type": "vehicle", 
@@ -2153,6 +2189,12 @@
     "type": "weapon", 
     "weaponName": "100mm T-12", 
     "ammo": [{"AP": "6,5,4,3,2"}, {"HE": "Medium, 3,3,3,3,3"}] 
+  },
+    { 
+    "equipmentId": "wp-nva-centag-105mml52", 
+    "type": "weapon", 
+    "weaponName": "105mmL52", 
+    "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Medium, 3,3,3,3,3"}] 
   },
   { 
     "equipmentId": "wp-nva-centag-115mm-u5ts", 
