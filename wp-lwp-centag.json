@@ -592,7 +592,7 @@
       ],
 "optionGroupLimits": [
 { "groupName": "Replace OT-64 with OT-62:","options": ["wp-lwp-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 },
-{ "groupName": "Replace Infantry Command Team and BTR with:","options": ["wp-lwp-centag-mc-battlegroup-commander-3", "wp-lwp-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and APC with:","options": ["wp-lwp-centag-mc-battlegroup-commander-3", "wp-lwp-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
 ]
     },
 {
@@ -1276,12 +1276,12 @@
           ]
         },
           {
-          "id": "wp-lwp-centag-afs-timed-mi-23-flogger-air-strike-2",
+          "id": "wp-lwp-centag-afs-timed-mig-23-flogger-air-strike-2",
           "name": "2 UB 32 Rocket Pods",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "SU-17 Flogger","equipmentId": "wp-lwp-centag-mi-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+              {"qty": 1, "name": "MIG-23 Flogger","equipmentId": "wp-lwp-centag-mig-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
           ]
         }
       ]
