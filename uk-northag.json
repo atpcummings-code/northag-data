@@ -627,7 +627,7 @@
       ],
 "optionGroupLimits": [
 
-{ "groupName": "Replace Infantry Command Team and BMP with:","options": ["wp-nva-centag-mc-battlegroup-commander-3", "wp-nva-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and BTR with:","options": ["wp-nva-centag-mc-battlegroup-commander-3", "wp-nva-centag-mc-battlegroup-commander-4"], "min": 0, "max": 1 }
 ]
     },
 {
