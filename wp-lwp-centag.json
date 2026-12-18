@@ -908,7 +908,7 @@
           "points": 5,
           "br": 1,
            "composition": [ 
-          {"qty": 1, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" }   
+          {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },{"qty": 1, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"}   
 		   ]
 		},
 		  {
@@ -917,7 +917,7 @@
           "points": 7,
           "br": 1,
            "composition": [ 
-          {"qty": 1, "name": "OT-62", "equipmentId": "wp-lwp-centag-ot-62"},{"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" }   
+          {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-lwp-centag-infantry-command-team" },{"qty": 1, "name": "OT-62", "equipmentId": "wp-lwp-centag-ot-62"}   
 		   ]
 		}
       ]
