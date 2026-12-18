@@ -55,7 +55,7 @@
       "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-nva-centag-infantry-fire-team" },
-        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-nva-centag-infantry-anti-tank-team" },
         {"qty": 1, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1"}
       ],
       "specialRules": [
