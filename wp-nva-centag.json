@@ -19,7 +19,7 @@
         {
           "qty": 3,
           "name": "PT-76B",
-          "equipmentId": "wp-nva-centag-t-64a"
+          "equipmentId": "wp-nva-centag-pt-76b"
         }
       ],
       "specialRules": [
@@ -1517,6 +1517,16 @@
     "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
     "weapons": [{"weapon": "125mmD81", "mount": "Turret","equipmentId": "wp-nva-centag-125mmd81"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}]
   },
+    { 
+    "equipmentId": "wp-nva-centag-pt-76b", 
+    "type": "vehicle", 
+    "vehicleName": "T-72M1K", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
+    "weapons": [{"weapon": "76mmD-56T", "mount": "Turret","equipmentId": "wp-nva-centag-76mm-d56t"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+      "specialRules": ["Scout","Amphibious"] 
+  },
+    
   { 
     "equipmentId": "wp-nva-centag-t-80", 
     "type": "vehicle", 
@@ -1902,6 +1912,14 @@
     "weaponName": "73mm Grom", 
     "ammo": [{"AP": "2,2,2,-,-"}, {"HE": "Light, 1,1,1,-,-"}] 
   },
+    
+{ 
+    "equipmentId": "wp-nva-centag-76mm-d56t", 
+    "type": "weapon", 
+    "weaponName": "76mmD-56T", 
+    "ammo": [{"AP": "3,2,2,1,-"}, {"HE": "Light, 1,1,1,1,1"}] 
+  },
+    
   { 
     "equipmentId": "wp-nva-centag-100mm-d10", 
     "type": "weapon", 
