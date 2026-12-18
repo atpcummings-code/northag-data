@@ -653,7 +653,7 @@
 {
       "id": "wp-nva-centag-mc-motorised-rifle-company",
       "name": "Motorised Rifle Company",
-      "category": "Vanguard Unit",
+      "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
       "points": 132,
@@ -868,14 +868,54 @@
       "specialRules": [{"name": "Ambush"}]
       
     },
-   
-
-
-   
-{
-      "id": "wp-nva-centag-mc-forward-observation-officer",
-      "name": "Forward Observation Officer",
+   {
+      "id": "wp-nva-centag-mc-close-support self-propelled-gun-battery",
+      "name": "Close Support Self Propelled Gun Battery", 
       "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 26,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "2S1 Gvozdika SPG","equipmentId": "wp-nva-centag-2s1-gvozdika" }
+      ],
+      "specialRules": [{"name": "May not use indirect fire"}]
+      
+    },
+{
+      "id": "wp-nva-centag-mc-tactical-operations-centre",
+      "name": "Tactical Operations Centre",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team"},
+{"qty": 1, "name": "OT-64A","equipmentId": "wp-nva-centag-ot-64a"}
+
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Communications"}
+      ],
+      "unlocks": [
+"wp-nva-centag-mc-forward-air-controller",
+"wp-nva-centag-mc-electronic-warfare-team",
+"wp-nva-centag-mc-supply-truck",
+"wp-nva-centag-mc-ambulance"
+      ],
+      
+      "options": []
+        },
+ 
+{
+      "id": "wp-nva-centag-mc-forward-air-controller",
+      "name": "Forward Air Controller",
+      "category": "Main Column",
+    "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
       "points": 12,
@@ -887,35 +927,79 @@
       ],
       "specialRules": [
         {"name": "Officer"},
-         {"name": "Mortar Spotter"}
+         {"name": "Air Spotter"}
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["wp-nva-centag-mc-forward-observation-officer-1", "wp-nva-centag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["wp-nva-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "wp-nva-centag-mc-forward-observation-officer-1",
-          "name": "BTR-60",
-          "points": 4,
+          "id": "wp-nva-centag-mc-forward-air-controller-1",
+          "name": "BTR-70",
+          "points": 5,
           "br": 1,
            "composition": [ 
-          {"qty": 1, "name": "BTR-60", "equipmentId": "wp-nva-centag-btr-60"}    
+          {"qty": 1, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"}    
 		   ]
-		},
-			{
-          "id": "wp-nva-centag-mc-forward-observation-officer-2",
-          "name": "ARCV-2",
-          "points": 4,
-          "br": 1,
-           "composition": [ 
-          {"qty": 1, "name": "ARCV-2","equipmentId": "wp-nva-centag-arcv-2"}
-		   ]
-        }
-
+		}
       ]
     },
+{
+      "id": "wp-nva-centag-mc-supply-truck",
+      "name": "Supply Truck",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 9,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [{"qty": 1, "name": "URAL-4320", "equipmentId": "wp-nva-centag-ural-4320" }],
+      "specialRules": [
+        {"name": "Resupply"}
+      ]
+},
+{
+      "id": "wp-nva-centag-mc-ambulance",
+      "name": "Ambulance",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "MT-LB Ambulance", "equipmentId": "wp-nva-centag-mt-lb-ambulance" }
+       ],
+      "specialRules": [
+        {"name": "Ambulance"}
+      ],
+      "optionGroupLimits": [],
+      "options": []
+},
+{
+      "id": "wp-nva-centag-mc-120mm-mortar-battery",
+      "name": "120mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "120mm Mortar","equipmentId": "wp-nva-centag-120mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+
    {
       "id": "wp-nva-centag-mc-air-defence-tank",
       "name": "Air Defence Tank",
@@ -932,344 +1016,6 @@
         {"name": "AA"}
       ]
 },
-{
-      "id": "wp-nva-centag-mc-motor-rifle-platoon",
-      "name": "Motor Rifle Platoon",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 4,
-      "points": 44,
-      "br": 10,
-      "morale": "C",
-      "notes": "3 Infantry Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-60 or BTR-70.",
-      "optionGroupLimits": [
-
-{ "groupName": "Choose Platoon Transports:", "options": ["wp-nva-centag-mc-motor-rifle-platoon-1", "wp-nva-centag-mc-motor-rifle-platoon-2"], "min": 1, "max": 1 }, 
-{ "groupName": "Add up to 2 Infantry Weapons Teams:", "options": ["wp-nva-centag-mc-motor-rifle-platoon-4", "wp-nva-centag-mc-motor-rifle-platoon-5", "wp-nva-centag-mc-motor-rifle-platoon-6", "wp-nva-centag-mc-motor-rifle-platoon-7", "wp-nva-centag-mc-motor-rifle-platoon-8", "wp-nva-centag-mc-motor-rifle-platoon-9"], "min": 0, "max": 2 },
-{ "groupName": "Choose Transports for Platoon 1 Weapons Teams", "options": ["wp-nva-centag-mc-motor-rifle-platoon-1c", "wp-nva-centag-mc-motor-rifle-platoon-2c"], "min": 1, "max": 1 }, 
-{ "groupName": "Replace all BTRs with:", "options": ["wp-nva-centag-mc-motor-rifle-platoon-3"], "min": 0, "max": 1 },
-{ "groupName": "Replace BMP-1s with BMP-2 (max 1 platoon):", "options": ["wp-nva-centag-mc-motor-rifle-platoon-3a"], "min": 0, "max": 1 }
-
-],
-      "unitComposition": [
-        {"qty": 3, "name": "Infantry Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
-        {"qty": 3, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
-      ],
-      "specialRules": [],
-      "options": [
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-1",
-          "name": "BTR-60",
-          "points": 0,
-          "br": 0,
-          "composition": [ 
-          {"qty": 3, "name": "BTR-60", "mode": "append","equipmentId": "wp-nva-centag-btr-60"}
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-1c",
-          "name": "BTR-60",
-          "points": 0,
-          "br": 0,
-          "requiresAny": ["wp-nva-centag-mc-motor-rifle-platoon-4", "wp-nva-centag-mc-motor-rifle-platoon-5", "wp-nva-centag-mc-motor-rifle-platoon-6", "wp-nva-centag-mc-motor-rifle-platoon-7", "wp-nva-centag-mc-motor-rifle-platoon-8", "wp-nva-centag-mc-motor-rifle-platoon-9"],
-          "composition": [ 
-          {"qty": 1, "name": "BTR-60", "mode": "append","equipmentId": "wp-nva-centag-btr-60"}
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-2",
-          "name": "BTR-70",
-          "points": 0,
-          "br": 0,
-          "composition": [
-            {"qty": 3, "name": "BTR-70", "mode": "append","equipmentId": "wp-nva-centag-btr-70"}
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-2c",
-          "name": "BTR-70",
-          "points": 0,
-          "br": 0,
-          "requiresAny": ["wp-nva-centag-mc-motor-rifle-platoon-4", "wp-nva-centag-mc-motor-rifle-platoon-5", "wp-nva-centag-mc-motor-rifle-platoon-6", "wp-nva-centag-mc-motor-rifle-platoon-7", "wp-nva-centag-mc-motor-rifle-platoon-8", "wp-nva-centag-mc-motor-rifle-platoon-9"],
-          "composition": [
-            {"qty": 1, "name": "BTR-70", "mode": "append","equipmentId": "wp-nva-centag-btr-70"}
-          ]
-        },
-         
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-3",
-          "name": "BMP-1",
-          "points": 36,
-          "br": 0,
-          "composition": [
-            { "name": "BMP-1", "mode": "replace", "replaces": ["BTR-60", "BTR-70"], "keepQty": true,"equipmentId": "wp-nva-centag-bmp-1" }
-          ]
-        },
-		  {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-3a",
-          "name": "BMP-2",
-          "points": 16,
-          "br": 0,
-		"requiresAny": ["wp-nva-centag-mc-motor-rifle-platoon-3"],
-		  "instanceLimit": 1,  
-          "composition": [
-            { "name": "BMP-2", "mode": "replace", "replaces": ["BTR-60", "BTR-70","BMP-1"], "keepQty": true,"equipmentId": "wp-nva-centag-bmp-2" }
-          ]
-        },
-
-        
-         {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-4",
-          "name": "sPKM GPMG Weapons Team",
-          "points": 4,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-spkm-team"}  
-          ]
-        },
-{
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-5",
-          "name": "AT-3 Sagger ATGM Weapons Team",
-          "points": 10,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-3-sagger"} 
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-6",
-          "name": "AT-4 Spigot ATGM Weapons Team",
-          "points": 10,
-          "br": 0,    
-          "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-at-4-spigot"}  
-          ]
-        },
-{
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-7",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-ag-17-team"}  
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-8",
-          "name": "SA-7 Grail AA Weapons Team",
-          "points": 8,
-          "br": 0, 
-          "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-nva-centag-sa-7-grail"}  
-          ]
-        },
-        {
-          "id": "wp-nva-centag-mc-motor-rifle-platoon-9",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 0,  
-          "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-nva-centag-infantry-sniper-team"}  
-          ]
-         }
-        
-      ]
-    },
-
-	 
-{
-      "id": "wp-nva-centag-mc-tactical-command-centre",
-      "name": "Tactical Command Centre",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 3,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team"},
-{"qty": 1, "name": "ARCV-2","equipmentId": "wp-nva-centag-arcv-2"}
-
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Communications"}
-      ],
-      "unlocks": [
-"wp-nva-centag-mc-forward-air-controller",
-"wp-nva-centag-mc-electronic-warfare-team",
-"wp-nva-centag-mc-supply-truck",
-"wp-nva-centag-mc-ambulance"
-      ],
-      
-      "options": []
-        },
-{
-      "id": "wp-nva-centag-mc-forward-air-controller",
-      "name": "Forward Air Controller",
-      "category": "Main Column",
-    "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 12,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team"},
-        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-nva-centag-uaz-469"}
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Air Spotter"}
-      ],
-      "optionGroupLimits": [
-
-{ "groupName": "Replace UAZ 469 with:", "options": ["wp-nva-centag-mc-forward-air-controller-1", "wp-nva-centag-mc-forward-air-controller-2", "wp-nva-centag-mc-forward-air-controller-3"], "min": 0, "max": 1 }
-
-],
-      "options": [
-        {
-          "id": "wp-nva-centag-mc-forward-air-controller-1",
-          "name": "BTR-60R",
-          "points": 5,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "BTR-60R", "mode": "modify", "replaces": "UAZ 469",  "equipmentId": "wp-nva-centag-btr-60r" }  
-            ]
-          },
-       {
-          "id": "wp-nva-centag-mc-forward-air-controller-2",
-          "name": "BMP-1K",
-          "points": 11,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "BMP-1K","mode": "modify", "replaces": "UAZ 469","equipmentId": "wp-nva-centag-bmp-1k" }
-          ]
-            },
-		  {
-          "id": "wp-nva-centag-mc-forward-air-controller-3",
-          "name": "BMP-2K",
-          "points": 11,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "BMP-2K","mode": "modify", "replaces": "UAZ 469","equipmentId": "wp-nva-centag-bmp-2k" }
-          ]
-            }
-          ]
-  },  
-{
-      "id": "wp-nva-centag-mc-electronic-warfare-team",
-      "name": "Electronic Warfare Team",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 3,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-nva-centag-infantry-command-team"}
-       ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Electronic Warfare"}
-      ],
-      "optionGroupLimits": [
-
-{ "groupName": "Choose Transport:","options": ["wp-nva-centag-mc-electronic-warfare-team-1", "wp-nva-centag-mc-electronic-warfare-team-2", "wp-nva-centag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "wp-nva-centag-mc-electronic-warfare-team-1",
-          "name": "BMP-1K",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BMP-1K", "mode": "append","equipmentId": "wp-nva-centag-bmp-1k" }  
-            ]
-          },
-      {
-          "id": "wp-nva-centag-mc-electronic-warfare-team-2",
-          "name": "BMP-2K",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BMP-2K", "mode": "append","equipmentId": "wp-nva-centag-bmp-2k" }  
-            ]
-          },
-		  {
-          "id": "wp-nva-centag-mc-electronic-warfare-team-3",
-          "name": "BTR-60PU",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BTR-60PU", "mode": "append","equipmentId": "wp-nva-centag-btr-60pu" }  
-            ]
-          }
-          ]
-},
-{
-      "id": "wp-nva-centag-mc-supply-truck",
-      "name": "Supply Truck",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 9,
-      "br": 0,
-      "morale": "C",
-      "unitComposition": [],
-	"optionGroupLimits": [
-	{ "groupName": "Choose Truck:","options": ["wp-nva-centag-mc-supply-truck-1", "wp-nva-centag-mc-supply-truck-2"], "min": 1, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "wp-nva-centag-mc-supply-truck-1",
-          "name": "URAL-4320",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "URAL-4320", "mode": "append","equipmentId": "wp-nva-centag-ural-4320" }  
-            ]
-          },
-      {
-          "id": "wp-nva-centag-mc-supply-truck-2",
-          "name": "URAL-375",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "URAL-375", "mode": "append","equipmentId": "wp-nva-centag-ural-375" }  
-            ]
-          }
-		  
-          ],
-      "specialRules": [
-        {"name": "Resupply"}
-      ]
-},
-{
-      "id": "wp-nva-centag-mc-ambulance",
-      "name": "Ambulance",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "C",
-      "unitComposition": [
-       ],
-      "specialRules": [
-        {"name": "Ambulance"}
-      ],
-      "optionGroupLimits": [],
-      "options": []
-},
-    
-    
-
     {
       "id": "wp-nva-centag-mc-surface-to-air-missile-launcher",
       "name": "Surface to Air Missile Launcher", 
@@ -1282,53 +1028,7 @@
       "unitComposition": [
         {"qty": 1, "name": "SA-9 Gaskin","equipmentId": "wp-nva-centag-sa-9-gaskin" }
       ],
-      "specialRules": [{"name": "AA"}],
-      "optionGroupLimits": [
-	{ "groupName": "Replace SA-9 with:","options": ["wp-nva-centag-mc-surface-to-air-missile-launcher-1","wp-nva-centag-mc-surface-to-air-missile-launcher-2","wp-nva-centag-mc-surface-to-air-missile-launcher-3","wp-nva-centag-mc-surface-to-air-missile-launcher-4"], "min": 0, "max": 1 }
-
-],
-      "options": [
-        {
-          "id": "wp-nva-centag-mc-surface-to-air-missile-launcher-1",
-          "name": "SA-13 Gopher",
-          "points": 0,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "SA-9 Gopher","equipmentId": "wp-nva-centag-sa-13-gopher"}
-          ]
-        },
-		  {
-          "id": "wp-nva-centag-mc-surface-to-air-missile-launcher-2",
-          "name": "SA-8 Gecko",
-          "points": 4,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "SA-9 Gopher","equipmentId": "wp-nva-centag-sa-8-gecko"}
-          ]
-        },
-		  {
-          "id": "wp-nva-centag-mc-surface-to-air-missile-launcher-3",
-          "name": "SA-8 Gainful",
-          "points": 6,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "SA-6 Gainful","equipmentId": "wp-nva-centag-sa-6-gainful"}
-          ]
-        },
-		   {
-          "id": "wp-nva-centag-mc-surface-to-air-missile-launcher-4",
-          "name": "SA-11 Gadfly",
-          "points": 10,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "SA-11 Gadfly","equipmentId": "wp-nva-centag-sa-11-gadfly"}
-          ]
-        }
-      ]
+      "specialRules": [{"name": "AA"}]
     },
     {
       "id": "wp-nva-centag-mc-armoured-engineer-vehicle",
@@ -1340,7 +1040,7 @@
       "br": 1,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "UR-67 Mine Clearance vehicle","equipmentId": "wp-nva-centag-ur-67" }
+        {"qty": 1, "name": "SPW 50PK (MRF)","equipmentId": "wp-nva-centag-spw-50pk-mrf" }
       ],
       "specialRules": [
         {"name": "Engineer"}
@@ -1353,20 +1053,20 @@
       "options": [
     {
           "id": "wp-nva-centag-mc-armoured-engineer-vehicle-1",
-          "name": "T-62 with KMT Mine Plough",
+          "name": "T-55 with KMT Mine Plough",
           "points": 10,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "T-62 with KMT Mine Plough","equipmentId": "wp-nva-centag-t-62" }  
+              {"qty": 1, "name": "T-55 with KMT Mine Plough","equipmentId": "wp-nva-centag-t-55" }  
             ]
           },
       {
           "id": "wp-nva-centag-mc-armoured-engineer-vehicle-2",
-          "name": "T-64A with KMT Mine Plough",
+          "name": "T-72M1 with KMT Mine Plough",
           "points": 22,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "T-64A with KMT Mine Plough", "equipmentId": "wp-nva-centag-t-64a" }  
+              {"qty": 1, "name": "T-72M1 with KMT Mine Plough", "equipmentId": "wp-nva-centag-t-72m1" }  
             ]
           }
 		  
@@ -1391,25 +1091,7 @@
       
       "options": []
     },
-  {
-      "id": "wp-nva-centag-mc-120mm-mortar-battery",
-      "name": "120mm Mortar Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 48,
-      "br": 0,
-      "morale": "",
-      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
-      "unitComposition": [
-        {"qty": 4, "name": "120mm Mortar","equipmentId": "wp-nva-centag-120mm-mortar" }
-      ],
-      "specialRules": [
-        {"name": "Off-table"}
-      ],
-      
-      "options": []
-    },
+  
  {
       "id": "wp-nva-centag-afs-cleared-for-chemical-attack",
       "name": "Cleared for Chemical Attack", 
@@ -1455,22 +1137,7 @@
       
       "options": []
     },
-    {
-      "id": "wp-nva-centag-afs-critical-battlefield",
-      "name": "Critical Battlefield", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    {
+   {
       "id": "wp-nva-centag-afs-deployed-smoke-screen",
       "name": "Deployed Smoke Screen", 
       "category": "Additional Fire Support",
@@ -1499,122 +1166,14 @@
       "specialRules": [],
       
       "options": []
-    },	 
-    {
-      "id": "wp-nva-centag-afs-timed-su-25-frogfoot-air-strike",
-      "name": "Timed SU-25 Frogfoot Air Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "points": 30,
-      "br": 0,
-      "morale": "",
-      "notes": "A single air strike by a SU-25 armed with 8 medium bombs or 4 large bombs or 4 UB32 rocket pods.",
-      "unitComposition": [ ],
-      "specialRules": [],
-      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-1", "wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-2","wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-3"], "min": 0, "max": 1 }],
-      "options": [
-        {
-          "id": "wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-1",
-          "name": "8x Medium Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-nva-centag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
-          ]
-        },
-          {
-          "id": "wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-2",
-          "name": "4x Large Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-nva-centag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
-          ]
-        },
-		    {
-          "id": "wp-nva-centag-afs-timed-su-25-frogfoot-air-strike-3",
-          "name": "4x UB32 Rocket Pods",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-nva-centag-su-25-3"},{"qty": 4, "name": "UB32 Rocket Pods"}
-          ]
-        }
-      ]
-    },
-	 {
-      "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike",
-      "name": "Timed SU-17 Fitter Air Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "points": 40,
-      "br": 0,
-      "morale": "",
-      "notes": "A single air strike by a SU-17 armed with 8 medium bombs or 12 medium bombs or 4 cluster bombs.",
-      "unitComposition": [ ],
-      "specialRules": [],
-      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-su-17-fitter-air-strike-1", "wp-nva-centag-afs-timed-su-17-fitter-air-strike-2"], "min": 0, "max": 1 }],
-      "options": [
-        {
-          "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike-1",
-          "name": "12 Medium Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-nva-centag-su-17-1"},{"qty": 12, "name": "Medium Bombs"}
-          ]
-        },
-          {
-          "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike-2",
-          "name": "4 Cluster Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-nva-centag-su-17-2"},{"qty": 4, "name": "Cluster Bombs"}
-          ]
-        }
-      ]
-    },
-	 {
-      "id": "wp-nva-centag-afs-timed-mi-23-flogger-air-strike",
-      "name": "Timed MI-23 Flogger Air Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "points": 15,
-      "br": 0,
-      "morale": "",
-      "notes": "A single air strike by a MI-23 armed with 8 medium bombs or 2 large bombs or 2 UB32 multiple rocket pods",
-      "unitComposition": [ ],
-      "specialRules": [],
-      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-mi-23-flogger-air-strike-1", "wp-nva-centag-afs-timed-mi-23-flogger-air-strike-2"], "min": 0, "max": 1 }],
-      "options": [
-        {
-          "id": "wp-nva-centag-afs-timed-mi-23-flogger-air-strike-1",
-          "name": "2 Large Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "MI-23 Flogger","equipmentId": "wp-nva-centag-mi-23-1"},{"qty": 2, "name": "Large Bombs"}
-          ]
-        },
-          {
-          "id": "wp-nva-centag-afs-timed-mi-23-flogger-air-strike-2",
-          "name": "4 Cluster Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "SU-17 Flogger","equipmentId": "wp-nva-centag-mi-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
-          ]
-        }
-      ]
     },
     {
-      "id": "wp-nva-centag-afs-combat-air-patrol",
-      "name": "Combat Air Patrol", 
+      "id": "wp-nva-centag-afs-critical-battlefield",
+      "name": "Critical Battlefield", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 30,
+      "points": 15,
       "br": 0,
       "morale": "",
       "notes": "",
@@ -1623,23 +1182,7 @@
       
       "options": []
     },
-    {
-      "id": "wp-nva-centag-afs-off-table-sam-cover",
-      "equipmentId": "wp-nva-centag-rapier", 
-      "name": "Off-table SAM Cover", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 15,
-      "br": 0,
-      "morale": "",
-      "notes": "SA-11 Gadfly long range anti-aircraft missiles are in palce up to 10km behond the front line of the battle.",
-      "unitComposition": [],
-      "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
-      
-      "options": []
-    },
-{
+    	 {
       "id": "wp-nva-centag-afs-counter-battery-fire-mission",
       "name": "Counter Battery Fire Mission (3+)", 
       "category": "Additional Fire Support",
@@ -1685,21 +1228,6 @@
       "options": []
     },
     {
-      "id": "wp-nva-centag-afs-timed-203mm-artillery-strike",
-      "equipmentId": "wp-nva-centag-203mm", 
-      "name": "Timed 203mm Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 34,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 6 203mm 2S7 Pion self-propelled guns.",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-    {
       "id": "wp-nva-centag-afs-timed-bm-21-grad-rocket-launcher-strike",
       "equipmentId": "wp-nva-centag-bm-21",
       "name": "Timed BM-21 Grad Rocket launcher strike", 
@@ -1714,22 +1242,142 @@
       "specialRules": [],
       "options": []
     },
-   {
-      "id": "wp-nva-centag-afs-timed-bm-27-uragan-rocket-launcher-strike",
-      "equipmentId": "wp-nva-centag-bm-27",
-      "name": "Timed BM-27 Uragan Rocket launcher strike", 
+   
+   
+	 {
+      "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike",
+      "name": "Timed SU-17 Fitter Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 40,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-17 armed with 12 medium bombs or 4 cluster bombs.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-su-17-fitter-air-strike-1", "wp-nva-centag-afs-timed-su-17-fitter-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike-1",
+          "name": "12 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-nva-centag-su-17-1"},{"qty": 12, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-nva-centag-afs-timed-su-17-fitter-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Fitter","equipmentId": "wp-nva-centag-su-17-2"},{"qty": 4, "name": "Cluster Bombs"}
+          ]
+        }
+      ]
+    },
+	 {
+      "id": "wp-nva-centag-afs-timed-mig-23-flogger-air-strike",
+      "name": "Timed MIG-23 Flogger Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a MIG-23 armed with 2 large bombs or 2 UB32 multiple rocket pods",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-mig-23-flogger-air-strike-1", "wp-nva-centag-afs-timed-mig-23-flogger-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-nva-centag-afs-timed-mig-23-flogger-air-strike-1",
+          "name": "2 Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-23 Flogger","equipmentId": "wp-nva-centag-mig-23-1"},{"qty": 2, "name": "Large Bombs"}
+          ]
+        },
+          {
+          "id": "wp-nva-centag-afs-timed-mi-23-flogger-air-strike-2",
+          "name": "2 UB 32 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-17 Flogger","equipmentId": "wp-nva-centag-mi-23-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+{
+      "id": "wp-nva-centag-afs-timed-mig-21-fishbed-air-strike",
+      "name": "Timed MIG-21 Fishbed Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a MIG-21 armed with 2 medium bombs  or 2 UB32 multiple rocket pods",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-nva-centag-afs-timed-mig-21-fishbed-air-strike-1", "wp-nva-centag-afs-timed-mig-21-fishbed-air-strike-2"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-nva-centag-afs-timed-mig-21-fishbed-air-strike-1",
+          "name": "2 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-nva-centag-mig-21-1"},{"qty": 2, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-nva-centag-afs-timed-mig-21-fishbed-air-strike-2",
+          "name": "2 UB32 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-nva-centag-mig-21-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
+          ]
+        }
+      ]
+    },
+
+
+   
+    {
+      "id": "wp-nva-centag-afs-combat-air-patrol",
+      "name": "Combat Air Patrol", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 50,
+      "points": 30,
       "br": 0,
       "morale": "",
-	  "restricted": "yes",
-      "notes": "A single strike by a battery of 3 BM-27 rocket launchers.",
+      "notes": "",
       "unitComposition": [],
       "specialRules": [],
+      
       "options": []
     },
+    {
+      "id": "wp-nva-centag-afs-off-table-sam-cover",
+      "equipmentId": "wp-nva-centag-rapier", 
+      "name": "Off-table SAM Cover", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "SA-6 Gainful long range anti-aircraft missiles are in place up to 10km behind the front line of the battle area.",
+      "unitComposition": [],
+      "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
+      
+      "options": []
+    },
+
     
 {
       "id": "reinforcement-request",
@@ -1984,6 +1632,33 @@
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Cap2"] 
+  },
+    { 
+    "equipmentId": "wp-nva-centag-mt-lb-ambulance", 
+    "type": "vehicle", 
+    "vehicleName": "MT-LB ambulance", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Ambulance"] 
+  },
+    	  { 
+    "equipmentId": "wp-nva-centag-ot-64", 
+    "type": "vehicle", 
+    "vehicleName": "OT-64", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+       	  { 
+    "equipmentId": "wp-nva-centag-ot-64a", 
+    "type": "vehicle", 
+    "vehicleName": "OT-64A", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40}],
     "specialRules": ["Capacity 1","Amphibious"] 
   },
 { 
@@ -2021,6 +1696,15 @@
     "armour": ["Soft-skin"], 
     "weapons": [],
     "specialRules": ["Bridging"] 
+  },
+     { 
+    "equipmentId": "wp-nva-centag-spw-50pk-mrf", 
+    "type": "vehicle", 
+    "vehicleName": "SPW 50PK (MRF)", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Engineer"] 
   },
 { 
     "equipmentId": "wp-nva-centag-to-55", 
@@ -2173,18 +1857,32 @@
     "weapons": ["4 Cluster Bombs"] 
   },
   { 
-    "equipmentId": "wp-nva-centag-su-23-1", 
+    "equipmentId": "wp-nva-centag-mig-23-1", 
     "type": "aircraft", 
-    "aircraftName": "SU23", 
+    "aircraftName": "MIG-23", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["2 Large Bombs"] 
   },
   { 
-    "equipmentId": "wp-nva-centag-su-23-2", 
+    "equipmentId": "wp-nva-centag-mig-23-2", 
     "type": "aircraft", 
-    "aircraftName": "SU23", 
+    "aircraftName": "MIG-23", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
-    "weapons": ["1 UB-32 rocket pods"] 
+    "weapons": ["2 UB-32 rocket pods"] 
+  },
+    { 
+    "equipmentId": "wp-nva-centag-mig-21-1", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-21", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 Large Bombs"] 
+  },
+  { 
+    "equipmentId": "wp-nva-centag-mig-21-2", 
+    "type": "aircraft", 
+    "aircraftName": "MIG-21", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["2 UB-32 rocket pods"] 
   },
   { 
     "equipmentId": "wp-nva-centag-23mm", 
