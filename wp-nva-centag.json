@@ -8,7 +8,7 @@
  "units": [
   {
       "id": "wp-nva-centag-fsu-tank-platoon",
-      "name": "Tank Recce Patrol", 
+      "name": "Tank Platoon", 
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
@@ -43,7 +43,34 @@
 }
 
 ]
-    },  
+    }, 
+{
+      "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol",
+      "name": "Armoured Reconnaissance Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 27,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
+        {"qty": 1, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1"}
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ]
+},
+
+
+
+
+
+
+
+
+   
   {
       "id": "wp-nva-centag-fsu-air-defence-battery",
       "name": "Air Defence Battery",
@@ -232,72 +259,7 @@
 }
       ]
 },
-{
-      "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol",
-      "name": "Armoured Reconnaissance Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 18,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-nva-centag-infantry-fire-team" },
-        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
-      ],
-      "specialRules": [
-        {"name": "Scout"}
-      ], 
-      "optionGroupLimits": [
-{ "groupName": "Choose Infantry Teams transport:","options": ["wp-nva-centag-fsu-armoured-reconnaissance-patrol-1", "wp-nva-centag-fsu-armoured-reconnaissance-patrol-2","wp-nva-centag-fsu-armoured-reconnaissance-patrol-3","wp-nva-centag-fsu-armoured-reconnaissance-patrol-4"], "min": 0, "max": 1 } 
-],  
-  "options": [
-{
-          "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol-1",
-          "name": "BTR-60",
-          "points": 0,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "BTR-60","equipmentId": "wp-nva-centag-btr-60", "mode": "append"}
-          ]
-},
-{
-          "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol-2",
-          "name": "BTR-70",
-          "points": 0,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "BTR-70","equipmentId": "wp-nva-centag-btr-70", "mode": "append"}
-          ]
-},
-    {
-          "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol-3",
-          "name": "BMP-1",
-          "points": 9,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1", "mode": "append"}
-          ]
-},
-    {
-          "id": "wp-nva-centag-fsu-armoured-reconnaissance-patrol-4",
-          "name": "BMP-2",
-          "points": 13,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "BMP-2","equipmentId": "wp-nva-centag-bmp-2", "mode": "append"}
-          ]
-}
-]
-},
+
 {
       "id": "wp-nva-centag-fsu-marked-minefield",
       "name": "Marked Minefield",
