@@ -62,15 +62,6 @@
         {"name": "Scout"}
       ]
 },
-
-
-
-
-
-
-
-
-   
   {
       "id": "wp-nva-centag-fsu-air-defence-battery",
       "name": "Air Defence Battery",
@@ -105,6 +96,50 @@
 }
 ]
     },
+{
+      "id": "wp-nva-centag-fsu-armoured-car-patrol",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-1","equipmentId": "wp-nva-centag-brdm-1" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ],
+  "optionGroupLimits": [
+{ "options": ["wp-nva-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 } 
+
+],  
+    "options": [
+{
+          "id": "wp-nva-centag-fsu-armoured-car-patrol-1",
+          "name": "Replace both BRDM-1s with BRDM-2s.",
+          "points": 12,
+          "br": 0,
+          
+          "composition": 
+          [ 
+            {"qty": 2, "name": "BRDM-2","equipmentId": "wp-nva-centag-brdm-2" }
+          ]
+}
+]
+},
+
+
+
+
+
+
+
+
+
+   
     {
       "id": "wp-nva-centag-fsu-dismounted-motor-rifle-platoon",
       "name": "Dismounted Motor Rifle Platoon",
@@ -180,23 +215,7 @@
       
       "options": []
     },
-{
-      "id": "wp-nva-centag-fsu-armoured-car-patrol",
-      "name": "Armoured Car Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 24,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "BRDM-2","equipmentId": "wp-nva-centag-brdm-2" }
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"}
-      ]
-},
+
   {
       "id": "wp-nva-centag-fsu-brm-1-patrol",
       "name": "BRM-1 Patrol",
