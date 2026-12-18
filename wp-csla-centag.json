@@ -1,45 +1,25 @@
 {
   "id": "wp-csla-centag",
   "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-csla.svg",
-  "name": "Warsaw Pact Armoured Battlegroup - Porland",
+  "name": "Warsaw Pact Armoured Battlegroup - Czechoslovakia",
   "group": "CENTAG",
   "year": "1983",
   "colour": "#3F5C34",
  "units": [
-  {
-      "id": "wp-csla-centag-fsu-tank-platoon",
-      "name": "Tank Platoon", 
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 42,
-      "br": 3,
-      "morale": "C",
-      "unitComposition": [
-        {
-          "qty": 3,
-          "name": "PT-76B",
-          "equipmentId": "wp-csla-centag-pt-76b"
-        }
-      ],
-      "specialRules": [
-        {"name": "Scout"}
-      ]
-  
-    }, 
+ 
 {
       "id": "wp-csla-centag-fsu-armoured-reconnaissance-patrol",
       "name": "Armoured Reconnaissance Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 3,
-      "points": 27,
+      "points": 16,
       "br": 2,
       "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-csla-centag-infantry-fire-team" },
         {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-csla-centag-infantry-anti-tank-team" },
-        {"qty": 1, "name": "BMP-1","equipmentId": "wp-csla-centag-bmp-1"}
+        {"qty": 1, "name": "OT-810","equipmentId": "wp-csla-centag-ot-810"}
       ],
       "specialRules": [
         {"name": "Scout"}
@@ -56,7 +36,7 @@
       "morale": "C",
       "unitComposition": [
         
-        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-csla-centag-zsu-23-4-shilka"}
+        {"qty": 2, "name": "M57 57mm Autocannon","equipmentId": "wp-csla-centag-m57-praga"},{"qty": 2, "name": "Praga v3 Prime Movers","equipmentId": "wp-csla-centag-ural-4320"},
       ],
       "specialRules": [
         {"name": "AA"}
@@ -66,15 +46,16 @@
 
 ],  
     "options": [
-{
+		{
+		  "qty": 2
           "id": "wp-csla-centag-fsu-air-defence-battery-1",
-          "name": "Replace both ZSU-23-4 with two SA-9 Gaskin",
+          "name": "Replace both M57 57mm Praga v3 Prime Movers with two M53/59 30mm Cannons",
           "points": 0,
           "br": 0,
           
           "composition": 
           [ 
-          {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-csla-centag-sa-9-gaskin" }
+          {"qty": 2, "name": " M53/59 30mm Cannons","equipmentId": "wp-csla-centag-m53-59" }
           ]
 }
 ]
@@ -98,20 +79,23 @@
   "optionGroupLimits": [
 { "options": ["wp-csla-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 } 
 
-],  
-    "options": [
-{
-          "id": "wp-csla-centag-fsu-armoured-car-patrol-1",
-          "name": "Replace both BRDM-1s with BRDM-2s.",
-          "points": 12,
-          "br": 0,
-          
-          "composition": 
-          [ 
-            {"qty": 2, "name": "BRDM-2","equipmentId": "wp-csla-centag-brdm-2" }
-          ]
-}
-]
+],
+	   {
+      "id": "wp-csla-centag-fsu-armoured-car-patrol-a",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "BPzV","equipmentId": "wp-csla-centag-bpzv" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ]
 },
 
     {
@@ -1656,6 +1640,16 @@
     "weapons": [],
     "specialRules": ["Repair","Recovery"] 
   },
+	  { 
+    "equipmentId": "wp-csla-centag-bpzv", 
+    "type": "vehicle", 
+    "vehicleName": "BPzV", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Ground Survelliance Radar","Scout","ATGM"],
+	"weapons": [ {"weapon": "73mm", "mount": "Turret", "equipmentId": "wp-csla-centag-73mm-grom"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-3 Sagger (1)", "mount": "Turret","equipmentId": "wp-csla-centag-at-3-sagger"}],	 
+  },
 { 
     "equipmentId": "wp-csla-centag-brem-1", 
     "type": "vehicle", 
@@ -1773,6 +1767,27 @@
     "weapons": [{"weapon": "Quad 23mm Cannons", "mount": "Turret", "rof": "High*", "range": 50,"equipmentId": "wp-csla-centag-23mm"  }],
     "specialRules": ["AA","*Roll twice for each attack"] 
   },
+{ 
+    "equipmentId": "wp-csla-centag-m53-59", 
+    "type": "vehicle", 
+    "vehicleName": "M53/59", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin",  
+    "weapons": [{"weapon": "2 x 30mm Cannons", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "wp-csla-centag-30mm"  }],
+    "specialRules": ["AA"] 
+  },
+{ 
+    "equipmentId": "wp-csla-centag-m57-praga", 
+    "type": "vehicle", 
+    "vehicleName": "M57 57mm Praga v3 prime mover", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": "Soft Skin",  
+    "weapons": [{"weapon": "2 x 30mm Cannons", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "wp-csla-centag-30mm"  }],
+    "specialRules": ["AA"] 
+  },
+
+
+	  
 { 
     "equipmentId": "wp-csla-centag-2s1-gvozdika", 
     "type": "vehicle", 
