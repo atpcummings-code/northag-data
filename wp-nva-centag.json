@@ -417,7 +417,7 @@
           "points": 108,
           "br": 0,
           "composition": [ 
-          {"qty": 9, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1" "mode": "modify", "replaces": "BTR-70"}
+          {"qty": 9, "name": "BMP-1","equipmentId": "wp-nva-centag-bmp-1", "mode": "modify", "replaces": "BTR-70"}
           ]
         },
 
