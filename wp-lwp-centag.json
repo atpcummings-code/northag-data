@@ -1,7 +1,7 @@
 {
   "id": "wp-lwp-centag",
   "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-lwp.svg",
-  "name": "Warsaw Pact Armoured Battlegroup - Poland",
+  "name": "Warsaw Pact Armoured Battlegroup - Porland",
   "group": "CENTAG",
   "year": "1983",
   "colour": "#3F5C34",
@@ -377,7 +377,9 @@
           "points": 18,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"}
+          {"qty": 9, "name": "OT-62","equipmentId": "wp-lwp-centag-ot-62"},
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
           ]
         },
 
@@ -647,7 +649,9 @@
           "points": 18,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"}
+          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"},
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
           ]
         },
 
