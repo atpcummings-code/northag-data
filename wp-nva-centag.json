@@ -1875,7 +1875,7 @@
     "type": "vehicle", 
     "vehicleName": "M113", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 7, "Side": 5, "Rear": 2}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Cap2"] 
   }, 
