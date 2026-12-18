@@ -7,18 +7,18 @@
   "colour": "#3F5C34",
  "units": [
   {
-      "id": "wp-nva-centag-fsu-tank-recce-patrol",
+      "id": "wp-nva-centag-fsu-tank-platoon",
       "name": "Tank Recce Patrol", 
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 52,
-      "br": 4,
+      "points": 42,
+      "br": 3,
       "morale": "C",
       "unitComposition": [
         {
-          "qty": 2,
-          "name": "T-64A",
+          "qty": 3,
+          "name": "PT-76B",
           "equipmentId": "wp-nva-centag-t-64a"
         }
       ],
@@ -26,19 +26,19 @@
         {"name": "Scout"}
       ],
   "optionGroupLimits": [
-{ "groupName": "Upgrade to:", "options": ["wp-nva-centag-fsu-tank-recce-patrol-1", "wp-nva-centag-fsu-tank-recce-patrol-2", "wp-nva-centag-fsu-tank-recce-patrol-3"], "min": 0, "max": 1 }  
+{ "groupName": "Upgrade to:", "options": ["wp-nva-centag-fsu-tank-recce-patrol-1"], "min": 0, "max": 1 }  
 
 ],
   "options": [
 {
-          "id": "wp-nva-centag-fsu-tank-recce-patrol-1",
-          "name": "T-64B",
-          "points": 18,
-          "br": 0,
+          "id": "wp-nva-centag-fsu-tank-platoon-1",
+          "name": "Replace all PT-76Bs with:",
+          "points": 6,
+          "br": 1,
           
           "composition": 
           [ 
-          {"qty": 2, "name": "T-64B","equipmentId": "wp-nva-centag-t-64b"}
+          {"qty": 2, "name": "T-72M","equipmentId": "wp-nva-centag-t-72m"}
           ]
 },
 {
