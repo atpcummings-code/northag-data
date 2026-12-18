@@ -649,7 +649,7 @@
           "points": 18,
           "br": 0,
           "composition": [ 
-          {"qty": 3, "name": "OT-62", "mode": "append","equipmentId": "wp-lwp-centag-ot-62"},
+          {"qty": 9, "name": "OT-62","equipmentId": "wp-lwp-centag-ot-62"},
 			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
           ]
