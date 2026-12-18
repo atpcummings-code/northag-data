@@ -935,7 +935,7 @@
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Replace Infantry Command Team and UAZ 469 with:", "options": ["wp-nva-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace GAZ-69 with:", "options": ["wp-nva-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
