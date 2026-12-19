@@ -895,93 +895,14 @@
         {"name": "Helicopter"}
       ]
     },
-
-
-
-
-	 
-
-
-
-
-	 
-
-
-
-
-	 
-
-
-
-   
-
-
-   
-    {
-      "id": "wp-su-naval-centag-mc-surface-to-air-missile-launcher",
-      "name": "Surface to Air Missile Launcher", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "SA-9 Gaskin","equipmentId": "wp-su-naval-centag-sa-9-gaskin" }
-      ],
-      "specialRules": [{"name": "AA"}]
-    },
-    {
-      "id": "wp-su-naval-centag-mc-armoured-engineer-vehicle",
-      "name": "Armoured Engineer Vehicle", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "SPW 50PK (MRF)","equipmentId": "wp-su-naval-centag-spw-50pk-mrf" }
-      ],
-      "specialRules": [
-        {"name": "Engineer"}
-      ],
-      
-     "optionGroupLimits": [
-	{ "groupName": "Replace SPW 50PK (MRF):","options": ["wp-su-naval-centag-mc-armoured-engineer-vehicle-1", "wp-su-naval-centag-mc-armoured-engineer-vehicle-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "wp-su-naval-centag-mc-armoured-engineer-vehicle-1",
-          "name": "T-55 with KMT Mine Plough",
-          "points": 10,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "T-55 with KMT Mine Plough","equipmentId": "wp-su-naval-centag-t-55" }  
-            ]
-          },
-      {
-          "id": "wp-su-naval-centag-mc-armoured-engineer-vehicle-2",
-          "name": "T-72M1 with KMT Mine Plough",
-          "points": 22,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "T-72M1 with KMT Mine Plough", "equipmentId": "wp-su-naval-centag-t-72m1" }  
-            ]
-          }
-		  
-          ]
-    },
-
-  
+ 
  {
-      "id": "wp-su-naval-centag-afs-cleared-for-chemical-attack",
-      "name": "Cleared for Chemical Attack", 
+      "id": "wp-su-naval-centag-afs-surprise-landings",
+      "name": "Surprise Landings", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 10,
+      "points": 30,
       "br": 0,
       "morale": "",
       "notes": "",
@@ -991,12 +912,12 @@
       "options": []
     },
 	 {
-      "id": "wp-su-naval-centag-afs-breakthrough",
-      "name": "Breakthrough", 
+      "id": "wp-su-naval-centag-afs-hold-until-relieved",
+      "name": "Hold Until Relieved", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 10,
+      "points": 30,
       "br": 0,
       "morale": "",
       "notes": "",
@@ -1006,21 +927,6 @@
       "options": []
     },
 	  {
-      "id": "wp-su-naval-centag-afs-advance-and-hold",
-      "name": "Advance and Hold", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-   {
       "id": "wp-su-naval-centag-afs-deployed-smoke-screen",
       "name": "Deployed Smoke Screen", 
       "category": "Additional Fire Support",
@@ -1034,40 +940,9 @@
       "specialRules": [],
       "options": []
     },
-     {
-      "id": "wp-su-naval-centag-afs-vital-objective",
-      "name": "Vital Objective", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 25,
-      
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
     {
-      "id": "wp-su-naval-centag-afs-critical-battlefield",
-      "name": "Critical Battlefield", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    	 {
       "id": "wp-su-naval-centag-afs-counter-battery-fire-mission",
-      "name": "Counter Battery Fire Mission (3+)", 
+      "name": "Counter Battery Fire Mission (5+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "points": 5,
@@ -1079,17 +954,32 @@
       
       "options": []
     },
+	 {
+      "id": "wp-su-naval-centag-afs-timed-120mm-mortar-strike",
+  "equipmentId": "wp-su-naval-centag-120mm-mortar",
+      "name": "Timed 120mm Mortar Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 8,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 4 120mm mortars.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
 {
       "id": "wp-su-naval-centag-afs-timed-122mm-artillery-strike",
   "equipmentId": "wp-su-naval-centag-122mm",
       "name": "Timed 122mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 8,
+      "maxQty": 2,
       "points": 14,
       "br": 0,
       "morale": "",
-      "notes": "A single strike by a battery of 6 122mm field guns or 2S1 Gvozdika self propelled guns.",
+      "notes": "A single strike by a battery of 6 122mm naval Fire Support Guns",
       "unitComposition": [],
       "specialRules": [],
       "options": []
@@ -1100,33 +990,16 @@
       "name": "Timed 152mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 4,
+      "maxQty": 1,
       "points": 21,
       "br": 0,
       "morale": "",
-      "notes": "A single strike by a battery of 6 152mm field guns or 2S3 Akasiya self propelled guns.",
+      "notes": "A single strike by a battery of 6 152mm Naval Fire Support Guns.",
       "unitComposition": [],
       "specialRules": [],
       
       "options": []
-    },
-    {
-      "id": "wp-su-naval-centag-afs-timed-bm-21-grad-rocket-launcher-strike",
-      "equipmentId": "wp-su-naval-centag-bm-21",
-      "name": "Timed BM-21 Grad Rocket launcher strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 24,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 3 BM-21 rocket launchers.",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-   
-   
+    },   
 	 {
       "id": "wp-su-naval-centag-afs-timed-su-17-fitter-air-strike",
       "name": "Timed SU-17 Fitter Air Strike", 
