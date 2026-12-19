@@ -380,7 +380,7 @@
           "name": "Add Dug-in special rule.",
           "points": 2,
           "br": 0,
-          "specialRules": { "mode": "modify", "append": "Dug-in"}      
+   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
         }
       ]
     },
