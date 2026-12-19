@@ -351,7 +351,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "OT-64", "equipmentId": "wp-csla-centag-ot-64"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-csla-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -363,7 +363,7 @@
           "br": 0,
           "composition": [ 
           {"qty": 9, "name": "OT-62","equipmentId": "wp-csla-centag-ot-62"},
-			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-fire-team" },
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-csla-centag-infantry-anti-tank-team" }
           ]
         },
@@ -623,7 +623,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "OT-64", "equipmentId": "wp-csla-centag-ot-64"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-csla-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -635,7 +635,7 @@
           "br": 0,
           "composition": [ 
           {"qty": 9, "name": "OT-62","equipmentId": "wp-csla-centag-ot-62"},
-			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-fire-team" },
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-csla-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-csla-centag-infantry-anti-tank-team" }
           ]
         },
@@ -2123,6 +2123,13 @@
     "equipmentId": "wp-csla-centag-infantry-fire-team", 
     "type": "infantry", 
     "infantryName": "Infantry Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+	  { 
+    "equipmentId": "wp-csla-centag-infantry-mg-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
