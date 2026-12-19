@@ -746,7 +746,58 @@
       "options": []
         },
 
+{
+      "id": "wp-su-naval-mc-electronic-warfare-team",
+      "name": "Electronic Warfare Team",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}
+       ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Electronic Warfare"}
+      ],
+      "optionGroupLimits": [
 
+{ "groupName": "Choose Transport:","options": ["su-northag-mc-electronic-warfare-team-1", "su-northag-mc-electronic-warfare-team-2", "su-northag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
+
+],
+      "options": [
+    {
+          "id": "su-northag-mc-electronic-warfare-team-1",
+          "name": "BMP-1K",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BMP-1K", "mode": "append","equipmentId": "su-northag-bmp-1k" }  
+            ]
+          },
+      {
+          "id": "su-northag-mc-electronic-warfare-team-2",
+          "name": "BMP-2K",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BMP-2K", "mode": "append","equipmentId": "su-northag-bmp-2k" }  
+            ]
+          },
+		  {
+          "id": "su-northag-mc-electronic-warfare-team-3",
+          "name": "BTR-60PU",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "BTR-60PU", "mode": "append","equipmentId": "su-northag-btr-60pu" }  
+            ]
+          }
+          ]
+},
 
 
 
