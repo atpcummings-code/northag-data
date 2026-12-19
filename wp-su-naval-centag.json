@@ -276,60 +276,81 @@
 }
 	]
 },
-
-
-
-
-
-
 {
-      "id": "wp-su-naval-centag-afs-timed-152mm-artillery-strike",
-      "equipmentId": "wp-su-naval-centag-152mm", 
-      "name": "Timed 152mm Artillery Strike", 
-      "category": "Additional Fire Support",
+      "id": "wp-su-naval-centag-fsu-spetnatz-team",
+      "name": "Spetnatz Team",
+      "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 4,
-      "points": 21,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 6 152mm field guns or 2S3 Akasiya self propelled guns.",
-      "unitComposition": [],
-      "specialRules": [],
-      
+      "maxQty": 2,
+      "points": 18,
+      "br": 1,
+      "morale": "E",
+      "Notes":"", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry MG Fire Team ","equipmentId": "wp-su-naval-centag-infantry-mg-fire-team"}
+      ],
+  
+      "specialRules": [
+        {"name": "Scout"},
+         {"name": "Mortar Spotter"},
+		  {"name": "Behind Enemy Lines"}
+      ],
+      "optionGroupLimits": [
+    { "groupName": "May include one of the following:", "options": ["wp-su-naval-centag-fsu-spetnatz-team-1", "wp-su-naval-centag-fsu-spetnatz-team-2"], "min": 0, "max": 1 }
+            ],
+
       "options": [
-		  
-	  ]
-    },
-
-
-
-
-
-
-
-	 
-	 
-	 
-	 
-	 
 {
-      "id": "wp-su-naval-centag-fsu-armoured-reconnaissance-patrol",
-      "name": "Armoured Reconnaissance Patrol",
+          "id": "wp-su-naval-centag-fsu-spetnatz-team-1",
+          "name": "Bridge Demolitions",
+          "points": 10,
+          "br": 0,
+          "composition": []
+},
+		  {
+          "id": "wp-su-naval-centag-fsu-spetnatz-team-2",
+          "name": "Roadblock",
+          "points": 10,
+          "br": 0,
+          "composition": []
+}
+]
+    },
+{
+      "id": "wp-su-naval-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol",
+      "name": "Mechanised BTR 60 Naval Rifle Reconnaissance Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 3,
-      "points": 27,
-      "br": 2,
-      "morale": "C",
+      "points": 18,
+      "br": 3,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-su-naval-centag-infantry-fire-team" },
+        {"qty": 1, "name": "Infantry MG Fire Team","equipmentId": "wp-su-naval-centag-infantry-fire-team" },
         {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team" },
-        {"qty": 1, "name": "BMP-1","equipmentId": "wp-su-naval-centag-bmp-1"}
+        {"qty": 1, "name": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
       ],
       "specialRules": [
         {"name": "Scout"}
       ]
 },
+
+
+	 
+
+
+
+
+
+
+
+
+	 
+	 
+	 
+	 
+	 
+
   {
       "id": "wp-su-naval-centag-fsu-air-defence-battery",
       "name": "Air Defence Battery",
