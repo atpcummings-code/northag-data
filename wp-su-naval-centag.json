@@ -255,7 +255,7 @@
       "name": "Kamov KA27 Helix Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 2,
+      "maxQty": 1,
       "points": 24,
       "br": 2,
       "morale": "P",
@@ -747,7 +747,7 @@
         },
 
 {
-      "id": "wp-su-naval-mc-electronic-warfare-team",
+      "id": "wp-su-naval-centag-mc-electronic-warfare-team",
       "name": "Electronic Warfare Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -805,7 +805,7 @@
     },
 {
       "id": "wp-su-naval-centag-mc-forward-observation-officer",
-      "name": "Mortar Observation Officer",
+      "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
