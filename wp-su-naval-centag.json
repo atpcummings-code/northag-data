@@ -458,7 +458,7 @@
       ],
      
             "optionGroupLimits": [
-    { "groupName": "Platoon may add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-naval-rifle-platoon-1", "wp-su-naval-centag-vu-naval-rifle-platoon-2", "wp-su-naval-centag-vu-naval-rifle-platoon-3", "wp-su-naval-centag-vu-naval-rifle-platoon-4", "wp-su-naval-centag-vu-naval-rifle-platoon-5", "wp-su-naval-centag-vu-naval-rifle-platoon-6"], "min": 2, "max": 2 }
+    { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-naval-rifle-platoon-1", "wp-su-naval-centag-vu-naval-rifle-platoon-2", "wp-su-naval-centag-vu-naval-rifle-platoon-3", "wp-su-naval-centag-vu-naval-rifle-platoon-4", "wp-su-naval-centag-vu-naval-rifle-platoon-5", "wp-su-naval-centag-vu-naval-rifle-platoon-6"], "min": 2, "max": 2 }
             ],
  "options": [
 {
