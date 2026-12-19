@@ -740,7 +740,7 @@
          {"name": "Communications"}
       ],
       "unlocks": [
-"wp-su-naval-centag-mc-electronic-warfare-team",
+"wp-su-naval-centag-mc-electronic-warfare-team"
      ],
       
       "options": []
@@ -1601,7 +1601,7 @@
 	  { 
     "equipmentId": "wp-su-naval-centag-ka-29tb", 
     "type": "helicopter", 
-    "helicopterName": "KA-29TB, 
+    "helicopterName": "KA-29TB", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [
