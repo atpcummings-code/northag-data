@@ -315,6 +315,7 @@
           "name": "Roadblock",
           "points": 10,
           "br": 0,
+            "composition": 
           [ 
           {"qty": 1, "name": "Roadblock", "mode": "append"}
           ]
