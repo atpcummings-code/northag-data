@@ -459,7 +459,7 @@
      
             "optionGroupLimits": [
     { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-1", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-2", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-3", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-4", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-5", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-6"], "min": 2, "max": 2 },
-	{ "groupName": "Replace any BTR-60s MG with AGS-17 grenade laucnehr:", "options": ["wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-7", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-8", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-9", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-10"], "min": 0, "max": 1 }			
+	{ "groupName": "Replace any BTR-60s MG with AGS-17 grenade launcher:", "options": ["wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-7", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-8", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-9", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-10"], "min": 0, "max": 1 }			
             ],
  "options": [
 {
