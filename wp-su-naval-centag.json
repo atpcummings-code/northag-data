@@ -35,7 +35,7 @@
         {
           "qty": 3,
           "name": "Machine Gun Fire Teams in foxholes",
-          "equipmentId": "wp-su-naval-centag-machine-gun-fire-team" 
+          "equipmentId": "wp-su-naval-centag-mg-fire-team" 
         },
         {
           "qty": 3,
@@ -46,8 +46,46 @@
       "specialRules": [
         {"name": "Dug-in"}
       ],
-            
-      "options": []
+            "optionGroupLimits": [
+    { "groupName": "Platoon may add one of the following infantry weapons teams:", "options": ["wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-1", "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-2", "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-3"], "min": 0, "max": 1 }
+            ],
+ "options": [
+
+
+{
+          "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}  
+          ]
+        },
+
+
+{
+          "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-2",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"}  
+          ]
+        },
+
+{
+          "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-3",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"}  
+          ]
+        }
+
+]
+
+
     },
    {
       "id": "wp-su-naval-centag-fsu-tank-platoon",
