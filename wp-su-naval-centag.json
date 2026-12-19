@@ -332,9 +332,48 @@
       ],
       "specialRules": [
         {"name": "Scout"}
-      ]
+      ],
+	    "options": [
+{
+          "id": "wp-su-naval-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol-1",
+          "name": "Replace BTR-60 MG with AGS-17 grenade launcher",
+          "points": 2,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "AGS-17","equipmentId": "wp-su-naval-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol" },{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
+          ]
+}
+]
 },
-
+{
+      "id": "wp-su-naval-centag-fsu-mortar-observation-officer",
+      "name": "Mortar Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
+      ],
+      
+      "options": [
+        {
+          "id": "wp-su-naval-centag-fsu-mortar-observation-officer-1",
+          "name": "Add Dug-in special rule.",
+          "points": 2,
+          "br": 0,
+          "specialRules": { "mode": "modify", "append": "Dug-in"}      
+        }
+      ]
+    },
 
 	 
 
@@ -435,34 +474,7 @@
             
       "options": []
     },
-   {
-      "id": "wp-su-naval-centag-fsu-forward-observation-officer",
-      "name": "Forward Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 12,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "wp-su-naval-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Mortar Spotter"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": [
-        {
-          "id": "wp-su-naval-centag-fsu-forward-observation-officer-1",
-          "name": "Upgrade to Artillery Spotter",
-          "points": 5,
-          "br": 0,
-          "specialRules": { "mode": "modify", "replaces": "Mortar Spotter", "rules": ["Artillery Spotter"] }      
-        }
-      ]
-    },
+   
 {
       "id": "wp-su-naval-centag-fsu-bridge-demolition",
       "name": "Bridge Demolition",
@@ -1831,6 +1843,15 @@
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-su-naval-centag-btr-60-ags17", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "AGS-17", "mount": "Pintle", "rof": "Medium (or Light HE)", "range": 30}],
     "specialRules": ["Capacity 1","Amphibious"] 
   },
 { 
