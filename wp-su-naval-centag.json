@@ -7,7 +7,7 @@
   "colour": "#3F5C34",
  "units": [
   {
-      "id": "wp-su-naval-centag-afs-vital-objective",
+      "id": "wp-su-naval-centag-fsu-vital-objective",
       "name": "Vital Objective", 
       "category": "Forward Screen Units",
       "minQty": 1,
@@ -20,6 +20,33 @@
       "unitComposition": [],
       "specialRules": [],
       
+      "options": []
+    },
+	 {
+      "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon",
+      "name": "Dug-in Naval Rifle Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 6,
+      "morale": "P",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "Machine Gun Fire Teams in foxholes",
+          "equipmentId": "wp-su-naval-centag-machine-gun-fire-team" 
+        },
+        {
+          "qty": 3,
+          "name": "Infantry Anti-Tank Teams in foxholes",
+          "equipmentId": "wp-su-naval-centag-infantry-anti-tank-team" 
+        }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+            
       "options": []
     },
    {
@@ -2106,6 +2133,13 @@
     "equipmentId": "wp-su-naval-centag-infantry-fire-team", 
     "type": "infantry", 
     "infantryName": "Infantry Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+	  { 
+    "equipmentId": "wp-su-naval-centag-infantry-mg-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
