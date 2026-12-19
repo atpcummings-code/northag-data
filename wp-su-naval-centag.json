@@ -1000,6 +1000,51 @@
       
       "options": []
     },   
+{
+      "id": "wp-su-naval-afs-timed-su-25-frogfoot-air-strike",
+      "name": "Timed SU-25 Frogfoot Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by a SU-25 armed with 8 medium bombs or 4 large bombs, or four UB 32 rocket pods bombs.",
+      "unitComposition": [ ],
+      "specialRules": [],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-csla-centag-afs-timed-su-25-fitter-air-strike-1", "wp-csla-centag-afs-timed-su-25-fitter-air-strike-2","wp-csla-centag-afs-timed-su-25-fitter-air-strike-3"], "min": 0, "max": 1 }],
+      "options": [
+        {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-1",
+          "name": "8 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
+          ]
+        },
+          {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-2",
+          "name": "4 Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
+          ]
+        },
+
+		  {
+          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-3",
+          "name": "four UB 32 rocket pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-3"},{"qty": 4, "name": "four UB 32 rocket pods"}
+          ]
+        }
+      ]
+    },
+
+	 
 	 {
       "id": "wp-su-naval-centag-afs-timed-su-17-fitter-air-strike",
       "name": "Timed SU-17 Fitter Air Strike", 
@@ -1065,43 +1110,7 @@
           ]
         }
       ]
-    },
-{
-      "id": "wp-su-naval-centag-afs-timed-mig-21-fishbed-air-strike",
-      "name": "Timed MIG-21 Fishbed Air Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "points": 10,
-      "br": 0,
-      "morale": "",
-      "notes": "A single air strike by a MIG-21 armed with 2 medium bombs  or 2 UB32 multiple rocket pods",
-      "unitComposition": [ ],
-      "specialRules": [],
-      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-su-naval-centag-afs-timed-mig-21-fishbed-air-strike-1", "wp-su-naval-centag-afs-timed-mig-21-fishbed-air-strike-2"], "min": 0, "max": 1 }],
-      "options": [
-        {
-          "id": "wp-su-naval-centag-afs-timed-mig-21-fishbed-air-strike-1",
-          "name": "2 Medium Bombs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-su-naval-centag-mig-21-1"},{"qty": 2, "name": "Medium Bombs"}
-          ]
-        },
-          {
-          "id": "wp-su-naval-centag-afs-timed-mig-21-fishbed-air-strike-2",
-          "name": "2 UB32 Rocket Pods",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "MIG-21 Fishbed","equipmentId": "wp-su-naval-centag-mig-21-2"},{"qty": 2, "name": "UB 32 Rocket Pods"}
-          ]
-        }
-      ]
-    },
-
-
-   
+    },  
     {
       "id": "wp-su-naval-centag-afs-combat-air-patrol",
       "name": "Combat Air Patrol", 
@@ -1117,19 +1126,18 @@
       
       "options": []
     },
-    {
-      "id": "wp-su-naval-centag-afs-off-table-sam-cover",
-      "equipmentId": "wp-su-naval-centag-rapier", 
-      "name": "Off-table SAM Cover", 
+   {
+      "id": "wp-su-naval-centag-afs-counter-battery-air-strike",
+      "name": "Counter Battery Aire Strike (3+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 3,
-      "points": 15,
+	   "maxQty": 1,
+      "points": 10,
       "br": 0,
       "morale": "",
-      "notes": "SA-6 Gainful long range anti-aircraft missiles are in place up to 10km behind the front line of the battle area.",
+      "notes": "",
       "unitComposition": [],
-      "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
+      "specialRules": [],
       
       "options": []
     },
