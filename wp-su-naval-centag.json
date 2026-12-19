@@ -251,7 +251,7 @@
       ]
 },
 {
-      "id": "wp-su-naval-centag-fsu-kamov-ka27-helix",
+      "id": "wp-su-naval-centag-fsu-ka27-helix",
       "name": "Kamov KA27 Helix Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -260,7 +260,7 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "KA-27","equipmentId": "wp-su-naval-centag-ka-27" }
+        {"qty": 1, "name": "KA-27","equipmentId": "wp-su-naval-centag-ka27-helix" }
       ],
       "specialRules": [
         {"name": "Helicopter"},
@@ -269,7 +269,7 @@
       ],
 	"options": [
 		{
-          "id": "wp-su-naval-centag-fsu-kamov-ka27-helix-1",
+          "id": "wp-su-naval-centag-fsu-ka27-helix-1",
           "name": "Timed 152mm Artillery Strike",
           "points": 21,
           "br": 0
@@ -2062,6 +2062,15 @@
     "weapons": [{"weapon": "122mm*", "mount": "Turret", "equipmentId": "wp-su-naval-centag-122mm"}],
     "notes": "When deployed on table a 2S1 cannot use indirect fire, only Suppressing Fire or Aimed Fire with its HE shells.",
 	"specialRules": [] 
+  },
+	  { 
+    "equipmentId": "wp-su-naval-centag-ka27-helix", 
+    "type": "helicopter", 
+    "helicopterName": "KA-27 Helix", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [{"weapon": "", "mount": "", "rof": ""}], 
+    "specialRules": ["Scout3", "Helicopter","Artillery Spotter"] 
   },
   { 
     "equipmentId": "wp-su-naval-centag-mi8-hip", 
