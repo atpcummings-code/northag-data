@@ -158,8 +158,8 @@
 {
           "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-1",
           "name": "sPKM GPMG Weapons Team",
-          "points": 4,
-          "br": 0,
+          "points": 10,
+          "br": 2,
           "composition": [
            {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"} 
           
@@ -169,48 +169,60 @@
 	 {
           "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-2",
           "name": "Sniper Team",
-          "points": 6,
-          "br": 0,  
+          "points":12,
+          "br": 2,  
           "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"} ,{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"} 
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}  
           ]
          },
-{
-          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-2",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
+	 {
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-3",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 16,
+          "br": 2,
           "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"},{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"}   
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-3-sagger"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
           ]
         },
-{
-          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-3",
+        {
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-4",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 20,
+          "br": 2,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-4-spigot"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
+          ]
+        },
+	 {
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-5",
           "name": "SA-7 Grail AA Weapons Team",
           "points": 8,
           "br": 0, 
           "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"},{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"}   
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
           ]
-        }
+        },
+{
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-6",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
+          ]
+        },
+
  ]
 },
-
-
-
-
-	 
-	 
-	 
-	 {
-      "id": "wp-su-naval-centag-fsu-tank-platoon",
-      "name": "Tank Platoon", 
+{
+      "id": "wp-su-naval-centag-fsu-amphibious-tank-platoon",
+      "name": "Amphibious Tank Platoon", 
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 1,
+      "maxQty": 2,
       "points": 42,
       "br": 3,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {
           "qty": 3,
@@ -218,28 +230,88 @@
           "equipmentId": "wp-su-naval-centag-pt-76b"
         }
       ],
-      "specialRules": [
-        {"name": "Scout"}
-      ],
-  "optionGroupLimits": [
-{ "groupName": "Upgrade to:", "options": ["wp-su-naval-centag-fsu-tank-recce-patrol-1"], "min": 0, "max": 1 }  
-
-],
-  "options": [
+      "specialRules": [{"name": "Scout","Amphibious"}],
+  
+},
 {
-          "id": "wp-su-naval-centag-fsu-tank-platoon-1",
-          "name": "Replace all PT-76Bs with T-72Ms",
-          "points": 6,
-          "br": 1,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "T-72M","equipmentId": "wp-su-naval-centag-t-72m"}
-          ]
+      "id": "wp-su-naval-centag-fsu-armoured-car-patrol",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "BRDM-2","equipmentId": "wp-su-naval-centag-brdm-2" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ]
+},
+{
+      "id": "wp-su-naval-centag-fsu-kamov-ka27-helix",
+      "name": "Kamov KA27 Helix Scout Helicopter",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "KA-27","equipmentId": "wp-su-naval-centag-ka-27" }
+      ],
+      "specialRules": [
+        {"name": "Helicopter"},
+		  {"name": "Scout3"},
+        {"name": "Artillery Spotter"}
+      ],
+	"options": [
+		{
+          "id": "wp-su-naval-centag-fsu-kamov-ka27-helix-1",
+          "name": "Timed 152mm Artillery Strike",
+          "points": 21,
+          "br": 0
 }
+	]
+},
 
-]
-    }, 
+
+
+
+
+
+{
+      "id": "wp-su-naval-centag-afs-timed-152mm-artillery-strike",
+      "equipmentId": "wp-su-naval-centag-152mm", 
+      "name": "Timed 152mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 21,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 152mm field guns or 2S3 Akasiya self propelled guns.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": [
+		  
+	  ]
+    },
+
+
+
+
+
+
+
+	 
+	 
+	 
+	 
+	 
 {
       "id": "wp-su-naval-centag-fsu-armoured-reconnaissance-patrol",
       "name": "Armoured Reconnaissance Patrol",
@@ -292,40 +364,7 @@
 }
 ]
     },
-   {
-      "id": "wp-su-naval-centag-fsu-armoured-car-patrol",
-      "name": "Armoured Car Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 12,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "BRDM-1","equipmentId": "wp-su-naval-centag-brdm-1" }
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"}
-      ],
-  "optionGroupLimits": [
-{ "options": ["wp-su-naval-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 } 
-
-],  
-    "options": [
-{
-          "id": "wp-su-naval-centag-fsu-armoured-car-patrol-1",
-          "name": "Replace both BRDM-1s with BRDM-2s.",
-          "points": 12,
-          "br": 0,
-          
-          "composition": 
-          [ 
-            {"qty": 2, "name": "BRDM-2","equipmentId": "wp-su-naval-centag-brdm-2" }
-          ]
-}
-]
-},
+   
 {
       "id": "wp-su-naval-centag-fsu-special-warfare-infiltration-patrol",
       "name": "Special Warfare Infiltration Patrol",
