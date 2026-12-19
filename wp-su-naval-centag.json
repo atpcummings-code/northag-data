@@ -400,14 +400,13 @@
         {"name": "Officer"},
          {"name": "Artillery Spotter"}
       ],
-      
-      "options": [
+         "options": [
         {
           "id": "wp-su-naval-centag-fsu-artillery-observation-officer-1",
           "name": "Add Dug-in special rule.",
           "points": 2,
           "br": 0,
-          "specialRules": { "mode": "modify", "append": "Dug-in"}      
+   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
         }
       ]
     },
