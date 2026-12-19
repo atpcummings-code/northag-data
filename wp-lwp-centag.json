@@ -366,7 +366,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -378,7 +378,7 @@
           "br": 0,
           "composition": [ 
           {"qty": 9, "name": "OT-62","equipmentId": "wp-lwp-centag-ot-62"},
-			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
           ]
         },
@@ -638,7 +638,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "OT-64", "equipmentId": "wp-lwp-centag-ot-64"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -650,7 +650,7 @@
           "br": 0,
           "composition": [ 
           {"qty": 9, "name": "OT-62","equipmentId": "wp-lwp-centag-ot-62"},
-			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-fire-team" },
+			  {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-lwp-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-lwp-centag-infantry-anti-tank-team" }
           ]
         },
@@ -2065,6 +2065,13 @@
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
+	{ 
+    "equipmentId": "wp-lwp-centag-infantry-mg-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry MG Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },  
      { 
     "equipmentId": "wp-lwp-centag-infantry-anti-tank-team", 
     "type": "infantry", 
