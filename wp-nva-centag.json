@@ -406,7 +406,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -675,7 +675,7 @@
 ],
       "unitComposition": [
         {"qty": 9, "name": "BTR-70", "equipmentId": "wp-nva-centag-btr-70"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
       ],
       "specialRules": [],
@@ -687,7 +687,7 @@
           "br": 0,
           "composition": [ 
           {"qty": 9, "name": "BMP-1", "equipmentId": "wp-nva-centag-bmp-1"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-fire-team" },
+        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-nva-centag-infantry-mg-fire-team" },
         {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-nva-centag-infantry-anti-tank-team" }
           ]
         },
@@ -2090,6 +2090,13 @@
     "equipmentId": "wp-nva-centag-infantry-fire-team", 
     "type": "infantry", 
     "infantryName": "Infantry Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+	   { 
+    "equipmentId": "wp-nva-centag-infantry-mg-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Infantry MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
