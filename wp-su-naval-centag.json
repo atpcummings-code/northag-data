@@ -353,7 +353,7 @@
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 10,
+      "points": 8,
       "br": 2,
       "morale": "P",
       "unitComposition": [
@@ -374,8 +374,61 @@
         }
       ]
     },
-
-	 
+{
+      "id": "wp-su-naval-centag-fsu-artillery-observation-officer",
+      "name": "Artillery Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Artillery Spotter"}
+      ],
+      
+      "options": [
+        {
+          "id": "wp-su-naval-centag-fsu-artillery-observation-officer-1",
+          "name": "Add Dug-in special rule.",
+          "points": 2,
+          "br": 0,
+          "specialRules": { "mode": "modify", "append": "Dug-in"}      
+        }
+      ]
+    },
+	 {
+      "id": "wp-su-naval-centag-fsu-forward-air-controller",
+      "name": "Forward Air Controller",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 14,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" },
+	{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-naval-centag-btr-60pu" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Air Spotter"}
+      ],
+     
+      "options": [
+        {
+          "id": "wp-su-naval-centag-fsu-forward-air-controller-1",
+          "name": "Add Dug-in special rule.",
+          "points": 2,
+          "br": 0,
+          "specialRules": { "mode": "modify", "append": "Dug-in"}      
+        }
+      ]
+    },
 
 
 
@@ -1130,41 +1183,7 @@
       "options": []
         },
  
-{
-      "id": "wp-su-naval-centag-mc-forward-air-controller",
-      "name": "Forward Air Controller",
-      "category": "Main Column",
-    "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 12,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" },
-	{"qty": 1, "name": "UAZ 469","equipmentId": "wp-su-naval-centag-uaz-469" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Air Spotter"}
-      ],
-      "optionGroupLimits": [
 
-{ "groupName": "Replace GAZ-69 with:", "options": ["wp-su-naval-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
-
-],
-      "options": [
-        {
-          "id": "wp-su-naval-centag-mc-forward-air-controller-1",
-          "name": "BTR-70",
-          "points": 5,
-          "br": 1,
-           "composition": [ 
-          {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" },{"qty": 1, "name": "BTR-70", "equipmentId": "wp-su-naval-centag-btr-70"}    
-		   ]
-		}
-      ]
-    },
 {
       "id": "wp-su-naval-centag-mc-supply-truck",
       "name": "Supply Truck",
@@ -1840,6 +1859,15 @@
     "equipmentId": "wp-su-naval-centag-btr-60k", 
     "type": "vehicle", 
     "vehicleName": "BTR-60K", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-su-naval-centag-btr-60pu", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-60PU", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
