@@ -524,7 +524,7 @@
           "points": 2,
           "br": 0,
           "composition": [
-            {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"},
             {"qty": 1, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
 		  
 		  ]
@@ -535,7 +535,7 @@
           "points": 4,
           "br": 0,
           "composition": [
-            {"qty": 2, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 2, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"},
             {"qty": 2, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
 		  
 		  ]
@@ -546,7 +546,7 @@
           "points": 6,
           "br": 0,
           "composition": [
-            {"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"},
             {"qty": 3, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
 		  
 		  ]
@@ -557,7 +557,7 @@
           "points": 8,
           "br": 0,
           "composition": [
-            {"qty": 4, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify", "name": "BTR-60"}
+            {"qty": 4, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify"}
 		  
 		  ]
         }
