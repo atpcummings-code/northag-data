@@ -754,53 +754,72 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 16,
+		"restricted": "yes",
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"},{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-naval-centag-btr-60pu"}
        ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Electronic Warfare"}
-      ],
-      "optionGroupLimits": [
-
-{ "groupName": "Choose Transport:","options": ["su-northag-mc-electronic-warfare-team-1", "su-northag-mc-electronic-warfare-team-2", "su-northag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "su-northag-mc-electronic-warfare-team-1",
-          "name": "BMP-1K",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BMP-1K", "mode": "append","equipmentId": "su-northag-bmp-1k" }  
-            ]
-          },
-      {
-          "id": "su-northag-mc-electronic-warfare-team-2",
-          "name": "BMP-2K",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BMP-2K", "mode": "append","equipmentId": "su-northag-bmp-2k" }  
-            ]
-          },
-		  {
-          "id": "su-northag-mc-electronic-warfare-team-3",
-          "name": "BTR-60PU",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "BTR-60PU", "mode": "append","equipmentId": "su-northag-btr-60pu" }  
-            ]
-          }
-          ]
+      ]
 },
-
-
-
+{
+      "id": "wp-su-naval-centag-mc-82mm-mortar-battery",
+      "name": "82mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 32,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "82mm Mortar","equipmentId": "wp-su-naval-centag-82mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "wp-su-naval-centag-mc-120mm-mortar-battery",
+      "name": "120mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 4, "name": "120mm Mortar","equipmentId": "wp-su-naval-centag-120mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "wp-su-naval-centag-mc-forward-observation-officer",
+      "name": "Mortar Observation Officer",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-naval-centag-infantry-command-team" },{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-naval-centag-btr-60pu"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
+      ]
+    },
 
 
 
@@ -873,25 +892,7 @@
       "optionGroupLimits": [],
       "options": []
 },
-{
-      "id": "wp-su-naval-centag-mc-120mm-mortar-battery",
-      "name": "120mm Mortar Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 48,
-      "br": 0,
-      "morale": "",
-      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
-      "unitComposition": [
-        {"qty": 4, "name": "120mm Mortar","equipmentId": "wp-su-naval-centag-120mm-mortar" }
-      ],
-      "specialRules": [
-        {"name": "Off-table"}
-      ],
-      
-      "options": []
-    },
+
 
    {
       "id": "wp-su-naval-centag-mc-air-defence-tank",
@@ -965,25 +966,7 @@
 		  
           ]
     },
-{
-      "id": "wp-su-naval-centag-mc-82mm-mortar-battery",
-      "name": "82mm Mortar Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 32,
-      "br": 0,
-      "morale": "",
-      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
-      "unitComposition": [
-        {"qty": 4, "name": "82mm Mortar","equipmentId": "wp-su-naval-centag-82mm-mortar" }
-      ],
-      "specialRules": [
-        {"name": "Off-table"}
-      ],
-      
-      "options": []
-    },
+
   
  {
       "id": "wp-su-naval-centag-afs-cleared-for-chemical-attack",
