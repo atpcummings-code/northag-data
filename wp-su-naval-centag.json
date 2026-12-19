@@ -145,8 +145,8 @@
       "morale": "P",
       "unitComposition": [
         {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"},
-		  {"qty": 3,"name": "Machine Gun Fire Teams in foxholes","equipmentId": "wp-su-naval-centag-mg-fire-team"},
-        {"qty": 3,"name": "Infantry Anti-Tank Teams in foxholes","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
+		  {"qty": 3,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-naval-centag-mg-fire-team"},
+        {"qty": 3,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
       ],
       "specialRules": [
         {"name": "Scout"}
@@ -196,8 +196,8 @@
 	 {
           "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-5",
           "name": "SA-7 Grail AA Weapons Team",
-          "points": 8,
-          "br": 0, 
+          "points": 14,
+          "br": 2, 
           "composition": [
            {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
           ]
@@ -205,8 +205,8 @@
 {
           "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-6",
           "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
+          "points": 11,
+          "br": 2,
           "composition": [
            {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
           ]
@@ -430,205 +430,6 @@
     },
 
 
-
-
-
-
-
-
-	 
-	 
-	 
-	 
-	 
-
-  {
-      "id": "wp-su-naval-centag-fsu-air-defence-battery",
-      "name": "Air Defence Battery",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 24,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        
-        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-su-naval-centag-zsu-23-4-shilka"}
-      ],
-      "specialRules": [
-        {"name": "AA"}
-      ],
-       "optionGroupLimits": [
-{ "options": ["wp-su-naval-centag-fsu-air-defence-battery-1"], "min": 0, "max": 1 } 
-
-],  
-    "options": [
-{
-          "id": "wp-su-naval-centag-fsu-air-defence-battery-1",
-          "name": "Replace both ZSU-23-4 with two SA-9 Gaskin",
-          "points": 0,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-su-naval-centag-sa-9-gaskin" }
-          ]
-}
-]
-    },
-   
-{
-      "id": "wp-su-naval-centag-fsu-special-warfare-infiltration-patrol",
-      "name": "Special Warfare Infiltration Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 54,
-      "br": 5,
-      "morale": "E",
-      "unitComposition": [
-        {"qty": 1, "name": "M48","equipmentId": "wp-su-naval-centag-m-48" },
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "wp-su-naval-centag-infantry-fire-team" },
-        {"qty": 1, "name": "Infantry Anti-Tank Team","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team" },
-        {"qty": 1, "name": "M113","equipmentId": "wp-su-naval-centag-m-113"}
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"},
-        {"name": "Behind Enemy Lines"}
-      ]
-  
-}, 
-    {
-      "id": "wp-su-naval-centag-fsu-dismounted-motor-rifle-platoon",
-      "name": "Dismounted Motor Rifle Platoon",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 30,
-      "br": 6,
-      "morale": "C",
-      "unitComposition": [
-        {
-          "qty": 3,
-          "name": "Infantry Fire Teams in foxholes",
-          "equipmentId": "wp-su-naval-centag-infantry-fire-team" 
-        },
-        {
-          "qty": 3,
-          "name": "Infantry Anti-Tank Teams in foxholes",
-          "equipmentId": "wp-su-naval-centag-infantry-anti-tank-team" 
-        }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"}
-      ],
-            
-      "options": []
-    },
-   
-{
-      "id": "wp-su-naval-centag-fsu-bridge-demolition",
-      "name": "Bridge Demolition",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At the start if any of his turns, the player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 the demolition charge fails to go off.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-
-
-   {
-      "id": "wp-su-naval-centag-fsu-smg-dug-out",
-      "name": "sMG Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 9,
-      "morale": "C",
-      "br": 1,
-      "notes": "",
-      "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a tripod PKM sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}
-        
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-        {"name": "Dug-in"}
-      ],
-      "options": []
-    },
-  
-   {
-      "id": "wp-su-naval-centag-fsu-marked-minefield",
-      "name": "Marked Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-  "options": []
-    },
-{
-      "id": "wp-su-naval-centag-fsu-hidden-minefield",
-      "name": "Hidden Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 30,
-      "br": 0,
-      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-  "options": []
-    },
-   {
-      "id": "wp-su-naval-centag-fsu-fortified-building",
-      "name": "Fortified Building",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 20,
-      "br": 0,
-      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-
-
-{
-      "id": "wp-su-naval-centag-fsu-anti-tank-gun-battery-dug-out",
-      "name": "Anti-Tank Gun Battery Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 26,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "T-12 100mm anti-tank guns","equipmentId": "wp-su-naval-centag-100mm-t-12" }
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-        {"name": "Dug-in"}
-      ]
-},
-
  {
       "id": "wp-su-naval-centag-vu-tank-company",
       "name": "Tank Company",
@@ -637,222 +438,114 @@
       "maxQty": 1,
       "points": 170,
       "br": 20,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [{"qty": 10, "name": "T-55","equipmentId": "wp-su-naval-centag-t-55"}],
-      "specialRules": [],
-      "optionGroupLimits": [
-{ "groupName": "Upgrades:","options": ["wp-su-naval-centag-vu-tank-company-1", "wp-su-naval-centag-vu-tank-company-2"], "min": 0, "max": 2 } 
-],
-      "options": [
-        { "id": "wp-su-naval-centag-vu-tank-company-1", "name": "Replace all T-55 with T-72M1", "points": 70, "br": 0, "composition": [{"qty": 10, "name": "T-72M1", "mode": "modify", "replaces": "T-55","equipmentId": "wp-su-naval-centag-t-72m1" }] }, 
-        { "id": "wp-su-naval-centag-vu-tank-company-2", "name": "Upgrade one tank with KMT Mine Plough", "points": 5, "br": 0, "composition": [{"qty": 1, "name": "Tank with KMT Mine Plough", "mode": "append"}] }
-      ]
-    },
-
-	 
-    {
-      "id": "wp-su-naval-centag-vu-motorised-rifle-company",
-      "name": "Motorised Rifle Company",
+      "specialRules": []
+    },	 
+{
+      "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon",
+      "name": "BTR Mechanised Naval Rifle Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
-      "points": 132,
-      "br": 30,
-      "morale": "C",
-      "notes": "3 Motorised Rifle Platoons. Each with 3 Machine Gun Fire Teams and 3 Infantry Anti-Tank Teams. in 3 BTR-70",
-      "optionGroupLimits": [
-
-{ "groupName": "Replace all BTR-70s with BMP-1s", "options": ["wp-su-naval-centag-vu-motorised-rifle-company-1"], "min": 0, "max": 1 }, 
-         
-{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 1", "options": ["wp-su-naval-centag-vu-motorised-rifle-company-4", "wp-su-naval-centag-vu-motorised-rifle-company-5", "wp-su-naval-centag-vu-motorised-rifle-company-6", "wp-su-naval-centag-vu-motorised-rifle-company-7", "wp-su-naval-centag-vu-motorised-rifle-company-8", "wp-su-naval-centag-vu-motorised-rifle-company-9"], "min": 0, "max": 2 },
- 
-{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 2", "options": ["wp-su-naval-centag-vu-motorised-rifle-company-10", "wp-su-naval-centag-vu-motorised-rifle-company-11", "wp-su-naval-centag-vu-motorised-rifle-company-12", "wp-su-naval-centag-vu-motorised-rifle-company-13", "wp-su-naval-centag-vu-motorised-rifle-company-14", "wp-su-naval-centag-vu-motorised-rifle-company-15"], "min": 0, "max": 2 } ,
-
-{ "groupName": "Add up to 2 Infantry Weapons Teams for Platoon 3", "options": ["wp-su-naval-centag-vu-motorised-rifle-company-16", "wp-su-naval-centag-vu-motorised-rifle-company-17", "wp-su-naval-centag-vu-motorised-rifle-company-18", "wp-su-naval-centag-vu-motorised-rifle-company-19", "wp-su-naval-centag-vu-motorised-rifle-company-20", "wp-su-naval-centag-vu-motorised-rifle-company-21"], "min": 0, "max": 2 }
-
-],
+      "points": 39,
+      "br": 10,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 9, "name": "BTR-70", "equipmentId": "wp-su-naval-centag-btr-70"},
-        {"qty": 9, "name": "Machine Gun Fire Teams","equipmentId": "wp-su-naval-centag-infantry-fire-team" },
-        {"qty": 9, "name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team" }
+        {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"},
+	{"qty": 3,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-naval-centag-mg-fire-team"},
+        {"qty": 3,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
       ],
-      "specialRules": [],
-      "options": [
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-1",
-          "name": "BMP-1",
-          "points": 108,
-          "br": 0,
-          "composition": [ 
-          {"qty": 9, "name": "BMP-1","equipmentId": "wp-su-naval-centag-bmp-1", "mode": "modify", "replaces": "BTR-70"}
+      "specialRules": [
+        {"name": "Scout"}
+      ],
+            "optionGroupLimits": [
+    { "groupName": "Platoon may add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-naval-rifle-platoon-1", "wp-su-naval-centag-vu-naval-rifle-platoon-2", "wp-su-naval-centag-vu-naval-rifle-platoon-3", "wp-su-naval-centag-vu-naval-rifle-platoon-4", "wp-su-naval-centag-vu-naval-rifle-platoon-5", "wp-su-naval-centag-vu-naval-rifle-platoon-6"], "min": 2, "max": 2 }
+            ],
+ "options": [
+{
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 7,
+          "br": 1,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"} 
+          
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-2",
+          "name": "Sniper Team",
+          "points":9,
+          "br": 1,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}  
+          ]
+         },
+	 {
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-3",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 13,
+          "br": 1,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-3-sagger"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
           ]
         },
+        {
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-4",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 17,
+          "br": 1,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-4-spigot"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
+          ]
+        },
+	 {
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-5",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 11,
+          "br": 1, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
+          ]
+        },
+{
+          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-6",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 8,
+          "br": 1,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
+          ]
+        }
 
-        
-         {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-4",
-          "name": "sPKM GPMG Weapons Team",
-          "points": 4,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-5",
-          "name": "AT-3 Sagger ATGM Weapons Team",
-          "points": 10,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-3-sagger"} 
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-6",
-          "name": "AT-4 Spigot ATGM Weapons Team",
-          "points": 14,
-          "br": 0,    
-          "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-4-spigot"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-7",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-8",
-          "name": "SA-7 Grail AA Weapons Team",
-          "points": 8,
-          "br": 0, 
-          "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-9",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 0,  
-          "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"}  
-          ]
-         },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-10",
-          "name": "sPKM GPMG Weapons Team",
-          "points": 4,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-11",
-          "name": "AT-3 Sagger ATGM Weapons Team",
-          "points": 10,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-3-sagger"} 
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-12",
-          "name": "AT-4 Spigot ATGM Weapons Team",
-          "points": 14,
-          "br": 0,    
-          "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-4-spigot"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-13",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-14",
-          "name": "SA-7 Grail AA Weapons Team",
-          "points": 8,
-          "br": 0, 
-          "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-15",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 0,  
-          "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"}  
-          ]
-         },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-16",
-          "name": "sPKM GPMG Weapons Team",
-          "points": 4,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-17",
-          "name": "AT-3 Sagger ATGM Weapons Team",
-          "points": 10,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-3-sagger"} 
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-18",
-          "name": "AT-4 Spigot ATGM Weapons Team",
-          "points": 14,
-          "br": 0,    
-          "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-at-4-spigot"}  
-          ]
-        },
-{
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-19",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 5,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-20",
-          "name": "SA-7 Grail AA Weapons Team",
-          "points": 8,
-          "br": 0, 
-          "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"}  
-          ]
-        },
-        {
-          "id": "wp-su-naval-centag-vu-motorised-rifle-company-21",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 0,  
-          "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"}  
-          ]
-         }
-      ]
-    },  
+ ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	 
+
+
+
+
+
+
+
+
+	 
 
 {
       "id": "wp-su-naval-centag-mc-tank-company",
