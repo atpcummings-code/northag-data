@@ -417,16 +417,6 @@
       "specialRules": [
         {"name": "Officer"},
          {"name": "Air Spotter"}
-      ],
-     
-      "options": [
-        {
-          "id": "wp-su-naval-centag-fsu-forward-air-controller-1",
-          "name": "Add Dug-in special rule.",
-          "points": 2,
-          "br": 0,
-          "specialRules": { "mode": "modify", "append": "Dug-in"}      
-        }
       ]
     },
 
