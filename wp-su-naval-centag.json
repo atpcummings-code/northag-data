@@ -820,96 +820,103 @@
          {"name": "Mortar Spotter"}
       ]
     },
-
-
-
-
-
-
-	 
-
-
-
-
-	 
-
-
-
-
-	 
-
-
-
-   {
-      "id": "wp-su-naval-centag-mc-close-support self-propelled-gun-battery",
-      "name": "Close Support Self Propelled Gun Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 26,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "2S1 Gvozdika SPG","equipmentId": "wp-su-naval-centag-2s1-gvozdika" }
-      ],
-      "specialRules": [{"name": "May not use indirect fire"}]
-      
-    },
-
- 
-
-{
-      "id": "wp-su-naval-centag-mc-supply-truck",
-      "name": "Supply Truck",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 9,
-      "br": 0,
-      "morale": "C",
-      "unitComposition": [{"qty": 1, "name": "URAL-4320", "equipmentId": "wp-su-naval-centag-ural-4320" }],
-      "specialRules": [
-        {"name": "Resupply"}
-      ]
-},
-{
-      "id": "wp-su-naval-centag-mc-ambulance",
-      "name": "Ambulance",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "MT-LB Ambulance", "equipmentId": "wp-su-naval-centag-mt-lb-ambulance" }
-       ],
-      "specialRules": [
-        {"name": "Ambulance"}
-      ],
-      "optionGroupLimits": [],
-      "options": []
-},
-
-
-   {
-      "id": "wp-su-naval-centag-mc-air-defence-tank",
-      "name": "Air Defence Tank",
+	  {
+      "id": "wp-su-naval-mc-anti-tank-platoon",
+      "name": "Anti-tank Platoon", 
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 2,
-      "points": 12,
-      "br": 1,
-      "morale": "C",
+      "points": 54,
+      "br": 3,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "ZSU-23-4 Shilka","equipmentId": "wp-su-naval-centag-zsu-234-shilka" }
+        {"qty": 3, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "wp-su-naval-brdm-2-malyutka" }
+      ],
+      "specialRules": [{"name": "Ambush"}],
+      "optionGroupLimits": [
+
+{ "groupName": "Upgrade to:", "options": ["wp-su-naval-mc-anti-tank-platoon-1"], "min": 0, "max": 1 }
+	  ],
+      "options": [
+		  {
+          "id": "wp-su-naval-mc-anti-tank-platoon-1",
+          "name": "BRDM-2 AT-5 Konkurs",
+          "points": 24,
+          "br": 0, 
+          "composition": [
+           {"qty": 3, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "wp-su-naval-brdm-2-konkurs"}  
+          ]
+        }
+	  ]
+    },
+{
+      "id": "wp-su-naval-centag-mc-air-defence-section",
+      "name": "Air Defence Section",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-su-naval-centag-zsu-234-shilka" }
       ],
       "specialRules": [
         {"name": "AA"}
-      ]
+      ],
+	"options": [
+		  {
+          "id": "wp-su-naval-centag-mc-air-defence-section-1",
+          "name": "BRDM-2 AT-5 Konkurs",
+          "points": 24,
+          "br": 0, 
+          "composition": [
+           {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-su-naval-centag-sa-9-gaskin" }  
+          ]
+        }
+	  ]
+
 },
+{
+      "id": "wp-su-naval-centag-mc-helicopter-gunship",
+      "name": "Helicopter Gunship",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 51,
+      "br": 6,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "KA-29TB","equipmentId": "wp-su-naval-centag-ka-29tb" },
+		  {"qty": 2,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-naval-centag-mg-fire-team"},
+        {"qty": 2,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
+      ],
+      "specialRules": [
+        {"name": "Helicopter"}
+      ]
+    },
+
+
+
+
+	 
+
+
+
+
+	 
+
+
+
+
+	 
+
+
+
+   
+
+
+   
     {
       "id": "wp-su-naval-centag-mc-surface-to-air-missile-launcher",
       "name": "Surface to Air Missile Launcher", 
@@ -1709,6 +1716,19 @@
     "armour": "Soft Skin", 
     "weapons": [{"weapon": "", "mount": "", "rof": ""}], 
     "specialRules": ["Scout3", "Helicopter","Artillery Spotter"] 
+  },
+	  { 
+    "equipmentId": "wp-su-naval-centag-ka-29tb", 
+    "type": "helicopter", 
+    "helicopterName": "KA-29TB, 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+
+      {"weapon": "AT-8 Songster (4)", "mount": "Hull"},
+      {"weapon": "4 x 20mm", "mount": "Hull", "rof": "High*", "range": 30}
+	], 
+    "specialRules": ["ATGM", "Helicopter"] 
   },
   { 
     "equipmentId": "wp-su-naval-centag-mi8-hip", 
