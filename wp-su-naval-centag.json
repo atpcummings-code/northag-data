@@ -456,9 +456,7 @@
 	{"qty": 3,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-naval-centag-mg-fire-team"},
         {"qty": 3,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
       ],
-      "specialRules": [
-        {"name": "Scout"}
-      ],
+     
             "optionGroupLimits": [
     { "groupName": "Platoon may add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-naval-rifle-platoon-1", "wp-su-naval-centag-vu-naval-rifle-platoon-2", "wp-su-naval-centag-vu-naval-rifle-platoon-3", "wp-su-naval-centag-vu-naval-rifle-platoon-4", "wp-su-naval-centag-vu-naval-rifle-platoon-5", "wp-su-naval-centag-vu-naval-rifle-platoon-6"], "min": 2, "max": 2 }
             ],
