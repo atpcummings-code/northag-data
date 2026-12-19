@@ -210,7 +210,7 @@
           "composition": [
            {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
           ]
-        },
+        }
 
  ]
 },
@@ -230,7 +230,7 @@
           "equipmentId": "wp-su-naval-centag-pt-76b"
         }
       ],
-      "specialRules": [{"name": "Scout","Amphibious"}],
+        "specialRules": [{"name": "Scout"},{"name":"Amphibious"}]
   
 },
 {
@@ -342,7 +342,7 @@
           
           "composition": 
           [ 
-          {"qty": 1, "name": "AGS-17","equipmentId": "wp-su-naval-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol" },{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}
+          {"qty": 1, "name": "AGS-17","equipmentId": "wp-su-naval-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol" },{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify", "replaces": "BTR-60"}
           ]
 }
 ]
