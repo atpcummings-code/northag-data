@@ -458,11 +458,12 @@
       ],
      
             "optionGroupLimits": [
-    { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-naval-rifle-platoon-1", "wp-su-naval-centag-vu-naval-rifle-platoon-2", "wp-su-naval-centag-vu-naval-rifle-platoon-3", "wp-su-naval-centag-vu-naval-rifle-platoon-4", "wp-su-naval-centag-vu-naval-rifle-platoon-5", "wp-su-naval-centag-vu-naval-rifle-platoon-6"], "min": 2, "max": 2 }
+    { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-1", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-2", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-3", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-4", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-5", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-6"], "min": 2, "max": 2 },
+	{ "groupName": "Replace any BTR-60s MG with AGS-17 grenade laucnehr:", "options": ["wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-7", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-8", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-9", "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-10"], "min": 0, "max": 1 }			
             ],
  "options": [
 {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-1",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-1",
           "name": "sPKM GPMG Weapons Team",
           "points": 7,
           "br": 1,
@@ -473,7 +474,7 @@
 		  ]
         },
 	 {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-2",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-2",
           "name": "Sniper Team",
           "points":9,
           "br": 1,  
@@ -482,7 +483,7 @@
           ]
          },
 	 {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-3",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-3",
           "name": "AT-3 Sagger ATGM Weapons Team",
           "points": 13,
           "br": 1,
@@ -491,7 +492,7 @@
           ]
         },
         {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-4",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-4",
           "name": "AT-4 Spigot ATGM Weapons Team",
           "points": 17,
           "br": 1,    
@@ -500,7 +501,7 @@
           ]
         },
 	 {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-5",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-5",
           "name": "SA-7 Grail AA Weapons Team",
           "points": 11,
           "br": 1, 
@@ -509,15 +510,57 @@
           ]
         },
 {
-          "id": "wp-su-naval-centag-vu-naval-rifle-platoon-6",
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-6",
           "name": "AGS-17 AGL Weapons Team",
           "points": 8,
           "br": 1,
           "composition": [
            {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"}    
           ]
+        },
+	 {
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-7",
+          "name": "Upgrade 1 BTR-60 with AGS-17",
+          "points": 2,
+          "br": 0,
+          "composition": [
+            {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 1, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
+		  
+		  ]
+        },
+{
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-8",
+          "name": "Upgrade 2 BTR-60 with AGS-17",
+          "points": 4,
+          "br": 0,
+          "composition": [
+            {"qty": 2, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 2, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-9",
+          "name": "Upgrade 3 BTR-60 with AGS-17",
+          "points": 6,
+          "br": 0,
+          "composition": [
+            {"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "name": "BTR-60"}
+            {"qty": 3, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "append"}
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-naval-centag-vu-btr-mechanised-naval-rifle-platoon-9",
+          "name": "Upgrade all 4 BTR-60 with AGS-17",
+          "points": 8,
+          "br": 0,
+          "composition": [
+            {"qty": 4, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-naval-centag-btr-60-ags17", "mode": "modify", "name": "BTR-60"}
+		  
+		  ]
         }
-
  ]
 },
 
