@@ -50,8 +50,6 @@
     { "groupName": "Platoon may add one of the following infantry weapons teams:", "options": ["wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-1", "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-2", "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-3"], "min": 0, "max": 1 }
             ],
  "options": [
-
-
 {
           "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-1",
           "name": "sPKM GPMG Weapons Team",
@@ -61,8 +59,6 @@
            {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"}  
           ]
         },
-
-
 {
           "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-2",
           "name": "AGS-17 AGL Weapons Team",
@@ -72,7 +68,6 @@
            {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"}  
           ]
         },
-
 {
           "id": "wp-su-naval-centag-fsu-dug-in-naval-rifle-platoon-3",
           "name": "SA-7 Grail AA Weapons Team",
@@ -82,12 +77,132 @@
            {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"}  
           ]
         }
-
+ ]
+},
+{
+      "id": "wp-su-naval-centag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 18,
+      "br": 1,
+      "morale": "P",
+      "Notes":"The cover is lost of the unit moves.", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "wp-su-naval-centag-infantry-weapons-team"},
+        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "wp-su-naval-centag-at-3-sagger"}
+      ],
+  
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": [
+{
+          "id": "wp-su-naval-centag-fsu-atgm-dug-out-1",
+          "name": "Upgrade AT-3 Sagger with AT-4 Spigot",
+          "points": 4,
+          "br": 0,
+          
+          "composition": 
+          [ 
+          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "wp-su-naval-centag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
+          ]
+}
 ]
-
-
     },
-   {
+ {
+      "id": "wp-su-naval-centag-fsu-sniper-hideout",
+      "name": "Sniper Hideout",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 16,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "wp-su-naval-centag-infantry-sniper-team"}
+      ],
+      "specialRules": [
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+        {"name": "Ambush"},
+         {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "wp-su-naval-centag-fsu-naval-rifle-platoon",
+      "name": "Naval Rifle Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 44,
+      "br": 9,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"},
+		  {"qty": 3,"name": "Machine Gun Fire Teams in foxholes","equipmentId": "wp-su-naval-centag-mg-fire-team"},
+        {"qty": 3,"name": "Infantry Anti-Tank Teams in foxholes","equipmentId": "wp-su-naval-centag-infantry-anti-tank-team"}
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ],
+            "optionGroupLimits": [
+    { "groupName": "Platoon may add one of the following infantry weapons teams mounte din a BTR 60:", "options": ["wp-su-naval-centag-fsu-naval-rifle-platoon-1", "wp-su-naval-centag-fsu-naval-rifle-platoon-2", "wp-su-naval-centag-fsu-naval-rifle-platoon-3", "wp-su-naval-centag-fsu-naval-rifle-platoon-4", "wp-su-naval-centag-fsu-naval-rifle-platoon-5", "wp-su-naval-centag-fsu-naval-rifle-platoon-6"], "min": 0, "max": 1 }
+            ],
+ "options": [
+{
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-spkm-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-naval-centag-btr-60"} 
+          
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-2",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-sniper-team"} ,{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"} 
+          ]
+         },
+{
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-2",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-infantry-ag-17-team"},{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"}   
+          ]
+        },
+{
+          "id": "wp-su-naval-centag-fsu-naval-rifle-platoon-3",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-naval-centag-sa-7-grail"},{"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-naval-centag-btr-60"}   
+          ]
+        }
+ ]
+},
+
+
+
+
+	 
+	 
+	 
+	 {
       "id": "wp-su-naval-centag-fsu-tank-platoon",
       "name": "Tank Platoon", 
       "category": "Forward Screen Units",
@@ -325,27 +440,7 @@
       ],
       "options": []
     },
-   {
-      "id": "wp-su-naval-centag-fsu-sniper-hideout",
-      "name": "Sniper Hideout",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "wp-su-naval-centag-infantry-sniper-team"}
-      ],
-      "specialRules": [
-        {"name": "Sniper"},
-         {"name": "Behind Enemy Lines"},
-        {"name": "Ambush"},
-         {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
+  
    {
       "id": "wp-su-naval-centag-fsu-marked-minefield",
       "name": "Marked Minefield",
@@ -390,40 +485,7 @@
       
       "options": []
     },
-{
-      "id": "wp-su-naval-centag-fsu-atgm-dug-out",
-      "name": "ATGM Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 17,
-      "br": 1,
-      "morale": "C",
-      "Notes":"The cover is lost of the unit moves.", 
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team ","equipmentId": "wp-su-naval-centag-infantry-weapons-team"},
-        {"qty": 1, "name": "AT-3 Sagger","equipmentId": "wp-su-naval-centag-at-3-sagger"}
-      ],
-  
-      "specialRules": [
-        {"name": "Ambush"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": [
-{
-          "id": "wp-su-naval-centag-fsu-atgm-dug-out-1",
-          "name": "Replace AT-3 Sagger with AT-4 Spigot",
-          "points": 4,
-          "br": 0,
-          
-          "composition": 
-          [ 
-          {"qty": 1, "name": "AT-4 Spigot","equipmentId": "wp-su-naval-centag-at-4-spigot", "mode": "modify", "replaces": "AT-3 Sagger"}
-          ]
-}
-]
-    },
+
 
 {
       "id": "wp-su-naval-centag-fsu-anti-tank-gun-battery-dug-out",
