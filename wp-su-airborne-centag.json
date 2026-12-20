@@ -1,6 +1,6 @@
 {
   "id": "wp-su-airborne-centag",
-  "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wwp-su-airborne.svg",
+  "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/wp-su-airborne.svg",
   "name": "Soviet Airborne Brigade Battlegroup",
   "group": "CENTAG",
   "year": "1983",
@@ -470,7 +470,7 @@
          {"name": "Air Spotter"}
       ],
 		 "optionGroupLimits": [
-		 { "groupName": "Mount in:", "options": ["wwp-su-airborne-centag-fsu-forward-air-controller-1", "wp-su-airborne-centag-fsu-forward-air-controller-2"], "min": 0, "max": 1 }
+		 { "groupName": "Mount in:", "options": ["wp-su-airborne-centag-fsu-forward-air-controller-1", "wp-su-airborne-centag-fsu-forward-air-controller-2"], "min": 0, "max": 1 }
             ],
 "options": [
 {
@@ -1060,8 +1060,150 @@
         }
  ]
 }, 	 
+{
+      "id": "wp-su-airborne-centag-mc-air-assault-platoon",
+      "name": "Air Assault Platoon",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 29,
+      "br": 8,
+      "morale": "P",
+      "unitComposition": [
+	{"qty": 2,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
+        {"qty": 2,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
+      ],
+     
+            "optionGroupLimits": [
+{ "groupName": "Choose Helicopter:", "options": ["wp-su-airborne-centag-mc-air-assault-platoon-7", "wp-su-airborne-centag-mc-air-assault-platoon-8"], "min": 0, "max": 1 },    
+{ "groupName": "Platoon must add one of the following infantry weapons teams:", "options": ["wp-su-airborne-centag-mc-air-assault-platoon-1", "wp-su-airborne-centag-mc-air-assault-platoon-2", "wp-su-airborne-centag-mc-air-assault-platoon-3", "wp-su-airborne-centag-mc-air-assault-platoon-4", "wp-su-airborne-centag-mc-air-assault-platoon-5", "wp-su-airborne-centag-mc-air-assault-platoon-6"], "min": 1, "max": 1 }
+				
+            ],
+ "options": [
+{
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"}           
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-2",
+          "name": "Sniper Team",
+          "points":6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"}
+          ]
+         },
+	 {
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-3",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-3-sagger"}          ]
+        },
+        {
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-4",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-4-spigot"}
+          ]
+        },
+	 {
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-5",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"} 
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-6",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"}
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-7",
+          "name": "Mi-8 TVK",
+          "points": 0,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "Mi-8 TVK", "mode": "append","equipmentId": "wp-su-airborne-centag-mi8-tvk"}
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-mc-air-assault-platoon-8",
+          "name": "Mi-17 Hip",
+          "points": 0,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "Mi-17 Hip", "mode": "append","equipmentId": "wp-su-airborne-centag-mi17-hip"}
+          ]
+        }
 
+ ]
+}, 	
+	 {
+      "id": "wp-su-airborne-centag-mc-military-police-team",
+      "name": "Military Police Team",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },
+        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-su-airborne-centag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Traffic Control"}
+      ],
+      
+      "options": []
+    },
 
+      "id": "wp-su-naval-mc-btr-rd-anti-tank-section",
+      "name": "BTR-RDAnti-tank Section", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 20,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "BTR-RD","equipmentId": "wp-su-naval-brdm-2-malyutka" }
+      ],
+      "specialRules": [{"name": "Ambush"}],
+      "optionGroupLimits": [
+
+{ "groupName": "Upgrade to:", "options": ["wp-su-naval-mc-anti-tank-platoon-1"], "min": 0, "max": 1 }
+	  ],
+      "options": [
+		  {
+          "id": "wp-su-naval-mc-anti-tank-platoon-1",
+          "name": "BRDM-2 AT-5 Konkurs",
+          "points": 24,
+          "br": 0, 
+          "composition": [
+           {"qty": 3, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "wp-su-naval-brdm-2-konkurs"}  
+          ]
+        }
+	  ]
+    },
 
 	 
 
@@ -1215,26 +1357,7 @@
  ]
 }, 
 
-{
-      "id": "wp-su-airborne-centag-mc-military-police-team",
-      "name": "Military Police Team",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },
-        {"qty": 1, "name": "UAZ 469","equipmentId": "wp-su-airborne-centag-uaz-469"}
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Traffic Control"}
-      ],
-      
-      "options": []
-    },
+
 {
       "id": "wp-su-airborne-centag-mc-tactical-operations-centre",
       "name": "Tactical Operations Centre",
@@ -1335,34 +1458,6 @@
       ]
     },
 	  {
-      "id": "wwp-su-naval-mc-anti-tank-platoon",
-      "name": "Anti-tank Platoon", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 54,
-      "br": 3,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 3, "name": "BRDM-2 AT-3 Malyutka","equipmentId": "wwp-su-naval-brdm-2-malyutka" }
-      ],
-      "specialRules": [{"name": "Ambush"}],
-      "optionGroupLimits": [
-
-{ "groupName": "Upgrade to:", "options": ["wwp-su-naval-mc-anti-tank-platoon-1"], "min": 0, "max": 1 }
-	  ],
-      "options": [
-		  {
-          "id": "wwp-su-naval-mc-anti-tank-platoon-1",
-          "name": "BRDM-2 AT-5 Konkurs",
-          "points": 24,
-          "br": 0, 
-          "composition": [
-           {"qty": 3, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "wwp-su-naval-brdm-2-konkurs"}  
-          ]
-        }
-	  ]
-    },
 {
       "id": "wp-su-airborne-centag-mc-air-defence-section",
       "name": "Air Defence Section",
@@ -1515,7 +1610,7 @@
       "options": []
     },   
 {
-      "id": "wwp-su-naval-afs-timed-su-25-frogfoot-air-strike",
+      "id": "wp-su-naval-afs-timed-su-25-frogfoot-air-strike",
       "name": "Timed SU-25 Frogfoot Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
