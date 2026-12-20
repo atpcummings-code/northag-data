@@ -1175,9 +1175,9 @@
       
       "options": []
     },
-
-      "id": "wp-su-naval-mc-btr-rd-anti-tank-section",
-      "name": "BTR-RDAnti-tank Section", 
+{
+      "id": "wp-su-airborne-mc-btr-rd-anti-tank-section",
+      "name": "BTR-RD Anti-tank Section", 
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
@@ -1185,24 +1185,43 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "BTR-RD","equipmentId": "wp-su-naval-brdm-2-malyutka" }
+        {"qty": 2, "name": "BTR-RD","equipmentId": "wp-su-airborne-centag-btr-rd" }
       ],
       "specialRules": [{"name": "Ambush"}],
       "optionGroupLimits": [
 
-{ "groupName": "Upgrade to:", "options": ["wp-su-naval-mc-anti-tank-platoon-1"], "min": 0, "max": 1 }
+{ "groupName": "Upgrade to both AT-4 Spigot to AT-5 Spandrel:", "options": ["wp-su-airborne-mc-btr-rd-anti-tank-section-1"], "min": 0, "max": 1 }
 	  ],
       "options": [
 		  {
-          "id": "wp-su-naval-mc-anti-tank-platoon-1",
-          "name": "BRDM-2 AT-5 Konkurs",
-          "points": 24,
+          "id": "wp-su-airborne-mc-btr-rd-anti-tank-section-1",
+          "name": "BTR-RD (AT-5) upgrade",
+          "points": 4,
           "br": 0, 
           "composition": [
-           {"qty": 3, "name": "BRDM-2 AT-5 Spandrel", "equipmentId": "wp-su-naval-brdm-2-konkurs"}  
+           {"qty": 2, "name": "BTR-RD (AT-5), "equipmentId": "wp-su-airborne-centag-btr-rd-at5"}  
           ]
         }
 	  ]
+    },
+	 {
+      "id": "wp-su-airborne-centag-mc-asu-85m-tank-destroyer-section",
+      "name": "ASU-85M Tank Destroyer Section",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 28,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+     
+        {"qty": 2, "name": "ASU-85M","equipmentId": "wp-su-airborne-centag-asu-85m"}
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ],
+      
+      "options": []
     },
 
 	 
@@ -2078,7 +2097,25 @@
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
     "weapons": [{"weapon": "AT-4 Spigot (2)", "mount": "Pintle","equipmentId": "wp-su-airborne-centag-at-4-spigot"}],
-    "specialRules": ["Capacity 2","Amphibious"] 
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-btr-rd-at5", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-RD (AT-5 upgrade)", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "AT-5 Spandrel (2)", "mount": "Pintle","equipmentId": "wp-su-airborne-centag-at-5-spandrel"}],
+    "specialRules": ["Capacity 2","Amphibious","ATGM"] 
+  },
+	  	  { 
+    "equipmentId": "wp-su-airborne-centag-asu-85m", 
+    "type": "vehicle", 
+    "vehicleName": "ASU-85M", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "85mmD70", "mount": "Hull","equipmentId": "wp-su-airborne-centag-85mm-d70"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Ambush"] 
   },
 	   { 
     "equipmentId": "wp-su-airborne-centag-btr-zd", 
@@ -2465,7 +2502,12 @@
     "weaponName": "76mmD-56T", 
     "ammo": [{"AP": "3,2,2,1,-"}, {"HE": "Light, 1,1,1,1,1"}] 
   },
-    
+    { 
+    "equipmentId": "wp-su-airborne-centag-85mm-d70", 
+    "type": "weapon", 
+    "weaponName": "85mm D70", 
+    "ammo": [{"AP": "5,4,3,2,1"}, {"HE": "Light, 2,2,2,2,2"}] 
+  },
   { 
     "equipmentId": "wp-su-airborne-centag-100mm-d10", 
     "type": "weapon", 
