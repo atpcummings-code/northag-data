@@ -1011,34 +1011,34 @@
       "notes": "A single air strike by a SU-25 armed with 8 medium bombs or 4 large bombs, or four UB 32 rocket pods bombs.",
       "unitComposition": [ ],
       "specialRules": [],
-      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-csla-centag-afs-timed-su-25-fitter-air-strike-1", "wp-csla-centag-afs-timed-su-25-fitter-air-strike-2","wp-csla-centag-afs-timed-su-25-fitter-air-strike-3"], "min": 0, "max": 1 }],
+      "optionGroupLimits": [{"groupName": "Choose Payload:", "options": ["wp-naval-centag-afs-timed-su-25-fitter-air-strike-1", "wp-naval-centag-afs-timed-su-25-fitter-air-strike-2","wp-naval-centag-afs-timed-su-25-fitter-air-strike-3"], "min": 0, "max": 1 }],
       "options": [
         {
-          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-1",
+          "id": "wp-naval-centag-afs-timed-su-25-frogfoot-air-strike-1",
           "name": "8 Medium Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-naval-centag-su-25-1"},{"qty": 8, "name": "Medium Bombs"}
           ]
         },
           {
-          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-2",
+          "id": "wp-naval-centag-afs-timed-su-25-frogfoot-air-strike-2",
           "name": "4 Large Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-naval-centag-su-25-2"},{"qty": 4, "name": "Large Bombs"}
           ]
         },
 
 		  {
-          "id": "wp-csla-centag-afs-timed-su-25-frogfoot-air-strike-3",
+          "id": "wp-naval-centag-afs-timed-su-25-frogfoot-air-strike-3",
           "name": "four UB 32 rocket pods",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-csla-centag-su-25-3"},{"qty": 4, "name": "four UB 32 rocket pods"}
+              {"qty": 1, "name": "SU-25 Frogfoot","equipmentId": "wp-naval-centag-su-25-3"},{"qty": 4, "name": "four UB 32 rocket pods"}
           ]
         }
       ]
