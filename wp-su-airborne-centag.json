@@ -1483,6 +1483,24 @@
     "weapons": [{"weapon": "30mm", "mount": "Turret", "rof": "High", "range": 50,"equipmentId": "wp-su-airborne-centag-30mm"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "wp-su-airborne-centag-at-5-spandrel"}],
     "specialRules": ["Capacity 1","Amphibious","ATGM"] 
   },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-bmd-1p", 
+    "type": "vehicle", 
+    "vehicleName": "BMD-1P", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "wp-su-airborne-centag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "wp-su-airborne-centag-at-5-spandrel"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
+	    { 
+    "equipmentId": "wp-su-airborne-centag-bmd-1pk", 
+    "type": "vehicle", 
+    "vehicleName": "BMD-1PK", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "73mm Grom", "mount": "Turret","equipmentId": "wp-su-airborne-centag-73mm-grom"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "AT-5 Spandrel (1)", "mount": "Turret","equipmentId": "wp-su-airborne-centag-at-5-spandrel"}],
+    "specialRules": ["Capacity 1","Amphibious","ATGM"] 
+  },
 { 
     "equipmentId": "wp-su-airborne-centag-btr-60", 
     "type": "vehicle", 
@@ -1581,6 +1599,15 @@
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
     "weapons": [{"weapon": "2 x 23mm Cannons", "mount": "Turret", "rof": "High*", "range": 50,"equipmentId": "wp-su-airborne-centag-23mm"  }],
     "specialRules": ["AA","Amphibious"] 
+  },
+	     { 
+    "equipmentId": "wp-su-airborne-centag-btr-sd", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-SD", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [],
+    "specialRules": ["Resupply","Amphibious"] 
   },
 	  { 
     "equipmentId": "wp-su-airborne-centag-arcv-2", 
