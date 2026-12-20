@@ -469,6 +469,7 @@
         {"name": "Officer"},
          {"name": "Air Spotter"}
       ],
+		 "optionGroupLimits": [
 		 { "groupName": "Mount in:", "options": ["wwp-su-airborne-centag-fsu-forward-air-controller-1", "wp-su-airborne-centag-fsu-forward-air-controller-2"], "min": 0, "max": 1 }
             ],
 "options": [
