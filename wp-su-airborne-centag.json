@@ -635,7 +635,7 @@
       ],
      
             "optionGroupLimits": [
-    { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-1", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-2", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-3", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-4", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-5", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-6"], "min": 2, "max": 2 }
+    { "groupName": "Platoon must add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-1", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-2", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-3", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-4", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-5", "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon-6"], "min": 1, "max": 1 }
 				
             ],
  "options": [
