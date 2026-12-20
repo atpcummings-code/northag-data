@@ -571,7 +571,7 @@
           "points": 8,
           "br": 1,
           "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-D", "equipmentId": "wp-su-airborne-centag-btr-d", "mode": "modify", "replaces": "BTR-D","equipmentId": "wp-su-airborne-centag-btr-6d0"}    
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-D", "equipmentId": "wp-su-airborne-centag-btr-d", "mode": "modify", "replaces": "BTR-D", "equipmentId": "wp-su-airborne-centag-btr-d"}    
           ]
         },
 	 {
@@ -739,7 +739,7 @@
           "points":6,
           "br": 0,  
           "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"} ,
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"}
           ]
          },
 	 {
@@ -798,7 +798,7 @@
 
  ]
 }, 	
-
+{
       "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon",
       "name": "Airborne Rifle Platoon",
       "category": "Vanguard Unit",
