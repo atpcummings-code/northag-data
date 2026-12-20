@@ -1287,7 +1287,7 @@
 "wp-su-airborne-centag-mc-electronic-warfare-team"
      ],
 "optionGroupLimits": [
-		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-tactical-operations-centre-1", "wp-su-airborne-centag-mc-tactical-operations-centre"], "min": 1, "max": 1 }
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-tactical-operations-centre-1", "wp-su-airborne-centag-mc-tactical-operations-centre-2"], "min": 1, "max": 1 }
             ],
 "options": [
 {
@@ -1362,145 +1362,85 @@
 }
 ]
 },
-
-
-   
-	
-
-
-
-
-
-
-
-  
-   
 {
-      "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon",
-      "name": "BTR Mechanised Naval Rifle Platoon",
+      "id": "wp-su-airborne-centag-mc-forward-observation-officer",
+      "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
-      "maxQty": 2,
-      "points": 39,
-      "br": 10,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60"},
-	{"qty": 3,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
-        {"qty": 3,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },{"qty": 1, "name": "UAZ 469","equipmentId": "wp-su-airborne-centag-uaz-469"}
       ],
-     
-            "optionGroupLimits": [
-    { "groupName": "Platoon must add two of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-1", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-2", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-3", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-4", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-5", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-6"], "min": 2, "max": 2 },
-	{ "groupName": "Replace any BTR-60s MG with AGS-17 grenade launcher:", "options": ["wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-7", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-8", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-9", "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-10"], "min": 0, "max": 1 }			
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
+      ],
+	"optionGroupLimits": [
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-forward-observation-officer-1", "wp-su-airborne-centag-mc-forward-observation-officer-2"], "min": 1, "max": 1 }
             ],
- "options": [
+"options": [
 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-1",
-          "name": "sPKM GPMG Weapons Team",
-          "points": 7,
-          "br": 1,
-          "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"} 
-          
-		  
-		  ]
-        },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-2",
-          "name": "Sniper Team",
-          "points":9,
-          "br": 1,  
-          "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}  
-          ]
-         },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-3",
-          "name": "AT-3 Sagger ATGM Weapons Team",
-          "points": 13,
-          "br": 1,
-          "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-3-sagger"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}
-          ]
-        },
-        {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-4",
-          "name": "AT-4 Spigot ATGM Weapons Team",
-          "points": 17,
-          "br": 1,    
-          "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-4-spigot"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}
-          ]
-        },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-5",
-          "name": "SA-7 Grail AA Weapons Team",
-          "points": 11,
-          "br": 1, 
-          "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}    
-          ]
-        },
-{
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-6",
-          "name": "AGS-17 AGL Weapons Team",
-          "points": 8,
-          "br": 1,
-          "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}    
-          ]
-        },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-7",
-          "name": "Upgrade 1 BTR-60 with AGS-17",
-          "points": 2,
+          "id": "wp-su-airborne-centag-mc-forward-observation-officer-1",
+          "name": "BMD-1PK",
+          "points": 12,
           "br": 0,
-          "composition": [
-            {"qty": 3, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "name": "BTR-60"},
-            {"qty": 1, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-airborne-centag-btr-60-ags17", "mode": "append"}
-		  
-		  ]
-        },
-{
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-8",
-          "name": "Upgrade 2 BTR-60 with AGS-17",
+          
+          "composition": 
+          [ 
+
+{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+          ]
+},
+	{
+          "id": "wp-su-airborne-centag-mc-forward-observation-officer-2",
+          "name": "BTR-KD",
           "points": 4,
           "br": 0,
-          "composition": [
-            {"qty": 2, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "name": "BTR-60"},
-            {"qty": 2, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-airborne-centag-btr-60-ags17", "mode": "append"}
-		  
-		  ]
-        },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-9",
-          "name": "Upgrade 3 BTR-60 with AGS-17",
-          "points": 6,
-          "br": 0,
-          "composition": [
-           {"qty": 1, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "name": "BTR-60"},
-            {"qty": 3, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-airborne-centag-btr-60-ags17", "mode": "append"}
-		  
-		  ]
-        },
-	 {
-          "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon-10",
-          "name": "Upgrade all 4 BTR-60 with AGS-17",
-          "points": 8,
-          "br": 0,
-          "composition": [
-            {"qty": 4, "name": "BTR-60 (AGS-17)", "equipmentId": "wp-su-airborne-centag-btr-60-ags17", "mode": "modify","replaces": "BTR-60"}
-		  
-		  ]
-        }
- ]
-}, 
-
-
-
-
-
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+    },
+{
+      "id": "wp-su-airborne-centag-mc-btr-air-defence-tank",
+      "name": "BTR Air Defence Tank", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 1,
+      "morale": "P",
+      "notes": "",
+      "unitComposition": [
+        {"qty": 1, "name": "BTR-ZD","equipmentId": "wp-su-airborne-centag-btr-zd" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ]
+    },
+{
+      "id": "wp-su-airborne-centag-mc-bmd-air-defence-tank",
+      "name": "BMD Air Defence Tank", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 21,
+      "br": 2,
+      "morale": "P",
+      "notes": "",
+      "unitComposition": [
+        {"qty": 1, "name": "SA-7 Grail Manpad","equipmentId": "wp-su-airborne-centag-sa-7-grail" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ]
+    },
 {
       "id": "wp-su-airborne-centag-mc-82mm-mortar-battery",
       "name": "82mm Mortar Battery", 
@@ -1519,6 +1459,36 @@
       ],
       
       "options": []
+    },
+	 {
+      "id": "wp-su-airborne-centag-mc-helicopter-gunship",
+      "name": "Helicopter Gunship",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Mi-8 TVK","equipmentId": "wp-su-airborne-centag-mi8-tvk" }
+      ],
+      "specialRules": [
+        {"name": "Helicopter"}
+      ],
+		 "options": [
+{
+          "id": "wp-su-airborne-centag-mc-helicopter-gunship-1",
+          "name": "Mi-24D Hind Gunship",
+          "points": 10,
+          "br": 1,
+          
+          "composition": 
+          [ 
+
+{"qty": 1, "name": "Mi-24D Hind Gunship","equipmentId": "wp-su-airborne-centag-mi24d-hind" }
+          ]
+}
+]
     },
 {
       "id": "wp-su-airborne-centag-mc-120mm-mortar-battery",
@@ -1539,71 +1509,6 @@
       
       "options": []
     },
-{
-      "id": "wp-su-airborne-centag-mc-forward-observation-officer",
-      "name": "Forward Observation Officer",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-airborne-centag-btr-60pu"}
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Mortar Spotter"}
-      ]
-    },
-	  {
-{
-      "id": "wp-su-airborne-centag-mc-air-defence-section",
-      "name": "Air Defence Section",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 24,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 2, "name": "ZSU-23-4 Shilka","equipmentId": "wp-su-airborne-centag-zsu-234-shilka" }
-      ],
-      "specialRules": [
-        {"name": "AA"}
-      ],
-	"options": [
-		  {
-          "id": "wp-su-airborne-centag-mc-air-defence-section-1",
-          "name": "BRDM-2 AT-5 Konkurs",
-          "points": 24,
-          "br": 0, 
-          "composition": [
-           {"qty": 2, "name": "SA-9 Gaskin","equipmentId": "wp-su-airborne-centag-sa-9-gaskin" }  
-          ]
-        }
-	  ]
-
-},
-{
-      "id": "wp-su-airborne-centag-mc-helicopter-gunship",
-      "name": "Helicopter Gunship",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 51,
-      "br": 6,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "KA-29TB","equipmentId": "wp-su-airborne-centag-ka-29tb" },
-		  {"qty": 2,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
-        {"qty": 2,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
-      ],
-      "specialRules": [
-        {"name": "Helicopter"}
-      ]
-    },
- 
  {
       "id": "wp-su-airborne-centag-afs-surprise-landings",
       "name": "Surprise Landings", 
@@ -1855,8 +1760,8 @@
       "id": "reinforcement-request",
       "name": "Reinforcement Request", 
       "category": "(Optional) Reinforcement Requests",
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 2,
+      "maxQty": 2,
       "points": 0,
       "br": 0,
       "morale": "",
