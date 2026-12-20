@@ -307,6 +307,8 @@
       "minQty": 0,
       "maxQty": 3,
       "points": 13,
+		"excludes": "Mechanised BMD Airborne Rifle Patrol",
+	"excludesOptions": ["wp-su-airborne-centag-fsu-forward-air-controller-1"],
       "br": 3,
       "morale": "P",
       "unitComposition": [
@@ -338,6 +340,8 @@
       "minQty": 0,
       "maxQty": 3,
       "points": 18,
+	"excludes": "Mechanised BTR Airborne Rifle Patrol",
+	"excludesOptions": ["wp-su-airborne-centag-fsu-forward-air-controller-2"],
       "br": 2,
       "morale": "P",
       "unitComposition": [
@@ -376,8 +380,123 @@
 }
 ]
 },
+{
+      "id": "wp-su-airborne-centag-fsu-spetnatz-team",
+      "name": "Spetnatz Team",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 18,
+      "br": 1,
+      "morale": "E",
+      "Notes":"", 
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry MG Fire Team ","equipmentId": "wp-su-airborne-centag-infantry-mg-fire-team"}
+      ],
+  
+      "specialRules": [
+        {"name": "Scout"},
+         {"name": "Mortar Spotter"},
+		  {"name": "Behind Enemy Lines"}
+      ],
+      "optionGroupLimits": [
+    { "groupName": "May include one of the following:", "options": ["wp-su-airborne-centag-fsu-spetnatz-team-1", "wp-su-airborne-centag-fsu-spetnatz-team-2"], "min": 0, "max": 1 }
+            ],
 
+      "options": [
+{
+          "id": "wp-su-airborne-centag-fsu-spetnatz-team-1",
+          "name": "Bridge Demolitions",
+          "points": 10,
+          "br": 0,
+          "composition": 
+          [ 
+          {"qty": 1, "name": "Bridge Demolition", "mode": "append"}
+          ]
+},
+		  {
+          "id": "wp-su-airborne-centag-fsu-spetnatz-team-2",
+          "name": "Roadblock",
+          "points": 10,
+          "br": 0,
+            "composition": 
+          [ 
+          {"qty": 1, "name": "Roadblock", "mode": "append"}
+          ]
+}
+]
+    },
+{
+      "id": "wp-su-airborne-centag-fsu-artillery-observation-officer",
+      "name": "Artillery Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Artillery Spotter"}
+      ],
+         "options": [
+        {
+          "id": "wp-su-airborne-centag-fsu-artillery-observation-officer-1",
+          "name": "Add Dug-in special rule.",
+          "points": 2,
+          "br": 0,
+   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
+        }
+      ]
+    },
+	 {
+      "id": "wp-su-airborne-centag-fsu-forward-air-controller",
+      "name": "Forward Air Controller",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+	
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Air Spotter"}
+      ],
+		 { "groupName": "Mount in:", "options": ["wwp-su-airborne-centag-fsu-forward-air-controller-1", "wp-su-airborne-centag-fsu-forward-air-controller-2"], "min": 0, "max": 1 }
+            ],
+"options": [
+{
+          "id": "wp-su-airborne-centag-fsu-forward-air-controller-1",
+          "name": "BMD-1PK",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
 
+{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+          ]
+},
+	{
+          "id": "wp-su-airborne-centag-fsu-forward-air-controller-2",
+          "name": "BTR-KD",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+    },
 
 	 
 
@@ -426,52 +545,7 @@
       ]
 },
 
-{
-      "id": "wp-su-airborne-centag-fsu-spetnatz-team",
-      "name": "Spetnatz Team",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 18,
-      "br": 1,
-      "morale": "E",
-      "Notes":"", 
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry MG Fire Team ","equipmentId": "wp-su-airborne-centag-infantry-mg-fire-team"}
-      ],
-  
-      "specialRules": [
-        {"name": "Scout"},
-         {"name": "Mortar Spotter"},
-		  {"name": "Behind Enemy Lines"}
-      ],
-      "optionGroupLimits": [
-    { "groupName": "May include one of the following:", "options": ["wp-su-airborne-centag-fsu-spetnatz-team-1", "wp-su-airborne-centag-fsu-spetnatz-team-2"], "min": 0, "max": 1 }
-            ],
 
-      "options": [
-{
-          "id": "wp-su-airborne-centag-fsu-spetnatz-team-1",
-          "name": "Bridge Demolitions",
-          "points": 10,
-          "br": 0,
-          "composition": 
-          [ 
-          {"qty": 1, "name": "Bridge Demolition", "mode": "append"}
-          ]
-},
-		  {
-          "id": "wp-su-airborne-centag-fsu-spetnatz-team-2",
-          "name": "Roadblock",
-          "points": 10,
-          "br": 0,
-            "composition": 
-          [ 
-          {"qty": 1, "name": "Roadblock", "mode": "append"}
-          ]
-}
-]
-    },
 {
       "id": "wp-su-airborne-centag-fsu-mechanised-btr60-naval-rifle-reconnaissance-patrol",
       "name": "Mechanised BTR 60 Naval Rifle Reconnaissance Patrol",
@@ -504,50 +578,7 @@
 ]
 },
 
-{
-      "id": "wp-su-airborne-centag-fsu-artillery-observation-officer",
-      "name": "Artillery Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Artillery Spotter"}
-      ],
-         "options": [
-        {
-          "id": "wp-su-airborne-centag-fsu-artillery-observation-officer-1",
-          "name": "Add Dug-in special rule.",
-          "points": 2,
-          "br": 0,
-   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
-        }
-      ]
-    },
-	 {
-      "id": "wp-su-airborne-centag-fsu-forward-air-controller",
-      "name": "Forward Air Controller",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 14,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },
-	{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-airborne-centag-btr-60pu" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Air Spotter"}
-      ]
-    },
+
 
 
  {
