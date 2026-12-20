@@ -815,7 +815,7 @@
       ],
      
             "optionGroupLimits": [
-    { "groupName": "Platoon must add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-vu-airborne-rifle-platoon-1", "wp-su-airborne-centag-vu-airborne-rifle-platoon-2", "wp-su-airborne-centag-vu-airborne-rifle-platoon-3", "wp-su-airborne-centag-vu-airborne-rifle-platoon-4"], "min": 0, "max": 1 }
+    { "groupName": "Platoon must add one of the following infantry weapons teams:", "options": ["wp-su-airborne-centag-vu-airborne-rifle-platoon-1", "wp-su-airborne-centag-vu-airborne-rifle-platoon-2", "wp-su-airborne-centag-vu-airborne-rifle-platoon-3", "wp-su-airborne-centag-vu-airborne-rifle-platoon-4"], "min": 0, "max": 1 }
 				
             ],
  "options": [
@@ -847,7 +847,7 @@
            {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"}           ]
         },
 {
-          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-6",
+          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-4",
           "name": "AGS-17 AGL Weapons Team",
           "points": 5,
           "br": 1,
