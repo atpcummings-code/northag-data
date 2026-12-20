@@ -12,8 +12,7 @@
       "category": "Forward Screen Units",
       "minQty": 1,
       "maxQty": 1,
-      "points": 25,
-      
+      "points": 25,      
       "br": 0,
       "morale": "",
       "notes": "",
@@ -225,7 +224,7 @@
       "morale": "P",
 	"restricted": "yes",
       "unitComposition": [
-        {"qty": 1, "name": "Mi-2 Hoplite Scout","equipmentId": "wp-su-airborne-centag-mi2-hoplite-scout" }
+        {"qty": 1, "name": "Mi-2 Hoplite Scout","equipmentId": "wp-su-airborne-centag-mi2-hoplite" }
       ],
       "specialRules": [
         {"name": "Helicopter"},
@@ -1675,6 +1674,39 @@
       {"weapon": "AT-6 Spiral (2)", "mount": "Hull"},
       {"weapon": "MG", "mount": "Hull", "rof": "Medium", "range": 30}
     ], 
+    "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
+  },
+	   { 
+    "equipmentId": "wp-su-airborne-centag-mi2-hoplite", 
+    "type": "helicopter", 
+    "helicopterName": "Mi-2 Hoplite Scout, 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [], 
+    "specialRules": ["Capacity 2", "Helicopter","Scout3"] 
+  },
+	     { 
+    "equipmentId": "wp-su-airborne-centag-mi2-hoplite-viper", 
+    "type": "helicopter", 
+    "helicopterName": "Mi-2 Hoplite Viper, 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+		{"weapon": "UB-32 rockets (2)", "mount": "Hull"},
+		{"weapon": "23mm", "mount": "Hull"}
+	], 
+    "specialRules": ["Capacity 2", "Helicopter"] 
+  },
+	    { 
+    "equipmentId": "wp-su-airborne-centag-mi2-hoplite-salamander", 
+    "type": "helicopter", 
+    "helicopterName": "Mi-2 Hoplite Salamander, 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+		 {"weapon": "AT-3 Sagger (4)", "mount": "Hull"},
+		{"weapon": "23mm", "mount": "Hull"}
+	], 
     "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
   },
   { 
