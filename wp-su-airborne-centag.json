@@ -214,7 +214,66 @@
 
  ]
 },
-
+{
+      "id": "wp-su-airborne-centag-fsu-mi2-hoplite",
+      "name": "Mi-2 Hoplite Scout Helicopter",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+	"restricted": "yes",
+      "unitComposition": [
+        {"qty": 1, "name": "Mi-2 Hoplite Scout","equipmentId": "wp-su-airborne-centag-mi2-hoplite-scout" }
+      ],
+      "specialRules": [
+        {"name": "Helicopter"},
+		  {"name": "Scout3"},
+        {"name": "Mortar Spotter"}
+      ],
+	"options": [
+		{
+          "id": "wp-su-airborne-centag-fsu-mi2-hoplite-1",
+          "name": "Add 1 Timed 120mm Mortar Strike",
+          "points": 8,
+          "br": 0,
+			"composition": 
+          [ 
+          {"qty": 1, "name": "Timed 120mm Mortar Strike", "mode": "append"}
+          ]
+}
+	]
+},
+	 {
+      "id": "wp-su-airborne-centag-fsu-mi2-hoplite-viper-gunship",
+      "name": "Mi-2 Hoplite Viper Gunship",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+	"restricted": "yes",
+      "unitComposition": [
+         {"qty": 1, "name": "Mi-2 Hoplite Viper Gunship","equipmentId": "wp-su-airborne-centag-mi2-hoplite-viper" }
+      ],
+      "specialRules": [
+        {"name": "Helicopter"}
+      ],
+	"options": [
+		{
+          "id": "wp-su-airborne-centag-fsu-mi2-hoplite-viper-gunship-1",
+          "name": "Upgrade to Mi-2 Hoplite Salamander",
+          "points": 4,
+          "br": 0,
+			"composition": 
+          [ 
+         {"qty": 1, "name": "Mi-2 Hoplite Salamander","equipmentId": "wp-su-airborne-centag-mi2-hoplite-salamander" }
+          ]
+}
+	]
+},
 
 
 
@@ -262,36 +321,7 @@
         {"name": "Mortar Spotter"}
       ]
 },
-{
-      "id": "wp-su-airborne-centag-fsu-ka27-helix",
-      "name": "Kamov KA27 Helix Scout Helicopter",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 24,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "KA-27","equipmentId": "wp-su-airborne-centag-ka27-helix" }
-      ],
-      "specialRules": [
-        {"name": "Helicopter"},
-		  {"name": "Scout3"},
-        {"name": "Artillery Spotter"}
-      ],
-	"options": [
-		{
-          "id": "wp-su-airborne-centag-fsu-ka27-helix-1",
-          "name": "Timed 152mm Artillery Strike",
-          "points": 21,
-          "br": 0,
-			"composition": 
-          [ 
-          {"qty": 1, "name": "Timed 152mm Artillery Strike", "mode": "append"}
-          ]
-}
-	]
-},
+
 {
       "id": "wp-su-airborne-centag-fsu-spetnatz-team",
       "name": "Spetnatz Team",
