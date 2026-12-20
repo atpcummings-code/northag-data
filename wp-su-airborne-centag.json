@@ -1223,9 +1223,145 @@
       
       "options": []
     },
+{
+      "id": "wp-su-airborne-centag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+      ],
+      "specialRules": [{"name": "Senior Officer"}]
+      "optionGroupLimits": [
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-battlegroup-commander-1", "wp-su-airborne-centag-mc-battlegroup-commander-2"], "min": 1, "max": 1 }
+            ],
+"options": [
+{
+          "id": "wp-su-airborne-centag-mc-battlegroup-commander-1",
+          "name": "BMD-1PK",
+          "points": 8,
+          "br": 0,
+          
+          "composition": 
+          [ 
 
-	 
+{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+          ]
+},
+	{
+          "id": "wp-su-airborne-centag-mc-battlegroup-commander-2",
+          "name": "BTR-KD",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+    },
+	 {
+      "id": "wp-su-airborne-centag-mc-tactical-operations-centre",
+      "name": "Tactical Operations Centre",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team"}
 
+
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Communications"}
+      ],
+      "unlocks": [
+"wp-su-airborne-centag-mc-electronic-warfare-team"
+     ],
+"optionGroupLimits": [
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-tactical-operations-centre-1", "wp-su-airborne-centag-mc-tactical-operations-centre"], "min": 1, "max": 1 }
+            ],
+"options": [
+{
+          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-1",
+          "name": "BMD-1PK",
+          "points": 8,
+          "br": 0,
+          
+          "composition": 
+          [ 
+
+{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+          ]
+},
+	{
+          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-2",
+          "name": "BTR-KD",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+        },
+{
+      "id": "wp-su-airborne-centag-mc-electronic-warfare-team",
+      "name": "Electronic Warfare Team",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+		"restricted": "yes",
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}
+       ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Electronic Warfare"}
+      ]
+	"optionGroupLimits": [
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-electronic-warfare-team-1", "wp-su-airborne-centag-mc-electronic-warfare-team-2"], "min": 1, "max": 1 }
+            ],
+"options": [
+{
+          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-1",
+          "name": "BMD-1PK",
+          "points": 8,
+          "br": 0,
+          
+          "composition": 
+          [ 
+
+{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+          ]
+},
+	{
+          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-2",
+          "name": "BTR-KD",
+          "points": 0,
+          "br": 0,
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+},
 
 
    
@@ -1238,22 +1374,7 @@
 
 
   
-   {
-      "id": "wp-su-airborne-centag-mc-battlegroup-commander",
-      "name": "Battlegroup Commander",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 4,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },
-        {"qty": 1, "name": "BTR-60PU", "equipmentId": "wp-su-airborne-centag-btr-60pu"}
-      ],
-      "specialRules": [{"name": "Senior Officer"}]
-     
-    },
+   
 {
       "id": "wp-su-airborne-centag-mc-btr-mechanised-naval-rifle-platoon",
       "name": "BTR Mechanised Naval Rifle Platoon",
@@ -1377,50 +1498,9 @@
 }, 
 
 
-{
-      "id": "wp-su-airborne-centag-mc-tactical-operations-centre",
-      "name": "Tactical Operations Centre",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 3,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team"},
-{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-airborne-centag-btr-60pu"}
 
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Communications"}
-      ],
-      "unlocks": [
-"wp-su-airborne-centag-mc-electronic-warfare-team"
-     ],
-      
-      "options": []
-        },
 
-{
-      "id": "wp-su-airborne-centag-mc-electronic-warfare-team",
-      "name": "Electronic Warfare Team",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-		"restricted": "yes",
-      "br": 3,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"},{"qty": 1, "name": "BTR-60PU","equipmentId": "wp-su-airborne-centag-btr-60pu"}
-       ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Electronic Warfare"}
-      ]
-},
+
 {
       "id": "wp-su-airborne-centag-mc-82mm-mortar-battery",
       "name": "82mm Mortar Battery", 
