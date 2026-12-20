@@ -476,7 +476,7 @@
 {
           "id": "wp-su-airborne-centag-fsu-forward-air-controller-1",
           "name": "BMD-1PK",
-          "points": 0,
+          "points": 10,
           "br": 0,
           
           "composition": 
@@ -488,7 +488,7 @@
 	{
           "id": "wp-su-airborne-centag-fsu-forward-air-controller-2",
           "name": "BTR-KD",
-          "points": 0,
+          "points": 2,
           "br": 0,
           
           "composition": 
