@@ -1760,7 +1760,7 @@
 	   { 
     "equipmentId": "wp-su-airborne-centag-mi2-hoplite", 
     "type": "helicopter", 
-    "helicopterName": "Mi-2 Hoplite Scout, 
+    "helicopterName": "Mi-2 Hoplite Scout", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [], 
@@ -1769,7 +1769,7 @@
 	     { 
     "equipmentId": "wp-su-airborne-centag-mi2-hoplite-viper", 
     "type": "helicopter", 
-    "helicopterName": "Mi-2 Hoplite Viper, 
+    "helicopterName": "Mi-2 Hoplite Viper", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [
@@ -1781,7 +1781,7 @@
 	    { 
     "equipmentId": "wp-su-airborne-centag-mi2-hoplite-salamander", 
     "type": "helicopter", 
-    "helicopterName": "Mi-2 Hoplite Salamander, 
+    "helicopterName": "Mi-2 Hoplite Salamander", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [
