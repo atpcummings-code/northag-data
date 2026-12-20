@@ -102,7 +102,7 @@
           "points": 4,
           "br": 1,
           "composition": [
-           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"} 
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"} 
           
 		  
 		  ]
@@ -113,7 +113,7 @@
           "points":6,
           "br": 1,  
           "composition": [
-           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}  
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"}
           ]
          },
 	 {
@@ -122,7 +122,7 @@
           "points": 10,
           "br": 1,
           "composition": [
-           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-3-sagger"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-3-sagger"}
           ]
         },
         {
@@ -131,7 +131,7 @@
           "points": 14,
           "br": 1,    
           "composition": [
-           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-4-spigot"},{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-4-spigot"}
           ]
         },
 	 {
@@ -140,7 +140,7 @@
           "points": 8,
           "br": 1, 
           "composition": [
-           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}    
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"} 
           ]
         },
 {
@@ -149,7 +149,7 @@
           "points": 5,
           "br": 1,
           "composition": [
-           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"} ,{"qty": 4, "name": "BTR-60", "equipmentId": "wp-su-airborne-centag-btr-60", "mode": "modify", "replaces": "BTR-60","equipmentId": "wp-su-airborne-centag-btr-60"}    
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"} 
           ]
         }
 
@@ -273,8 +273,70 @@
 }
 	]
 },
+{
+      "id": "wp-su-airborne-centag-fsu-mortar-observation-officer",
+      "name": "Mortar Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 8,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
+      ],
+      
+      "options": [
+        {
+          "id": "wp-su-airborne-centag-fsu-mortar-observation-officer-1",
+          "name": "Add Dug-in special rule.",
+          "points": 2,
+          "br": 0,
+   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
+        }
+      ]
+    },
+{
+      "id": "wp-su-airborne-centag-fsu-mechanised-btr-airborne-rifle-patrol",
+      "name": "Mechanised BTR Airborne Rifle Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 13,
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "BTR-D","equipmentId": "wp-su-airborne-centag-btr-d"},
+		  {"qty": 1,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
+        {"qty": 1,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+        {"name": "Mortar Spotter"}
+      ],
+"options": [
+{
+          "id": "wp-su-airborne-centag-fsu-mechanised-btr-airborne-rifle-patrol-1",
+          "name": "Replace BTR-D pintle MG with AGS-17 grenade launcher",
+          "points": 2,
+          "br": 0,
+          
+          "composition": 
+          [ 
+         {"qty": 1, "name": "BTR-D (AGS-17)", "equipmentId": "wp-su-airborne-centag-btr-d-ags17", "mode": "modify", "replaces": "BTR-D"}
+          ]
+}
+]
+},
 
 
+
+
+	 
 
 
 
@@ -398,33 +460,7 @@
 }
 ]
 },
-{
-      "id": "wp-su-airborne-centag-fsu-mortar-observation-officer",
-      "name": "Mortar Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 8,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Mortar Spotter"}
-      ],
-      
-      "options": [
-        {
-          "id": "wp-su-airborne-centag-fsu-mortar-observation-officer-1",
-          "name": "Add Dug-in special rule.",
-          "points": 2,
-          "br": 0,
-   	 "specialRules": { "mode": "append", "rules": ["Dug-in"] }
-        }
-      ]
-    },
+
 {
       "id": "wp-su-airborne-centag-fsu-artillery-observation-officer",
       "name": "Artillery Observation Officer",
@@ -1457,6 +1493,51 @@
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "HMG", "mount": "Turret", "rof": "Medium", "range": 40},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-btr-d", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-D", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+	    { 
+    "equipmentId": "wp-su-airborne-centag-btr-d-ags17", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-D (AGS-17)", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "AGS-17", "mount": "Pintle", "rof": "Medium (or Light HE)", "range": 30}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-btr-kd", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-KD", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Capacity 1","Amphibious"] 
+  },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-btr-rd", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-RD", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "AT-4 Spigot (2)", "mount": "Pintle","equipmentId": "wp-su-airborne-centag-at-4-spigot"}],
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+	   { 
+    "equipmentId": "wp-su-airborne-centag-btr-zd", 
+    "type": "vehicle", 
+    "vehicleName": "BTR-ZD", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "weapons": [{"weapon": "2 x 23mm Cannons", "mount": "Turret", "rof": "High*", "range": 50,"equipmentId": "wp-su-airborne-centag-23mm"  }],
+    "specialRules": ["AA","Amphibious"] 
   },
 	  { 
     "equipmentId": "wp-su-airborne-centag-arcv-2", 
