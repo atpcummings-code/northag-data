@@ -702,8 +702,166 @@
         }
  ]
 }, 	 
+{
+      "id": "wp-su-airborne-centag-vu-air-assault-platoon",
+      "name": "Air Assault Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 29,
+      "br": 8,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4, "name": "BMD-1P", "equipmentId": "wp-su-airborne-centag-bmd-1p"},
+	{"qty": 2,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
+        {"qty": 2,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
+      ],
+     
+            "optionGroupLimits": [
+{ "groupName": "Choose Helicopter:", "options": ["wp-su-airborne-centag-vu-air-assault-platoon-7", "wp-su-airborne-centag-vu-air-assault-platoon-8"], "min": 0, "max": 1 },    
+{ "groupName": "Platoon must add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-vu-air-assault-platoon-1", "wp-su-airborne-centag-vu-air-assault-platoon-2", "wp-su-airborne-centag-vu-air-assault-platoon-3", "wp-su-airborne-centag-vu-air-assault-platoon-4", "wp-su-airborne-centag-vu-air-assault-platoon-5", "wp-su-airborne-centag-vu-air-assault-platoon-6"], "min": 1, "max": 1 }
+				
+            ],
+ "options": [
+{
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"}           
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-2",
+          "name": "Sniper Team",
+          "points":6,
+          "br": 0,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"} ,
+          ]
+         },
+	 {
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-3",
+          "name": "AT-3 Sagger ATGM Weapons Team",
+          "points": 10,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AT-3 Sagger ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-3-sagger"}          ]
+        },
+        {
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-4",
+          "name": "AT-4 Spigot ATGM Weapons Team",
+          "points": 14,
+          "br": 0,    
+          "composition": [
+           {"qty": 1, "name": "AT-4 Spigot ATGM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-at-4-spigot"}
+          ]
+        },
+	 {
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-5",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 0, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"} 
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-6",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"}
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-7",
+          "name": "Mi-8 TVK",
+          "points": 0,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "Mi-8 TVK", "mode": "append","equipmentId": "wp-su-airborne-centag-mi8-tvk"}
+          ]
+        },
+{
+          "id": "wp-su-airborne-centag-vu-air-assault-platoon-8",
+          "name": "Mi-17 Hip",
+          "points": 0,
+          "br": 0,
+          "composition": [
+           {"qty": 1, "name": "Mi-17 Hip", "mode": "append","equipmentId": "wp-su-airborne-centag-mi17-hip"}
+          ]
+        }
+
+ ]
+}, 	
+
+      "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon",
+      "name": "Airborne Rifle Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 6,
+      "morale": "P",
+"specialRules": [
+        {"name": "Paratroops"}      ],
+      "unitComposition": [
+	{"qty": 3,"name": "Machine Gun Fire Teams","equipmentId": "wp-su-airborne-centag-mg-fire-team"},
+        {"qty": 3,"name": "Infantry Anti-Tank Teams","equipmentId": "wp-su-airborne-centag-infantry-anti-tank-team"}
+      ],
+     
+            "optionGroupLimits": [
+    { "groupName": "Platoon must add one of the following infantry weapons teams mounted in a BTR 60:", "options": ["wp-su-airborne-centag-vu-airborne-rifle-platoon-1", "wp-su-airborne-centag-vu-airborne-rifle-platoon-2", "wp-su-airborne-centag-vu-airborne-rifle-platoon-3", "wp-su-airborne-centag-vu-airborne-rifle-platoon-4"], "min": 0, "max": 1 }
+				
+            ],
+ "options": [
+{
+          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-1",
+          "name": "sPKM GPMG Weapons Team",
+          "points": 4,
+          "br": 1,
+          "composition": [
+           {"qty": 1, "name": "sPKM Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-spkm-team"}           
+		  
+		  ]
+        },
+	 {
+          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-2",
+          "name": "Sniper Team",
+          "points":6,
+          "br": 1,  
+          "composition": [
+           {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-sniper-team"} 
+          ]
+         },
+	 	 {
+          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-3",
+          "name": "SA-7 Grail AA Weapons Team",
+          "points": 8,
+          "br": 1, 
+          "composition": [
+           {"qty": 1, "name": "SA-7 Grail AA Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-sa-7-grail"}           ]
+        },
+{
+          "id": "wp-su-airborne-centag-vu-airborne-rifle-platoon-6",
+          "name": "AGS-17 AGL Weapons Team",
+          "points": 5,
+          "br": 1,
+          "composition": [
+           {"qty": 1, "name": "AGS-17 AGL Weapons Team", "mode": "append","equipmentId": "wp-su-airborne-centag-infantry-ag-17-team"}
+          ]
+        }
+ ]
+}, 
 
 
+
+
+	 
 
 
 
@@ -1882,7 +2040,7 @@
 	], 
     "specialRules": ["Capacity 2", "Helicopter"] 
   },
-	    { 
+	     { 
     "equipmentId": "wp-su-airborne-centag-mi2-hoplite-salamander", 
     "type": "helicopter", 
     "helicopterName": "Mi-2 Hoplite Salamander", 
@@ -1891,6 +2049,34 @@
     "weapons": [
 		 {"weapon": "AT-3 Sagger (4)", "mount": "Hull"},
 		{"weapon": "23mm", "mount": "Hull"}
+	], 
+    "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
+  },
+	  { 
+    "equipmentId": "wp-su-airborne-centag-mi8-tvk", 
+    "type": "helicopter", 
+    "helicopterName": "Mi-8 TVK", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+		{"weapon": "MG", "mount": "Hull", "rof": "Medium", "range": 30},
+		{"weapon": "UB-32 rockets (2)", "mount": "Hull"},
+		 {"weapon": "AT-2 Swatter (4)", "mount": "Hull"},
+      {"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}
+	], 
+    "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
+  },
+	   { 
+    "equipmentId": "wp-su-airborne-centag-mi17-hip", 
+    "type": "helicopter", 
+    "helicopterName": "Mi-17 Hip", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [
+		{"weapon": "MG", "mount": "Hull", "rof": "Medium", "range": 30},
+		{"weapon": "UB-32 rockets (2)", "mount": "Hull"},
+		 {"weapon": "AT-2 Swatter (4)", "mount": "Hull"},
+      {"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}
 	], 
     "specialRules": ["Capacity 2", "Helicopter","ATGM"] 
   },
