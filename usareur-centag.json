@@ -30,7 +30,7 @@
       "specialRules": [
         {"name": "Scout"},
         {"name": "Mortar Spotter"}
-      ],
+      ]
 
     },
     {
@@ -45,9 +45,43 @@
       "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "usareur-centag-oh-6-caysue"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
-"options": []
+"options": [
+		{
+          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-1",
+          "name": "Timed 155mm Artillery Strike",
+          "points": 24,
+          "br": 0,
+			"composition": 
+          [ 
+          {"qty": 1, "name": "Timed 155mm Artillery Strike", "mode": "append"}
+          ]
+},
+  {
+          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-1",
+          "name": "Replace OH-6 with OH-58 Kiowa",
+          "points": 10,
+          "br": 0,
+			"composition": 
+          [ 
+          {"qty": 1, "name": "OH-58 Kiowa", "mode": "replaces", "name": "OH-6 Cayuse Helicopter", "equipmentId": "usareur-centag-oh-58-kiowa"}
+          ]
+}
+	]
     },
 
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
 
 
