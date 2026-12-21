@@ -63,7 +63,7 @@
           "br": 0,
 			"composition": 
           [ 
-          {"qty": 1, "name": "OH-58 Kiowa", "mode": "replaces", "name": "OH-6 Cayuse Helicopter", "equipmentId": "usareur-centag-oh-58-kiowa"}
+          {"qty": 1, "name": "OH-58 Kiowa", "mode": "modify", "replaces": "OH-6 Cayuse Helicopter", "equipmentId": "usareur-centag-oh-58-kiowa"}
           ]
 }
 	]
@@ -1638,7 +1638,7 @@
     "vehicleName": "M825 Jeep with MG", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
-      "weapons": [{"weapon": "M40 Recoiless Rifle", "mount": "Hull", "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle"}] 
+      "weapons": [{"weapon": "M40 Recoiless Rifle", "mount": "Hull", "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle"}],
     "specialRules": ["Capacity 1"] 
   },
      { 
@@ -1647,7 +1647,7 @@
     "vehicleName": "M825 Jeep with MG", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
-      "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}] 
+      "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}] ,
     "specialRules": ["Capacity 1"] 
   },
  { 
