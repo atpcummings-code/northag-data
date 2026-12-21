@@ -311,16 +311,16 @@
 "wp-su-airborne-centag-fsu-mechanised-bmd-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-bmd-mechanised-airborne-rifle-platoon",
-"wp-su-airborne-centag-mc-bmd-air-defence-tank"
+"wp-su-airborne-centag-mc-bmd-air-defence-team",
+"wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+"wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+"wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+"wp-su-airborne-centag-mc-forward-observation-officer-bmd"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-1",
-"wp-su-airborne-centag-mc-battlegroup-commander-1",
-"wp-su-airborne-centag-mc-tactical-operations-centre-1",
-"wp-su-airborne-centag-mc-electronic-warfare-team-1",
 "wp-su-airborne-centag-mc-forward-observation-officer-1"
 ],
-
       "br": 3,
       "morale": "P",
       "unitComposition": [
@@ -357,15 +357,17 @@
 "wp-su-airborne-centag-vu-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-mc-btr-rd-anti-tank-section",
-"wp-su-airborne-centag-mc-btr-air-defence-tank"
+"wp-su-airborne-centag-mc-btr-air-defence-tank",
+"wp-su-airborne-centag-mc-battlegroup-commander-btr",
+"wp-su-airborne-centag-mc-tactical-operations-centre-btr",
+"wp-su-airborne-centag-mc-electronic-warfare-team-btr",
+"wp-su-airborne-centag-fsu-forward-air-controller-btr",
+"wp-su-airborne-centag-mc-forward-observation-officer-btr"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-2",
-"wp-su-airborne-centag-mc-battlegroup-commander-2",
-"wp-su-airborne-centag-mc-tactical-operations-centre-2",
-"wp-su-airborne-centag-mc-electronic-warfare-team-2",
 "wp-su-airborne-centag-mc-forward-observation-officer-2"
 ],
+
       "br": 2,
       "morale": "P",
       "unitComposition": [
@@ -477,7 +479,7 @@
       ]
     },
 	 {
-      "id": "wp-su-airborne-centag-fsu-forward-air-controller",
+      "id": "wp-su-airborne-centag-fsu-forward-air-controller-btr",
       "name": "Forward Air Controller",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -495,7 +497,42 @@
          {"name": "Air Spotter"}
       ],
 		 "optionGroupLimits": [
-		 { "groupName": "Mount in:", "options": ["wp-su-airborne-centag-fsu-forward-air-controller-1", "wp-su-airborne-centag-fsu-forward-air-controller-2"], "min": 0, "max": 1 }
+		 { "groupName": "Mount in:", "options": ["wp-su-airborne-centag-fsu-forward-air-controller-btr-1"], "min": 0, "max": 1 }
+            ],
+"options": [
+	{
+          "id": "wp-su-airborne-centag-fsu-forward-air-controller-btr-1",
+          "name": "BTR-KD",
+          "points": 2,
+          "br": 0,
+          
+          "composition": 
+          [ 
+      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
+          ]
+}
+]
+    },
+	 {
+      "id": "wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+      "name": "Forward Air Controller",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+		 
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+	
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Air Spotter"}
+      ],
+		 "optionGroupLimits": [
+		 { "groupName": "Mount in:", "options": ["wp-su-airborne-centag-fsu-forward-air-controller-bmd-1"], "min": 0, "max": 1 }
             ],
 "options": [
 {
@@ -508,17 +545,6 @@
           [ 
 
 {"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
-          ]
-},
-	{
-          "id": "wp-su-airborne-centag-fsu-forward-air-controller-2",
-          "name": "BTR-KD",
-          "points": 2,
-          "br": 0,
-          
-          "composition": 
-          [ 
-      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
           ]
 }
 ]
@@ -534,13 +560,14 @@
 "wp-su-airborne-centag-fsu-mechanised-bmd-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-bmd-mechanised-airborne-rifle-platoon",
-"wp-su-airborne-centag-mc-bmd-air-defence-tank"
+"wp-su-airborne-centag-mc-bmd-air-defence-team",
+"wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+"wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+"wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+"wp-su-airborne-centag-mc-forward-observation-officer-bmd"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-1",
-"wp-su-airborne-centag-mc-battlegroup-commander-1",
-"wp-su-airborne-centag-mc-tactical-operations-centre-1",
-"wp-su-airborne-centag-mc-electronic-warfare-team-1",
 "wp-su-airborne-centag-mc-forward-observation-officer-1"
 ],
       "br": 10,
@@ -664,18 +691,19 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 68,
-	"excludes": [
+"excludes": [
 "wp-su-airborne-centag-fsu-mechanised-btr-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-mc-btr-rd-anti-tank-section",
-"wp-su-airborne-centag-mc-btr-air-defence-tank"
+"wp-su-airborne-centag-mc-btr-air-defence-tank",
+"wp-su-airborne-centag-mc-battlegroup-commander-btr",
+"wp-su-airborne-centag-mc-tactical-operations-centre-btr",
+"wp-su-airborne-centag-mc-electronic-warfare-team-btr",
+"wp-su-airborne-centag-fsu-forward-air-controller-btr",
+"wp-su-airborne-centag-mc-forward-observation-officer-btr"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-2",
-"wp-su-airborne-centag-mc-battlegroup-commander-2",
-"wp-su-airborne-centag-mc-tactical-operations-centre-2",
-"wp-su-airborne-centag-mc-electronic-warfare-team-2",
 "wp-su-airborne-centag-mc-forward-observation-officer-2"
 ],
       "br": 10,
@@ -919,13 +947,14 @@
 "wp-su-airborne-centag-fsu-mechanised-bmd-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-bmd-mechanised-airborne-rifle-platoon",
-"wp-su-airborne-centag-mc-bmd-air-defence-tank"
+"wp-su-airborne-centag-mc-bmd-air-defence-team",
+"wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+"wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+"wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+"wp-su-airborne-centag-mc-forward-observation-officer-bmd"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-1",
-"wp-su-airborne-centag-mc-battlegroup-commander-1",
-"wp-su-airborne-centag-mc-tactical-operations-centre-1",
-"wp-su-airborne-centag-mc-electronic-warfare-team-1",
 "wp-su-airborne-centag-mc-forward-observation-officer-1"
 ],
       "br": 10,
@@ -1049,18 +1078,19 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 68,
-	"excludes": [
+"excludes": [
 "wp-su-airborne-centag-fsu-mechanised-btr-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-mc-btr-rd-anti-tank-section",
-"wp-su-airborne-centag-mc-btr-air-defence-tank"
+"wp-su-airborne-centag-mc-btr-air-defence-tank",
+"wp-su-airborne-centag-mc-battlegroup-commander-btr",
+"wp-su-airborne-centag-mc-tactical-operations-centre-btr",
+"wp-su-airborne-centag-mc-electronic-warfare-team-btr",
+"wp-su-airborne-centag-fsu-forward-air-controller-btr",
+"wp-su-airborne-centag-mc-forward-observation-officer-btr"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-2",
-"wp-su-airborne-centag-mc-battlegroup-commander-2",
-"wp-su-airborne-centag-mc-tactical-operations-centre-2",
-"wp-su-airborne-centag-mc-electronic-warfare-team-2",
 "wp-su-airborne-centag-mc-forward-observation-officer-2"
 ],
       "br": 10,
@@ -1261,17 +1291,18 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 20,
-	"excludes": [
+"excludes": [
 "wp-su-airborne-centag-fsu-mechanised-bmd-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-bmd-mechanised-airborne-rifle-platoon",
-"wp-su-airborne-centag-mc-bmd-air-defence-tank"
+"wp-su-airborne-centag-mc-bmd-air-defence-team",
+"wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+"wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+"wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+"wp-su-airborne-centag-mc-forward-observation-officer-bmd"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-1",
-"wp-su-airborne-centag-mc-battlegroup-commander-1",
-"wp-su-airborne-centag-mc-tactical-operations-centre-1",
-"wp-su-airborne-centag-mc-electronic-warfare-team-1",
 "wp-su-airborne-centag-mc-forward-observation-officer-1"
 ],
       "br": 2,
@@ -1316,7 +1347,7 @@
       "options": []
     },
 {
-      "id": "wp-su-airborne-centag-mc-battlegroup-commander",
+      "id": "wp-su-airborne-centag-mc-battlegroup-commander-btr",
       "name": "Battlegroup Commander",
       "category": "Main Column",
       "minQty": 0,
@@ -1325,40 +1356,27 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }, {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd"}
       ],
-      "specialRules": [{"name": "Senior Officer"}],
-      "optionGroupLimits": [
-		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-battlegroup-commander-1", "wp-su-airborne-centag-mc-battlegroup-commander-2"], "min": 1, "max": 1 }
-            ],
-"options": [
-{
-          "id": "wp-su-airborne-centag-mc-battlegroup-commander-1",
-          "name": "BMD-1PK",
-          "points": 8,
-          "br": 0,
-          
-          "composition": 
-          [ 
-
-{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
-          ]
-},
-	{
-          "id": "wp-su-airborne-centag-mc-battlegroup-commander-2",
-          "name": "BTR-KD",
-          "points": 0,
-          "br": 0,
-          
-          "composition": 
-          [ 
-      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
-          ]
-}
-]
+      "specialRules": [{"name": "Senior Officer"}]
     },
 	 {
-      "id": "wp-su-airborne-centag-mc-tactical-operations-centre",
+      "id": "wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" }, {"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk"}
+      ],
+      "specialRules": [{"name": "Senior Officer"}]
+      
+    },
+	 {
+      "id": "wp-su-airborne-centag-mc-tactical-operations-centre-btr",
       "name": "Tactical Operations Centre",
       "category": "Main Column",
       "minQty": 0,
@@ -1367,48 +1385,38 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team"}
-
-
-      ],
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team"},{"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd"}
+	  ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Communications"}
       ],
       "unlocks": [
-"wp-su-airborne-centag-mc-electronic-warfare-team"
-     ],
-"optionGroupLimits": [
-		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-tactical-operations-centre-1", "wp-su-airborne-centag-mc-tactical-operations-centre-2"], "min": 1, "max": 1 }
-            ],
-"options": [
-{
-          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-1",
-          "name": "BMD-1PK",
-          "points": 8,
-          "br": 0,
-          
-          "composition": 
-          [ 
-
-{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
-          ]
-},
-	{
-          "id": "wp-su-airborne-centag-mc-tactical-operations-centre-2",
-          "name": "BTR-KD",
-          "points": 0,
-          "br": 0,
-          
-          "composition": 
-          [ 
-      {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd", "mode": "append" }
-          ]
-}
-]
+"wp-su-airborne-centag-mc-electronic-warfare-team-btr"
+     ]
         },
+	 {
+      "id": "wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+      "name": "Tactical Operations Centre",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team"},{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk", "mode": "append" }
+	  ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Communications"}
+      ],
+      "unlocks": [
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd"
+     ]
+},
 {
-      "id": "wp-su-airborne-centag-mc-electronic-warfare-team",
+      "id": "wp-su-airborne-centag-mc-electronic-warfare-team-btr",
       "name": "Electronic Warfare Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -1419,20 +1427,55 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"}, {"qty": 1, "name": "BTR-KD","equipmentId": "wp-su-airborne-centag-btr-kd"}
        ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Electronic Warfare"}
+      ]
+},
+	{
+      "id": "wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+      "name": "Electronic Warfare Team",
+      "category": "Main Column",
+      "hiddenUntilUnlocked": true,
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+		"restricted": "yes",
+      "br": 3,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "su-northag-infantry-command-team"},{"qty": 1, "name": "BMD-1PK","equipmentId": "wp-su-airborne-centag-bmd-1pk"}],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Electronic Warfare"}
+      ]
+},
+{
+      "id": "wp-su-airborne-centag-mc-forward-observation-officer-btr",
+      "name": "Forward Observation Officer",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "wp-su-airborne-centag-infantry-command-team" },{"qty": 1, "name": "UAZ 469","equipmentId": "wp-su-airborne-centag-uaz-469"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"}
       ],
 	"optionGroupLimits": [
-		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-electronic-warfare-team-1", "wp-su-airborne-centag-mc-electronic-warfare-team-2"], "min": 1, "max": 1 }
+		 { "groupName": "Must be mounted in BTR or BMD as per Airborne choice:", "options": ["wp-su-airborne-centag-mc-forward-observation-officer-1", "wp-su-airborne-centag-mc-forward-observation-officer-2"], "min": 1, "max": 1 }
             ],
 "options": [
 {
-          "id": "wp-su-airborne-centag-mc-electronic-warfare-team-1",
+          "id": "wp-su-airborne-centag-mc-forward-observation-officer-1",
           "name": "BMD-1PK",
-          "points": 8,
+          "points": 12,
           "br": 0,
           
           "composition": 
@@ -1442,9 +1485,9 @@
           ]
 },
 	{
-          "id": "wp-su-airborne-centag-mc-electronic-warfare-team-2",
+          "id": "wp-su-airborne-centag-mc-forward-observation-officer-2",
           "name": "BTR-KD",
-          "points": 0,
+          "points": 4,
           "br": 0,
           
           "composition": 
@@ -1453,9 +1496,9 @@
           ]
 }
 ]
-},
-{
-      "id": "wp-su-airborne-centag-mc-forward-observation-officer",
+    },
+	 {
+      "id": "wp-su-airborne-centag-mc-forward-observation-officer-bmd",
       "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
@@ -1506,17 +1549,18 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 10,
-	"excludes": [
+"excludes": [
 "wp-su-airborne-centag-fsu-mechanised-bmd-airborne-rifle-patrol",
 "wp-su-airborne-centag-vu-bmd-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-bmd-mechanised-airborne-rifle-platoon",
-"wp-su-airborne-centag-mc-bmd-air-defence-tank"
+"wp-su-airborne-centag-mc-bmd-air-defence-team",
+"wp-su-airborne-centag-mc-battlegroup-commander-bmd",
+"wp-su-airborne-centag-mc-tactical-operations-centre-bmd",
+"wp-su-airborne-centag-mc-electronic-warfare-team-bmd",
+"wp-su-airborne-centag-fsu-forward-air-controller-bmd",
+"wp-su-airborne-centag-mc-forward-observation-officer-bmd"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-1",
-"wp-su-airborne-centag-mc-battlegroup-commander-1",
-"wp-su-airborne-centag-mc-tactical-operations-centre-1",
-"wp-su-airborne-centag-mc-electronic-warfare-team-1",
 "wp-su-airborne-centag-mc-forward-observation-officer-1"
 ],
       "br": 1,
@@ -1530,8 +1574,8 @@
       ]
     },
 {
-      "id": "wp-su-airborne-centag-mc-bmd-air-defence-tank",
-      "name": "BMD Air Defence Tank", 
+      "id": "wp-su-airborne-centag-mc-bmd-air-defence-team",
+      "name": "BMD Air Defence Team", 
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
@@ -1541,20 +1585,22 @@
 "wp-su-airborne-centag-vu-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-centag-mc-btr-mechanised-airborne-rifle-platoon",
 "wp-su-airborne-mc-btr-rd-anti-tank-section",
-"wp-su-airborne-centag-mc-btr-air-defence-tank"
+"wp-su-airborne-centag-mc-btr-air-defence-tank",
+"wp-su-airborne-centag-mc-battlegroup-commander-btr",
+"wp-su-airborne-centag-mc-tactical-operations-centre-btr",
+"wp-su-airborne-centag-mc-electronic-warfare-team-btr",
+"wp-su-airborne-centag-fsu-forward-air-controller-btr",
+"wp-su-airborne-centag-mc-forward-observation-officer-btr"
 ],
 "excludesOptions": [
-"wp-su-airborne-centag-fsu-forward-air-controller-2",
-"wp-su-airborne-centag-mc-battlegroup-commander-2",
-"wp-su-airborne-centag-mc-tactical-operations-centre-2",
-"wp-su-airborne-centag-mc-electronic-warfare-team-2",
 "wp-su-airborne-centag-mc-forward-observation-officer-2"
 ],
+
       "br": 2,
       "morale": "P",
       "notes": "",
       "unitComposition": [
-        {"qty": 1, "name": "SA-7 Grail Manpad","equipmentId": "wp-su-airborne-centag-sa-7-grail" }
+        {"qty": 1, "name": "SA-7 Grail Manpad","equipmentId": "wp-su-airborne-centag-sa-7-grail" },{"qty": 1, "name": "BMD-1P","equipmentId": "wp-su-airborne-centag-bmd-1p"}
       ],
       "specialRules": [
         {"name": "AA"}
