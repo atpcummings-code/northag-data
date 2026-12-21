@@ -1,13 +1,13 @@
 {
-  "id": "uk-northag",
+  "id": "usareur-centag",
   "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/usaeucom.gif",
-  "name": "BAOR Armoured Battlegroup",
-  "group": "NORTHAG",
+  "name": "USAREUR Armoured Battlegroup",
+  "group": "CENTAG",
   "year": "1983",
   "colour": "#3F5C34",
   "units": [
     {
-      "id": "uk-northag-fsu-armoured-car-patrol",
+      "id": "usareur-centag-fsu-armoured-car-patrol",
       "name": "Armoured Car Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -19,7 +19,7 @@
         {
           "qty": 2,
           "name": "FV721 Fox armoured cars",
-          "equipmentId": "uk-northag-fv721-fox"
+          "equipmentId": "usareur-centag-fv721-fox"
         }
       ],
       "specialRules": [
@@ -29,7 +29,7 @@
             "optionalSpecialRules": []
     },
     {
-      "id": "uk-northag-fsu-gazelle-scout-helicopter",
+      "id": "usareur-centag-fsu-gazelle-scout-helicopter",
       "name": "Gazelle Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -37,20 +37,20 @@
       "points": 24,
       "br": 2,
       "morale": "P",
-      "unitComposition": [{"qty": 1,"name": "Gazelle Scout Helicopter","equipmentId": "uk-northag-gazelle"}],
+      "unitComposition": [{"qty": 1,"name": "Gazelle Scout Helicopter","equipmentId": "usareur-centag-gazelle"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
       "options": [
       {
-"id": "uk-northag-fsu-gazelle-scout-helicopter-1",
+"id": "usareur-centag-fsu-gazelle-scout-helicopter-1",
 "name": "Add 1 Timed 105mm Artillery Strike",
 "points": 12,
 "br": 0, 
-"composition": [{"qty": 1,"name": "Timed 105mm Artillery Strike", "mode": "append", "equipmentId": "uk-northag-105mm"}]}
+"composition": [{"qty": 1,"name": "Timed 105mm Artillery Strike", "mode": "append", "equipmentId": "usareur-centag-105mm"}]}
       ]
     },
     {
-      "id": "uk-northag-fsu-dismounted-infantry-platoon",
+      "id": "usareur-centag-fsu-dismounted-infantry-platoon",
       "name": "Dismounted Infantry Platoon",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -62,7 +62,7 @@
         {
           "qty": 7,
           "name": "Infantry Fire Teams in foxholes",
-          "equipmentId": "uk-northag-infantry-fire-team" 
+          "equipmentId": "usareur-centag-infantry-fire-team" 
         }
       ],
       "specialRules": [
@@ -72,7 +72,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-sas-patrol",
+      "id": "usareur-centag-fsu-sas-patrol",
       "name": "SAS Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -81,8 +81,8 @@
       "br": 1,
       "morale": "E",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Teams","equipmentId": "uk-northag-infantry-fire-team" },
-         {"qty": 1, "name": "Land Rover","equipmentId": "uk-northag-land-rover"}
+        {"qty": 1, "name": "Infantry Fire Teams","equipmentId": "usareur-centag-infantry-fire-team" },
+         {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
       ],
       "specialRules": [
         {"name": "Scout"},
@@ -93,7 +93,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-chieftain-tank-troop",
+      "id": "usareur-centag-fsu-chieftain-tank-troop",
       "name": "Chieftain Tank Troop",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -102,7 +102,7 @@
       "br": 9,
       "morale": "P",
       "unitComposition": [
-        {"qty": 3, "name": "Mk9 Chieftains in tank scrapes","equipmentId": "uk-northag-mk9-chiftain" }
+        {"qty": 3, "name": "Mk9 Chieftains in tank scrapes","equipmentId": "usareur-centag-mk9-chiftain" }
       ],
       "specialRules": [
         {"name": "Dug-in"},
@@ -113,15 +113,15 @@
       
       "options": [
         {
-          "id": "uk-northag-fsu-chieftain-tank-troop-1",
+          "id": "usareur-centag-fsu-chieftain-tank-troop-1",
           "name": "Upgrade all Chieftains to Stillbrew",
           "points": 12,
           "br": 0,
-         "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour) in tank scrapes","equipmentId": "uk-northag-mk9-chiftain-stillbrew"}],"compositionMode": "replace" }
+         "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour) in tank scrapes","equipmentId": "usareur-centag-mk9-chiftain-stillbrew"}],"compositionMode": "replace" }
       ]
     },
     {
-      "id": "uk-northag-fsu-fortified-building",
+      "id": "usareur-centag-fsu-fortified-building",
       "name": "Fortified Building",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -135,7 +135,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-recce-tank-patrol",
+      "id": "usareur-centag-fsu-recce-tank-patrol",
       "name": "Recce Tank Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -150,32 +150,32 @@
         {"name": "Scout"},
         {"name": "Mortar Spotter"}
       ],
-      "optionGroupLimits": [{ "groupName": "Choose Light Tank:","options": ["uk-northag-fsu-recce-tank-patrol-1", "uk-northag-fsu-recce-tank-patrol-2"], "min": 1, "max": 1 }],
+      "optionGroupLimits": [{ "groupName": "Choose Light Tank:","options": ["usareur-centag-fsu-recce-tank-patrol-1", "usareur-centag-fsu-recce-tank-patrol-2"], "min": 1, "max": 1 }],
       
       "options": [
 {
-          "id": "uk-northag-fsu-recce-tank-patrol-1",
+          "id": "usareur-centag-fsu-recce-tank-patrol-1",
           "name": "FV101 Scorpion",
           "points": 8,
           "br": 1,
           "composition": [
-              {"qty": 2, "name": "FV101 Scorpion","equipmentId": "uk-northag-fv101-scorpion"  }  
+              {"qty": 2, "name": "FV101 Scorpion","equipmentId": "usareur-centag-fv101-scorpion"  }  
             ]
           },
        {
-          "id": "uk-northag-fsu-recce-tank-patrol-2",
+          "id": "usareur-centag-fsu-recce-tank-patrol-2",
           "name": "FV107 Scimitar",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 2, "name": "FV107 Scimitar","equipmentId": "uk-northag-fv107-scimitar" }
+              {"qty": 2, "name": "FV107 Scimitar","equipmentId": "usareur-centag-fv107-scimitar" }
           ]
             }
         
       ]
     },
     {
-      "id": "uk-northag-fsu-fv102-striker-section",
+      "id": "usareur-centag-fsu-fv102-striker-section",
       "name": "FV102 Striker Section",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -184,7 +184,7 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "FV102 Striker","equipmentId": "uk-northag-fv102-striker" }
+        {"qty": 2, "name": "FV102 Striker","equipmentId": "usareur-centag-fv102-striker" }
       ],
       "specialRules": [
         {"name": "Ambush"}
@@ -193,7 +193,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-armoured-reconnaissance-patrol",
+      "id": "usareur-centag-fsu-armoured-reconnaissance-patrol",
       "name": "Armoured Reconnaissance Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -202,8 +202,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "uk-northag-infantry-fire-team" },
-         {"qty": 1, "name": "FV103 Spartan","equipmentId": "uk-northag-fv103-spartan" }
+        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
+         {"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan" }
       ],
       "specialRules": [
         {"name": "Scout"}
@@ -212,7 +212,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-forward-observation-officer",
+      "id": "usareur-centag-fsu-forward-observation-officer",
       "name": "Forward Observation Officer",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -221,7 +221,7 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "uk-northag-infantry-command-team" }
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -232,7 +232,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-sniper-hideout",
+      "id": "usareur-centag-fsu-sniper-hideout",
       "name": "Sniper-Hideout",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -241,7 +241,7 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "uk-northag-infantry-sniper-team"}
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "usareur-centag-infantry-sniper-team"}
       ],
       "specialRules": [
         {"name": "Sniper"},
@@ -252,7 +252,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-atgm-dug-out",
+      "id": "usareur-centag-fsu-atgm-dug-out",
       "name": "ATGM Dug-Out",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -261,7 +261,7 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team with a MILAN ATGM deployed in a dug-out. The cover is lost of the unit moves.","equipmentId": "uk-northag-milan"}
+        {"qty": 1, "name": "Infantry Weapons Team with a MILAN ATGM deployed in a dug-out. The cover is lost of the unit moves.","equipmentId": "usareur-centag-milan"}
       ],
       "specialRules": [
         {"name": "Ambush"},
@@ -271,7 +271,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-marked-minefield",
+      "id": "usareur-centag-fsu-marked-minefield",
       "name": "Marked Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -287,7 +287,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-hidden-minefield",
+      "id": "usareur-centag-fsu-hidden-minefield",
       "name": "Hidden Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -303,7 +303,7 @@
       "options": []
     },
      {
-      "id": "uk-northag-fsu-hidden-claymore-anti-personnel-minefield",
+      "id": "usareur-centag-fsu-hidden-claymore-anti-personnel-minefield",
       "name": "Hidden Claymore Anti-personnel Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -319,7 +319,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-anti-tank-ditch",
+      "id": "usareur-centag-fsu-anti-tank-ditch",
       "name": "Anti-tank Ditch",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -335,7 +335,7 @@
       "options": []
     },
      {
-      "id": "uk-northag-fsu-air-defence-team",
+      "id": "usareur-centag-fsu-air-defence-team",
       "name": "Air Defence Team",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -344,7 +344,7 @@
       "br": 0,
       "notes": "" ,
       "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a Blowpipe MANPAD in foxholes.","equipmentId": "uk-northag-blowpipe" }
+         {"qty": 1, "name": "Infantry Weapons Team with a Blowpipe MANPAD in foxholes.","equipmentId": "usareur-centag-blowpipe" }
         
       ],
       "specialRules": [
@@ -354,7 +354,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-sgpmg-dug-out",
+      "id": "usareur-centag-fsu-sgpmg-dug-out",
       "name": "sGPMG Dug-Out",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -364,7 +364,7 @@
       "br": 1,
       "notes": "",
       "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "uk-northag-infantry-sgpmg-team"}
+         {"qty": 1, "name": "Infantry Weapons Team with a sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "usareur-centag-infantry-sgpmg-team"}
         
       ],
       "specialRules": [
@@ -375,7 +375,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-bridge-demolition",
+      "id": "usareur-centag-fsu-bridge-demolition",
       "name": "Bridge Demolition",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -390,7 +390,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-fsu-road-block",
+      "id": "usareur-centag-fsu-road-block",
       "name": "Road Block",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -407,7 +407,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-vu-chieftain-troop",
+      "id": "usareur-centag-vu-chieftain-troop",
       "name": "Chieftain Troop",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -415,17 +415,17 @@
       "points": 129,
       "br": 9,
       "morale": "P",
-      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "uk-northag-mk9-chiftain"}],
+      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain"}],
       "specialRules": [{"name": "Advanced Gunnery"},{"name": "Advanced Sights"},
         {"name": "Unreliable"}],
       
       "options": [
-        { "id": "uk-northag-vu-chieftain-troop-1", "name": "Upgrade all Chieftains to Stillbrew", "pointsPerQty": 4, "br": 0, "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour)", "mode": "modify", "replaces": "Mk9 Chieftains","equipmentId": "uk-northag-mk9-chiftain-stillbrew" }] }, 
-        { "id": "uk-northag-vu-chieftain-troop-2", "name": "Add 1 additional Mk9 Chieftain", "points": 43, "br": 3, "composition": [{"qtyChange": 1, "mode": "modify"}] }
+        { "id": "usareur-centag-vu-chieftain-troop-1", "name": "Upgrade all Chieftains to Stillbrew", "pointsPerQty": 4, "br": 0, "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour)", "mode": "modify", "replaces": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain-stillbrew" }] }, 
+        { "id": "usareur-centag-vu-chieftain-troop-2", "name": "Add 1 additional Mk9 Chieftain", "points": 43, "br": 3, "composition": [{"qtyChange": 1, "mode": "modify"}] }
       ]
     },
     {
-      "id": "uk-northag-vu-mechanised-infantry-platoon",
+      "id": "usareur-centag-vu-mechanised-infantry-platoon",
       "name": "Mechanised Infantry Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -435,13 +435,13 @@
       "morale": "P",
       "optionGroupLimits": [
 
-{ "groupName": "Add 1 of the following Infantry Weapons Teams:", "options": ["uk-northag-vu-mechanised-infantry-platoon-1", "uk-northag-vu-mechanised-infantry-platoon-2", "uk-northag-vu-mechanised-infantry-platoon-3"], "min": 1, "max": 1 }, 
-{ "groupName": "May add 1 of the following Infantry Weapons Teams, mounted in FV103 Soaratn:","options": ["uk-northag-vu-mechanised-infantry-platoon-4", "uk-northag-vu-mechanised-infantry-platoon-5"], "min": 0, "max": 1 }
+{ "groupName": "Add 1 of the following Infantry Weapons Teams:", "options": ["usareur-centag-vu-mechanised-infantry-platoon-1", "usareur-centag-vu-mechanised-infantry-platoon-2", "usareur-centag-vu-mechanised-infantry-platoon-3"], "min": 1, "max": 1 }, 
+{ "groupName": "May add 1 of the following Infantry Weapons Teams, mounted in FV103 Soaratn:","options": ["usareur-centag-vu-mechanised-infantry-platoon-4", "usareur-centag-vu-mechanised-infantry-platoon-5"], "min": 0, "max": 1 }
 
 ],
       "unitComposition": [
-        {"qty": 7, "name": "Infantry Fire Team","equipmentId": "uk-northag-infantry-fire-team" },
-         {"qty": 4, "name": "FV432","equipmentId": "uk-northag-fv432" }
+        {"qty": 7, "name": "Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
+         {"qty": 4, "name": "FV432","equipmentId": "usareur-centag-fv432" }
       ],
       "specialRules": [
         {"name": "Advanced Gunnery"},
@@ -453,42 +453,42 @@
       ],
       "options": [
         {
-          "id": "uk-northag-vu-mechanised-infantry-platoon-1",
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-1",
           "name": "sGPMG Weapons Team",
           "points": 4,
           "br": 0,
           
           "composition": [ 
-          {"qty": 1, "name": "sGPMG Weapons Team)", "mode": "append","equipmentId": "uk-northag-infantry-sgpmg-team"}
+          {"qty": 1, "name": "sGPMG Weapons Team)", "mode": "append","equipmentId": "usareur-centag-infantry-sgpmg-team"}
           ]
         },
         {
-          "id": "uk-northag-vu-mechanised-infantry-platoon-2",
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-2",
           "name": "Sniper Team",
           "points": 6,
           "br": 0,
           
           "composition": [
-            {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "uk-northag-infantry-sniper-team"}
+            {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team"}
           ]
         },
         {
-          "id": "uk-northag-vu-mechanised-infantry-platoon-3",
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-3",
           "name": "Carl Gustav Weapons Team",
           "points": 8,
           "br": 0,
           
           "composition": [
-            {"qty": 1, "name": "Carl gustav Weapons Team", "mode": "append","equipmentId": "uk-northag-carl-gustav"}
+            {"qty": 1, "name": "Carl gustav Weapons Team", "mode": "append","equipmentId": "usareur-centag-carl-gustav"}
           ]
         },
-         { "id": "uk-northag-vu-mechanised-infantry-platoon-4", "name": "MILAN ATGM Weapons Team", "composition": [{"qty": 1, "name": "MILAN ATGM Weapons Team", "mode": "append","equipmentId": "uk-northag-milan"},  {"qty": 1, "name": "FV103 Spartan","equipmentId": "uk-northag-fv103-spartan" }], "points": 16, "br": 2, "morale": "P"},
-        { "id": "uk-northag-vu-mechanised-infantry-platoon-5", "name": "Blowpipe MANPAD Weapons Team", "composition": [{"qty": 1, "name": "Blowpipe MANPAD Weapons Team","mode": "append","equipmentId": "uk-northag-blowpipe" },{"qty": 1, "name": "FV103 Spartan","equipmentId": "uk-northag-fv103-spartan"}], "points": 11, "br": 2, "morale": "P" }
+         { "id": "usareur-centag-vu-mechanised-infantry-platoon-4", "name": "MILAN ATGM Weapons Team", "composition": [{"qty": 1, "name": "MILAN ATGM Weapons Team", "mode": "append","equipmentId": "usareur-centag-milan"},  {"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan" }], "points": 16, "br": 2, "morale": "P"},
+        { "id": "usareur-centag-vu-mechanised-infantry-platoon-5", "name": "Blowpipe MANPAD Weapons Team", "composition": [{"qty": 1, "name": "Blowpipe MANPAD Weapons Team","mode": "append","equipmentId": "usareur-centag-blowpipe" },{"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan"}], "points": 11, "br": 2, "morale": "P" }
         
       ]
     },
     {
-      "id": "uk-northag-mc-chieftain-troop",
+      "id": "usareur-centag-mc-chieftain-troop",
       "name": "Chieftain Troop",
       "category": "Main Column",
       "minQty": 0,
@@ -496,16 +496,16 @@
       "points": 129,
       "br": 9,
       "morale": "P",
-      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "uk-northag-mk9-chiftain" }],
+      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain" }],
       "specialRules": [{"name": "Advanced Gunnery"},{"name": "Advanced Sights"}],
       
       "options": [
-        { "id": "uk-northag-mc-chieftain-troop-1", "name": "Upgrade all Chieftains to Stillbrew", "pointsPerQty": 4, "br": 0, "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour)", "mode": "modify", "replaces": "Mk9 Chieftains","equipmentId": "uk-northag-mk9-chiftain-stillbrew" }] }, 
-        { "id": "uk-northag-mc-chieftain-troop-2", "name": "Add 1 additional Mk9 Chieftain", "points": 43, "br": 3, "composition": [{"qtyChange": 1, "mode": "modify"}] }
+        { "id": "usareur-centag-mc-chieftain-troop-1", "name": "Upgrade all Chieftains to Stillbrew", "pointsPerQty": 4, "br": 0, "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour)", "mode": "modify", "replaces": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain-stillbrew" }] }, 
+        { "id": "usareur-centag-mc-chieftain-troop-2", "name": "Add 1 additional Mk9 Chieftain", "points": 43, "br": 3, "composition": [{"qtyChange": 1, "mode": "modify"}] }
       ]
     },
     {
-      "id": "uk-northag-mc-battlegroup-commander",
+      "id": "usareur-centag-mc-battlegroup-commander",
       "name": "Battlegroup Commander",
       "category": "Main Column",
       "minQty": 0,
@@ -514,21 +514,21 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team" },
-        {"qty": 1, "name": "FV432","equipmentId": "uk-northag-fv432" }
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
+        {"qty": 1, "name": "FV432","equipmentId": "usareur-centag-fv432" }
       ],
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
-        { "id": "uk-northag-mc-battlegroup-commander-1", "name": "Ferret Armoured Car", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "Ferret Armoured Car", "equipmentId": "uk-northag-fv701-ferret"}] }, 
-        { "id": "uk-northag-mc-battlegroup-commander-2", "name": "Mk9 Chieftain (Stillbrew)", "points": 33, "br": 1, "composition": [{"qty": 1, "name": "Mk9 Chieftain (Stillbrew)","equipmentId": "uk-northag-mk9-chiftain-stillbrew" }] }
+        { "id": "usareur-centag-mc-battlegroup-commander-1", "name": "Ferret Armoured Car", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "Ferret Armoured Car", "equipmentId": "usareur-centag-fv701-ferret"}] }, 
+        { "id": "usareur-centag-mc-battlegroup-commander-2", "name": "Mk9 Chieftain (Stillbrew)", "points": 33, "br": 1, "composition": [{"qty": 1, "name": "Mk9 Chieftain (Stillbrew)","equipmentId": "usareur-centag-mk9-chiftain-stillbrew" }] }
       ],
 "optionGroupLimits": [
-{ "groupName": "Replace Infantry Command Team and FV432 with:","options": ["uk-northag-mc-battlegroup-commander-1", "uk-northag-mc-battlegroup-commander-2"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and FV432 with:","options": ["usareur-centag-mc-battlegroup-commander-1", "usareur-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 }
 
 ]
     },
     {
-      "id": "uk-northag-mc-mechanised-infantry-platoon",
+      "id": "usareur-centag-mc-mechanised-infantry-platoon",
       "name": "Mechanised Infantry Platoon",
       "category": "main Column",
       "minQty": 0,
@@ -538,13 +538,13 @@
       "morale": "P",
       "optionGroupLimits": [
 
-{ "groupName": "Add 1 of the following Infantry Weapons Teams:", "options": ["uk-northag-mc-mechanised-infantry-platoon-1", "uk-northag-mc-mechanised-infantry-platoon-2", "uk-northag-mc-mechanised-infantry-platoon-3"], "min": 1, "max": 1 }, 
-{ "groupName": "May add 1 of the following Infantry Weapons Teams, mounted in FV103 Soaratn:","options": ["uk-northag-mc-mechanised-infantry-platoon-4", "uk-northag-mc-mechanised-infantry-platoon-5"], "min": 0, "max": 1 }
+{ "groupName": "Add 1 of the following Infantry Weapons Teams:", "options": ["usareur-centag-mc-mechanised-infantry-platoon-1", "usareur-centag-mc-mechanised-infantry-platoon-2", "usareur-centag-mc-mechanised-infantry-platoon-3"], "min": 1, "max": 1 }, 
+{ "groupName": "May add 1 of the following Infantry Weapons Teams, mounted in FV103 Soaratn:","options": ["usareur-centag-mc-mechanised-infantry-platoon-4", "usareur-centag-mc-mechanised-infantry-platoon-5"], "min": 0, "max": 1 }
 
 ],
       "unitComposition": [
-        {"qty": 7, "name": "Infantry Fire Team","equipmentId": "uk-northag-infantry-fire-team" },
-         {"qty": 4, "name": "FV432","equipmentId": "uk-northag-fv432" }
+        {"qty": 7, "name": "Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
+         {"qty": 4, "name": "FV432","equipmentId": "usareur-centag-fv432" }
       ],
       "specialRules": [
         {"name": "Advanced Gunnery"},
@@ -556,42 +556,42 @@
       ],
       "options": [
         {
-          "id": "uk-northag-mc-mechanised-infantry-platoon-1",
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-1",
           "name": "sGPMG Weapons Team",
           "points": 4,
           "br": 0,
           
           "composition": [ 
-          {"qty": 1, "name": "sGPMG Weapons Team)", "mode": "append","equipmentId": "uk-northag-infantry-sgpmg-team"}
+          {"qty": 1, "name": "sGPMG Weapons Team)", "mode": "append","equipmentId": "usareur-centag-infantry-sgpmg-team"}
           ]
         },
         {
-          "id": "uk-northag-mc-mechanised-infantry-platoon-2",
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-2",
           "name": "Sniper Team",
           "points": 6,
           "br": 0,
           
           "composition": [
-            {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "uk-northag-infantry-sniper-team"}
+            {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team"}
           ]
         },
         {
-          "id": "uk-northag-mc-mechanised-infantry-platoon-3",
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-3",
           "name": "Carl Gustav Weapons Team",
           "points": 8,
           "br": 0,
           
           "composition": [
-            {"qty": 1, "name": "Carl gustav Weapons Team", "mode": "append","equipmentId": "uk-northag-carl-gustav"}
+            {"qty": 1, "name": "Carl gustav Weapons Team", "mode": "append","equipmentId": "usareur-centag-carl-gustav"}
           ]
         },
-         { "id": "uk-northag-mc-mechanised-infantry-platoon-4", "name": "MILAN ATGM Weapons Team", "composition": [{"qty": 1, "name": "MILAN ATGM Weapons Team", "mode": "append","equipmentId": "uk-northag-milan"},  {"qty": 1, "name": "FV103 Spartan","equipmentId": "uk-northag-fv103-spartan"}], "points": 16, "br": 2, "morale": "P"},
-        { "id": "uk-northag-mc-mechanised-infantry-platoon-5", "name": "Blowpipe MANPAD Weapons Team", "composition": [{"qty": 1, "name": "Blowpipe MANPAD Weapons Team","mode": "append","equipmentId": "uk-northag-blowpipe" },{"qty": 1, "name": "FV103 Spartan","equipmentId": "uk-northag-fv103-spartan"}], "points": 11, "br": 2, "morale": "P" }
+         { "id": "usareur-centag-mc-mechanised-infantry-platoon-4", "name": "MILAN ATGM Weapons Team", "composition": [{"qty": 1, "name": "MILAN ATGM Weapons Team", "mode": "append","equipmentId": "usareur-centag-milan"},  {"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan"}], "points": 16, "br": 2, "morale": "P"},
+        { "id": "usareur-centag-mc-mechanised-infantry-platoon-5", "name": "Blowpipe MANPAD Weapons Team", "composition": [{"qty": 1, "name": "Blowpipe MANPAD Weapons Team","mode": "append","equipmentId": "usareur-centag-blowpipe" },{"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan"}], "points": 11, "br": 2, "morale": "P" }
         
       ]
     },
     {
-      "id": "uk-northag-mc-tactical-command-centre",
+      "id": "usareur-centag-mc-tactical-command-centre",
       "name": "Tactical Command Centre",
       "category": "Main Column",
       "minQty": 0,
@@ -600,46 +600,46 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"}
       ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Communications"}
       ],
-      "unlocks": ["uk-northag-mc-ambulance",
-"uk-northag-mc-supply-truck",
-"uk-northag-mc-ground-surveillance-radar-team",
-"uk-northag-mc-electronic-warfare-team",
-"uk-northag-mc-forward-air-controller"
+      "unlocks": ["usareur-centag-mc-ambulance",
+"usareur-centag-mc-supply-truck",
+"usareur-centag-mc-ground-surveillance-radar-team",
+"usareur-centag-mc-electronic-warfare-team",
+"usareur-centag-mc-forward-air-controller"
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Choose vehicle Infantry Command Team rides is::","options": ["uk-northag-mc-tactical-command-centre-1", "uk-northag-mc-tactical-command-centre-2"], "min": 0, "max": 1 }
+{ "groupName": "Choose vehicle Infantry Command Team rides is::","options": ["usareur-centag-mc-tactical-command-centre-1", "usareur-centag-mc-tactical-command-centre-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "uk-northag-mc-tactical-command-centre-1",
+          "id": "usareur-centag-mc-tactical-command-centre-1",
           "name": "FV439",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV439", "mode": "append","equipmentId": "uk-northag-fv439" }  
+              {"qty": 1, "name": "FV439", "mode": "append","equipmentId": "usareur-centag-fv439" }  
             ]
           },
        {
-          "id": "uk-northag-mc-tactical-command-centre-2",
+          "id": "usareur-centag-mc-tactical-command-centre-2",
           "name": "FV105 Sultan",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV105 Sultan","mode": "append","equipmentId": "uk-northag-fv105-sultan"}
+              {"qty": 1, "name": "FV105 Sultan","mode": "append","equipmentId": "usareur-centag-fv105-sultan"}
           ]
             }
           ]
         },
   {
-      "id": "uk-northag-mc-forward-air-controller",
+      "id": "usareur-centag-mc-forward-air-controller",
       "name": "Forward Air Controller",
       "category": "Main Column",
     "hiddenUntilUnlocked": true,
@@ -649,8 +649,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team"},
-        {"qty": 1, "name": "Land Rover","equipmentId": "uk-northag-land-rover"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"},
+        {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -658,32 +658,32 @@
       ],
       "optionGroupLimits": [
 
-{ "options": ["uk-northag-mc-forward-air-controller-1", "uk-northag-mc-forward-air-controller-2"], "min": 0, "max": 1 }
+{ "options": ["usareur-centag-mc-forward-air-controller-1", "usareur-centag-mc-forward-air-controller-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "uk-northag-mc-forward-air-controller-1",
+          "id": "usareur-centag-mc-forward-air-controller-1",
           "name": "Replace Infantry Command Team and Land Rover with FV105 Sultam",
           "points": 8,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "FV105", "mode": "modify", "replaces": "Land Rover",  "equipmentId": "uk-northag-fv105-sultan" }  
+              {"qty": 1, "name": "FV105", "mode": "modify", "replaces": "Land Rover",  "equipmentId": "usareur-centag-fv105-sultan" }  
             ]
           },
        {
-          "id": "uk-northag-mc-forward-air-controller-2",
+          "id": "usareur-centag-mc-forward-air-controller-2",
           "name": "Replace Land Rover with Ferret Armoured Car",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Ferret Armoured Car","equipmentId": "uk-northag-fv701-ferret" }
+              {"qty": 1, "name": "Ferret Armoured Car","equipmentId": "usareur-centag-fv701-ferret" }
           ]
             }
           ]
   },
 {
-      "id": "uk-northag-mc-electronic-warfare-team",
+      "id": "usareur-centag-mc-electronic-warfare-team",
       "name": "Electronic Warfare Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -693,7 +693,7 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"}
        ],
       "specialRules": [
         {"name": "Officer"},
@@ -701,32 +701,32 @@
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Choose vehicle","options": ["uk-northag-mc-electronic-warfare-team-1", "uk-northag-mc-electronic-warfare-team-2"], "min": 0, "max": 1 }
+{ "groupName": "Choose vehicle","options": ["usareur-centag-mc-electronic-warfare-team-1", "usareur-centag-mc-electronic-warfare-team-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
     {
-          "id": "uk-northag-mc-electronic-warfare-team-1",
+          "id": "usareur-centag-mc-electronic-warfare-team-1",
           "name": "Infantry Command Team rides in FV439",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV439", "mode": "append","equipmentId": "uk-northag-fv439" }  
+              {"qty": 1, "name": "FV439", "mode": "append","equipmentId": "usareur-centag-fv439" }  
             ]
           },
        {
-          "id": "uk-northag-mc-electronic-warfare-team-2",
+          "id": "usareur-centag-mc-electronic-warfare-team-2",
           "name": "Infantry Command Team rides in FV105 Sultan",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV105 Sultan","mode": "append","equipmentId": "uk-northag-fv105-sultan" }
+              {"qty": 1, "name": "FV105 Sultan","mode": "append","equipmentId": "usareur-centag-fv105-sultan" }
           ]
             }
           ]
 },
 {
-      "id": "uk-northag-mc-ground-surveillance-radar-team",
+      "id": "usareur-centag-mc-ground-surveillance-radar-team",
       "name": "Ground Surveillance Radar Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -736,16 +736,16 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team"},
-        {"qty": 1, "name": "Surveillance Radar Team", "equipmentId": "uk-northag-infantry-command-team"},
-        {"qty": 1, "name": "SFV103 Spartan","equipmentId": "uk-northag-fv103-spartan" }
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"},
+        {"qty": 1, "name": "Surveillance Radar Team", "equipmentId": "usareur-centag-infantry-command-team"},
+        {"qty": 1, "name": "SFV103 Spartan","equipmentId": "usareur-centag-fv103-spartan" }
        ],
       "specialRules": [
         {"name": "Officer"}
       ]
 },
 {
-      "id": "uk-northag-mc-supply-truck",
+      "id": "usareur-centag-mc-supply-truck",
       "name": "Supply Truck",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -755,14 +755,14 @@
       "br": 0,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Truck", "equipmentId": "uk-northag-bedford-mk4-truck"}
+        {"qty": 1, "name": "Truck", "equipmentId": "usareur-centag-bedford-mk4-truck"}
        ],
       "specialRules": [
         {"name": "Resupply"}
       ]
 },
 {
-      "id": "uk-northag-mc-ambulance",
+      "id": "usareur-centag-mc-ambulance",
       "name": "Ambulance",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -778,32 +778,32 @@
       ],
       "optionGroupLimits": [
 
-{"groupName": "Choose vehicle", "options": ["uk-northag-mc-ambulance-1", "uk-northag-mc-ambulance-2"], "min": 0, "max": 1 }
+{"groupName": "Choose vehicle", "options": ["usareur-centag-mc-ambulance-1", "usareur-centag-mc-ambulance-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
     {
-          "id": "uk-northag-mc-ambulance-1",
+          "id": "usareur-centag-mc-ambulance-1",
           "name": "FV104 Samaritan",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV104 Samaritan", "equipmentId": "uk-northag-fv104-samaritan"}  
+              {"qty": 1, "name": "FV104 Samaritan", "equipmentId": "usareur-centag-fv104-samaritan"}  
             ]
           },
        {
-          "id": "uk-northag-mc-ambulance-2",
+          "id": "usareur-centag-mc-ambulance-2",
           "name": "FV432 Ambulance",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV432 Ambulance", "equipmentId": "uk-northag-fv432-ambulance"}
+              {"qty": 1, "name": "FV432 Ambulance", "equipmentId": "usareur-centag-fv432-ambulance"}
           ]
             }
           ]
 },
     {
-      "id": "uk-northag-mc-military-police-team",
+      "id": "usareur-centag-mc-military-police-team",
       "name": "Military Police Team",
       "category": "Main Column",
       "minQty": 0,
@@ -812,8 +812,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team" },
-        {"qty": 1, "name": "Land Rover","equipmentId": "uk-northag-land-rover"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
+        {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -823,7 +823,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-mc-forward-observation-officer",
+      "id": "usareur-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
@@ -832,8 +832,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "uk-northag-infantry-command-team" },
-        {"qty": 1, "name": "Land Rover","equipmentId": "uk-northag-land-rover"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
+        {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -842,35 +842,35 @@
       
       "optionGroupLimits": [
 
-{ "options": ["uk-northag-mc-forward-observation-officer-1", "uk-northag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
+{ "options": ["usareur-centag-mc-forward-observation-officer-1", "usareur-centag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "uk-northag-mc-forward-observation-officer-1",
+          "id": "usareur-centag-mc-forward-observation-officer-1",
           "name": "Replace Land Rover with FV432",
           "points": 4,
           "br": 1,
           
           "composition": [
-              {"qty": 1, "name": "FV432", "mode": "modify", "replaces": "Land Rover","equipmentId": "uk-northag-fv432" }  
+              {"qty": 1, "name": "FV432", "mode": "modify", "replaces": "Land Rover","equipmentId": "usareur-centag-fv432" }  
             ]
           },
        {
-          "id": "uk-northag-mc-forward-observation-officer-2",
+          "id": "usareur-centag-mc-forward-observation-officer-2",
           "name": "Replace Infantry Command Team and Land Rover with Ferret Armoured Car",
 
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Ferret Armoured Car","equipmentId": "uk-northag-fv701-ferret" }
+              {"qty": 1, "name": "Ferret Armoured Car","equipmentId": "usareur-centag-fv701-ferret" }
           ]
             }
           ]
         },
 {
-      "id": "uk-northag-mc-guided-weapons-carrier-section",
+      "id": "usareur-centag-mc-guided-weapons-carrier-section",
       "name": "Guided Weapons Carrier Section", 
       "category": "Main Column",
       "minQty": 0,
@@ -879,14 +879,14 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "FV438 Swingfires","equipmentId": "uk-northag-fv438-swingfire" }
+        {"qty": 2, "name": "FV438 Swingfires","equipmentId": "usareur-centag-fv438-swingfire" }
       ],
       "specialRules": [{"name": "Ambush"}],
       
       "options": []
     },
     {
-      "id": "uk-northag-mc-surface-to-air-missile-launcher",
+      "id": "usareur-centag-mc-surface-to-air-missile-launcher",
       "name": "Surface to Air Missile Launcher", 
       "category": "Main Column",
       "minQty": 0,
@@ -895,15 +895,15 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team","equipmentId": "uk-northag-infantry-Weapons-team" },
-        {"qty": 1, "name": "Towed Rapier SAM","equipmentId": "uk-northag-rapier" },
-        {"qty": 1, "name": "Land Rover (1 tonne)","equipmentId": "uk-northag-land-rover-1-tonne"}
+        {"qty": 1, "name": "Infantry Weapons Team","equipmentId": "usareur-centag-infantry-Weapons-team" },
+        {"qty": 1, "name": "Towed Rapier SAM","equipmentId": "usareur-centag-rapier" },
+        {"qty": 1, "name": "Land Rover (1 tonne)","equipmentId": "usareur-centag-land-rover-1-tonne"}
       ],
       "specialRules": [{"name": "AA"}],
       
       "options": [
         {
-          "id": "uk-northag-mc-surface-to-air-missile-launcher-1",
+          "id": "usareur-centag-mc-surface-to-air-missile-launcher-1",
           "name": "Replace Infantry Weapon Team, Towed Rapier SAM and Land Rover (1 tonne) with Tracked Rapier",
           "points": 2,
           "restricted": "yes",
@@ -916,7 +916,7 @@
       ]
     },
     {
-      "id": "uk-northag-mc-mine-clearance-vehicle",
+      "id": "usareur-centag-mc-mine-clearance-vehicle",
       "name": "Mine Clearance Vehicle", 
       "category": "Main Column",
       "minQty": 0,
@@ -925,7 +925,7 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "FV180 CET","equipmentId": "uk-northag-fv180-cet" },
+        {"qty": 1, "name": "FV180 CET","equipmentId": "usareur-centag-fv180-cet" },
         {"qty": 1, "name": "Giant Viper"}
       ],
       "specialRules": [
@@ -935,7 +935,7 @@
       "options": []
     },
 {
-      "id": "uk-northag-mc-81mm-mortar-battery",
+      "id": "usareur-centag-mc-81mm-mortar-battery",
       "name": "81mm Mortar Battery", 
       "category": "Main Column",
       "minQty": 0,
@@ -945,7 +945,7 @@
       "morale": "",
       "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
       "unitComposition": [
-        {"qty": 6, "name": "81mm Mortar","equipmentId": "uk-northag-81mm-mortar" }
+        {"qty": 6, "name": "81mm Mortar","equipmentId": "usareur-centag-81mm-mortar" }
       ],
       "specialRules": [
         {"name": "Off-table"}
@@ -954,7 +954,7 @@
       "options": []
     },
 {
-      "id": "uk-northag-mc-105mm-abbot-battery",
+      "id": "usareur-centag-mc-105mm-abbot-battery",
       "name": "105mm Abbot Battery", 
       "category": "Main Column",
       "minQty": 0,
@@ -964,7 +964,7 @@
       "morale": "",
       "notes": "Requires a unit with the Artillery Spotter rule to use.",
       "unitComposition": [
-        {"qty": 4, "name": "105mm Abbot","equipmentId": "uk-northag-105mm" }
+        {"qty": 4, "name": "105mm Abbot","equipmentId": "usareur-centag-105mm" }
       ],
       "specialRules": [
         {"name": "Off-table"}
@@ -973,7 +973,7 @@
       "options": []
     },  
     {
-      "id": "uk-northag-afs-timed-harrier-gr3-air-strike",
+      "id": "usareur-centag-afs-timed-harrier-gr3-air-strike",
       "name": "Timed Harrier GR3 Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -985,33 +985,33 @@
       "unitComposition": [ ],
       "specialRules": [],
       "optionGroupLimits": [
-        { "groupName": "Choose payload:","options": ["uk-northag-afs-timed-harrier-gr3-air-strike-1", "uk-northag-afs-timed-harrier-gr3-air-strike-2"], "min": 0, "max": 1 }
+        { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-harrier-gr3-air-strike-1", "usareur-centag-afs-timed-harrier-gr3-air-strike-2"], "min": 0, "max": 1 }
       ],
       "options": [
         {
-          "id": "uk-northag-afs-timed-harrier-gr3-air-strike-1",
+          "id": "usareur-centag-afs-timed-harrier-gr3-air-strike-1",
           "name": "Large Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Harrier GR3","equipmentId": "uk-northag-harrier-gr3-1"},{"qty": 4, "name": "Large Bombs"}
+              {"qty": 1, "name": "Harrier GR3","equipmentId": "usareur-centag-harrier-gr3-1"},{"qty": 4, "name": "Large Bombs"}
           ]
         },
         {
-          "id": "uk-northag-afs-timed-harrier-gr3-air-strike-2",
+          "id": "usareur-centag-afs-timed-harrier-gr3-air-strike-2",
           "name": "68mm Multiple Rocket Pods",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Harrier GR3","equipmentId": "uk-northag-harrier-gr3-2"},{"qty": 4, "name": "68mm Multiple Rocket Pods"}
+              {"qty": 1, "name": "Harrier GR3","equipmentId": "usareur-centag-harrier-gr3-2"},{"qty": 4, "name": "68mm Multiple Rocket Pods"}
           ]
         }
       ]
     },
     {
-      "id": "uk-northag-afs-timed-jaguar-gr1-air-strike",
+      "id": "usareur-centag-afs-timed-jaguar-gr1-air-strike",
       "name": "Timed Jaguar GR1 Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1021,14 +1021,14 @@
       "morale": "",
       "notes": "A single air strike by a Jaguar GR1 armed with eight large bombs",
       "unitComposition": [
-        {"qty": 1, "name": "Jaguar GR1","equipmentId": "uk-northag-jaguar-gr1" },{"qty": 4, "name": "Large Bombs"}
+        {"qty": 1, "name": "Jaguar GR1","equipmentId": "usareur-centag-jaguar-gr1" },{"qty": 4, "name": "Large Bombs"}
       ],
       "specialRules": [],
       
       "options": []
     },
     {
-      "id": "uk-northag-afs-timed-tornado-gr1-air-strike",
+      "id": "usareur-centag-afs-timed-tornado-gr1-air-strike",
       "name": "Timed Tornado GR1 Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1040,33 +1040,33 @@
       "unitComposition": [],
       "specialRules": [],
       "optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["uk-northag-afs-timed-tornado-gr1-air-strike-1", "uk-northag-afs-timed-tornado-gr1-air-strike-2"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-tornado-gr1-air-strike-1", "usareur-centag-afs-timed-tornado-gr1-air-strike-2"], "min": 0, "max": 1 }
       ],
       "options": [
         {
-          "id": "uk-northag-afs-timed-tornado-gr1-air-strike-1",
+          "id": "usareur-centag-afs-timed-tornado-gr1-air-strike-1",
           "name": "Very Large Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Tornado GR1","equipmentId": "uk-northag-tornado-gr1-1" },{"qty": 4, "name": "Very Large Bombs"}
+              {"qty": 1, "name": "Tornado GR1","equipmentId": "usareur-centag-tornado-gr1-1" },{"qty": 4, "name": "Very Large Bombs"}
           ]
         },
         {
-          "id": "uk-northag-afs-timed-tornado-gr1-air-strike-2",
+          "id": "usareur-centag-afs-timed-tornado-gr1-air-strike-2",
           "name": "Cluster Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Tornado GR1","equipmentId": "uk-northag-tornado-gr1-2"},{"qty": 4, "name": "Cluster Bombs"}
+              {"qty": 1, "name": "Tornado GR1","equipmentId": "usareur-centag-tornado-gr1-2"},{"qty": 4, "name": "Cluster Bombs"}
           ]
         }
       ]
     },
     {
-      "id": "uk-northag-afs-combat-air-patrol",
+      "id": "usareur-centag-afs-combat-air-patrol",
       "name": "Combat Air Patrol", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1081,7 +1081,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-interdiction-air-strike",
+      "id": "usareur-centag-afs-interdiction-air-strike",
       "name": "Interdiction Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1096,7 +1096,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-counter-battery-air-strike-3+",
+      "id": "usareur-centag-afs-counter-battery-air-strike-3+",
       "name": "Counter Battery Air Strike (3+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1111,8 +1111,8 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-off-table-sam-cover",
-      "equipmentId": "uk-northag-rapier", 
+      "id": "usareur-centag-afs-off-table-sam-cover",
+      "equipmentId": "usareur-centag-rapier", 
       "name": "Off-table SAM Cover", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1127,7 +1127,7 @@
       "options": []
     },
 {
-      "id": "uk-northag-afs-counter-battery-fire-mission",
+      "id": "usareur-centag-afs-counter-battery-fire-mission",
       "name": "Counter Battery Fire Mission (4+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1142,8 +1142,8 @@
       "options": []
     },
 {
-      "id": "uk-northag-afs-timed-105mm-artillery-strike",
-  "equipmentId": "uk-northag-105mm",
+      "id": "usareur-centag-afs-timed-105mm-artillery-strike",
+  "equipmentId": "usareur-centag-105mm",
       "name": "Timed 105mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1158,8 +1158,8 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-timed-155mm-artillery-strike",
-      "equipmentId": "uk-northag-155mm", 
+      "id": "usareur-centag-afs-timed-155mm-artillery-strike",
+      "equipmentId": "usareur-centag-155mm", 
       "name": "Timed 155mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1174,8 +1174,8 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-timed-175mm-artillery-strike",
-      "equipmentId": "uk-northag-175mm", 
+      "id": "usareur-centag-afs-timed-175mm-artillery-strike",
+      "equipmentId": "usareur-centag-175mm", 
       "name": "Timed 175mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1190,8 +1190,8 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-timed-203mm-artillery-strike",
-      "equipmentId": "uk-northag-203mm",
+      "id": "usareur-centag-afs-timed-203mm-artillery-strike",
+      "equipmentId": "usareur-centag-203mm",
       "name": "Timed 203mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1206,7 +1206,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-timed-dpicm-artillery-strike",
+      "id": "usareur-centag-afs-timed-dpicm-artillery-strike",
       "name": "Timed DPICM Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1222,7 +1222,7 @@
       "options": []
     },
      {
-      "id": "uk-northag-afs-cleared-for-chemical-attack",
+      "id": "usareur-centag-afs-cleared-for-chemical-attack",
       "name": "Cleared for Chemical Attack", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1238,7 +1238,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-critical-battlefield",
+      "id": "usareur-centag-afs-critical-battlefield",
       "name": "Critical Battlefield", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1254,7 +1254,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-afs-deployed-smoke-screen",
+      "id": "usareur-centag-afs-deployed-smoke-screen",
       "name": "Deployed Smoke Screen", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1270,7 +1270,7 @@
       "options": []
     },
      {
-      "id": "uk-northag-afs-vital-objective",
+      "id": "usareur-centag-afs-vital-objective",
       "name": "Vital Objective", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1302,7 +1302,7 @@
       "options": []
     },
     {
-      "id": "uk-northag-orr-additional-reinforcement-request",
+      "id": "usareur-centag-orr-additional-reinforcement-request",
       "name": "Additional Reinforcement Request", 
       "category": "(Optional) Reinforcement Requests",
       "minQty": 0,
@@ -1320,7 +1320,7 @@
   ],
 "equipment": [ 
   { 
-    "equipmentId": "uk-northag-fv701-ferret", 
+    "equipmentId": "usareur-centag-fv701-ferret", 
     "type": "vehicle", 
     "vehicleName": "FV701 Ferret", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
@@ -1329,61 +1329,61 @@
     "specialRules": ["Scout"] 
   }, 
   { 
-     "equipmentId": "uk-northag-fv721-fox", 
+     "equipmentId": "usareur-centag-fv721-fox", 
     "type": "vehicle", 
     "vehicleName": "FV721 Fox", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "uk-northag-30mm-rarden" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "usareur-centag-30mm-rarden" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Scout"] 
   },
   { 
-    "equipmentId": "uk-northag-fv101-scorpion", 
+    "equipmentId": "usareur-centag-fv101-scorpion", 
     "type": "vehicle", 
     "vehicleName": "FV101 Scorpion", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "76mmL23", "mount": "Turret","equipmentId": "uk-northag-76mml23" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "weapons": [{"weapon": "76mmL23", "mount": "Turret","equipmentId": "usareur-centag-76mml23" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Scout"] 
   },
   { 
-    "equipmentId": "uk-northag-fv107-scimitar", 
+    "equipmentId": "usareur-centag-fv107-scimitar", 
     "type": "vehicle", 
     "vehicleName": "FV107 Scimitar", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "uk-northag-30mm-rarden"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "usareur-centag-30mm-rarden"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Scout"] 
   },
   { 
-    "equipmentId": "uk-northag-mk9-chiftain", 
+    "equipmentId": "usareur-centag-mk9-chiftain", 
     "type": "vehicle", 
     "vehicleName": "Mk9 Chieftain", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 7, "Side": 5, "Rear": 3}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "uk-northag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Sights", "Advanced Gunnery","Unreliable"] 
   },
   {
-    "equipmentId": "uk-northag-mk9-chiftain-stillbrew", 
+    "equipmentId": "usareur-centag-mk9-chiftain-stillbrew", 
     "type": "vehicle", 
     "vehicleName": "Mk9 Chieftain (Stillbrew Armour)", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 8, "Side": 5, "Rear": 3}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "uk-northag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Sights", "Advanced Gunnery","Unreliable"] 
   },
   { 
-    "equipmentId": "uk-northag-challenger", 
+    "equipmentId": "usareur-centag-challenger", 
     "type": "vehicle", 
     "vehicleName": "Challenger", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 10, "Side": 6, "Rear": 4}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "uk-northag-120mml55"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Sights", "Advanced Gunnery"] 
   },
   { 
-    "equipmentId": "uk-northag-fv432", 
+    "equipmentId": "usareur-centag-fv432", 
     "type": "vehicle", 
     "vehicleName": "FV432", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1393,16 +1393,16 @@
     "notes": "FV432 Special Rule: Once the infantry disembark from an FV432 it no longer counts as being equipped with a pintle mounted MG. It now has no wepaons."  
   },
   { 
-    "equipmentId": "uk-northag-fv438-swingfire", 
+    "equipmentId": "usareur-centag-fv438-swingfire", 
     "type": "vehicle", 
     "vehicleName": "FV438 Swingfire", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "Swingfire (7)", "mount": "Hull","equipmentId": "uk-northag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "Swingfire (7)", "mount": "Hull","equipmentId": "usareur-centag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["ATGM","Ambush","Unreliable"]
   },
   { 
-    "equipmentId": "uk-northag-fv439", 
+    "equipmentId": "usareur-centag-fv439", 
     "type": "vehicle", 
     "vehicleName": "FV439", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1411,7 +1411,7 @@
     "specialRules": ["Capacity 1","Comms","Unreliable"]
   },
   { 
-    "equipmentId": "uk-northag-fv432-ambulance", 
+    "equipmentId": "usareur-centag-fv432-ambulance", 
     "type": "vehicle", 
     "vehicleName": "FV432 Ambulance", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1419,7 +1419,7 @@
     "specialRules": ["Ambulance","Unreliable"]
   },
   { 
-    "equipmentId": "uk-northag-fv103-spartan", 
+    "equipmentId": "usareur-centag-fv103-spartan", 
     "type": "vehicle", 
     "vehicleName": "FV103 Spartan", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
@@ -1428,16 +1428,16 @@
     "specialRules": ["Capacity 1"] 
   },
   { 
-    "equipmentId": "uk-northag-fv102-striker", 
+    "equipmentId": "usareur-centag-fv102-striker", 
     "type": "vehicle", 
     "vehicleName": "FV102 Striker", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "Swingfire (5)", "mount": "Hull","equipmentId": "uk-northag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "Swingfire (5)", "mount": "Hull","equipmentId": "usareur-centag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["ATGM", "Ambush"] 
   },
   { 
-    "equipmentId": "uk-northag-fv105-sultan", 
+    "equipmentId": "usareur-centag-fv105-sultan", 
     "type": "vehicle", 
     "vehicleName": "FV105 Sultan", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
@@ -1445,7 +1445,7 @@
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Capacity 1","Comms"] 
   },
-  { "equipmentId": "uk-northag-fv104-samaritan", 
+  { "equipmentId": "usareur-centag-fv104-samaritan", 
     "type": "vehicle", 
     "vehicleName": "FV432 Ambulance", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
@@ -1453,7 +1453,7 @@
     "specialRules": ["Ambulance"]
   },
   { 
-    "equipmentId": "uk-northag-m2-alligator", 
+    "equipmentId": "usareur-centag-m2-alligator", 
     "type": "vehicle", 
     "vehicleName": "M2 Alligator", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
@@ -1462,7 +1462,7 @@
     "specialRules": ["Bridging","Amphibious"] 
   },
   { 
-    "equipmentId": "uk-northag-chieftain-avlb", 
+    "equipmentId": "usareur-centag-chieftain-avlb", 
     "type": "vehicle", 
     "vehicleName": "Chieftain AVLB", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1471,7 +1471,7 @@
     "specialRules": ["Bridging"] 
   },
   { 
-    "equipmentId": "uk-northag-fv106-samson", 
+    "equipmentId": "usareur-centag-fv106-samson", 
     "type": "vehicle", 
     "vehicleName": "FV106 Samson", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
@@ -1480,7 +1480,7 @@
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "uk-northag-fv434", 
+    "equipmentId": "usareur-centag-fv434", 
     "type": "vehicle", 
     "vehicleName": "FV434n", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1489,7 +1489,7 @@
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "uk-northag-m578", 
+    "equipmentId": "usareur-centag-m578", 
     "type": "vehicle", 
     "vehicleName": "M578", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1498,7 +1498,7 @@
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "uk-northag-chieftain-arrv", 
+    "equipmentId": "usareur-centag-chieftain-arrv", 
     "type": "vehicle", 
     "vehicleName": "Chieftain ARRV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1507,16 +1507,16 @@
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "uk-northag-centurion-avre", 
+    "equipmentId": "usareur-centag-centurion-avre", 
     "type": "vehicle", 
     "vehicleName": "Centurion AVRE", 
     "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
     "armour": [{"Front": 5, "Side": 3, "Rear": 1}],  
-    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "uk-northag-165mml9"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "usareur-centag-165mml9"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Engineer"] 
   },
   { 
-    "equipmentId": "uk-northag-fv180-cet", 
+    "equipmentId": "usareur-centag-fv180-cet", 
     "type": "vehicle", 
     "vehicleName": "FV180 CET", 
     "movement": [{"cat": "Med Track", "move": "6\"/10\""}], 
@@ -1525,16 +1525,16 @@
     "specialRules": ["Engineer","Recovery","Amphibious"] 
   },
   { 
-    "equipmentId": "uk-northag-tracked-rapier", 
+    "equipmentId": "usareur-centag-tracked-rapier", 
     "type": "vehicle", 
     "vehicleName": "Tracked Rapier", 
     "movement": [{"cat": "Fast Track", "move": "6\"/10\""}], 
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
-    "weapons": [{"weapon": "Rapier (4)", "mount": "Turret","equipmentId": "uk-northag-rapier" }],
+    "weapons": [{"weapon": "Rapier (4)", "mount": "Turret","equipmentId": "usareur-centag-rapier" }],
     "specialRules": ["AA"] 
   },
   { 
-    "equipmentId": "uk-northag-gazelle", 
+    "equipmentId": "usareur-centag-gazelle", 
     "type": "helicopter", 
     "helicopterName": "Gazelle", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1543,7 +1543,7 @@
     "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
   },
   { 
-    "equipmentId": "uk-northag-puma", 
+    "equipmentId": "usareur-centag-puma", 
     "type": "helicopter", 
     "helicopterName": "Puma", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1552,16 +1552,16 @@
     "specialRules": ["Capacity 4", "Helicopter"] 
   },
   { 
-    "equipmentId": "uk-northag-lynx", 
+    "equipmentId": "usareur-centag-lynx", 
     "type": "helicopter", 
     "helicopterName": "Lynx  (TOW)", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
-    "weapons": [{"weapon": "TOW Missiles (4)", "mount": "Hull","equipmentId": "uk-northag-tow" }], 
+    "weapons": [{"weapon": "TOW Missiles (4)", "mount": "Hull","equipmentId": "usareur-centag-tow" }], 
     "specialRules": ["Helicopter"] 
   },
   { 
-    "equipmentId": "uk-northag-lynx-transport", 
+    "equipmentId": "usareur-centag-lynx-transport", 
     "type": "helicopter", 
     "helicopterName": "Lynx  (Transport)", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1570,7 +1570,7 @@
     "specialRules": ["Capacity 2","Helicopter"] 
   },
    { 
-    "equipmentId": "uk-northag-chinook", 
+    "equipmentId": "usareur-centag-chinook", 
     "type": "helicopter", 
     "helicopterName": "chinook", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1579,190 +1579,190 @@
     "specialRules": ["Capacity 8","Helicopter"] 
   },
   { 
-    "equipmentId": "uk-northag-harrier-gr3-1", 
+    "equipmentId": "usareur-centag-harrier-gr3-1", 
     "type": "aircraft", 
     "aircraftName": "Harrier GR3", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Large Bombs"] 
   },
    { 
-    "equipmentId": "uk-northag-harrier-gr3-2", 
+    "equipmentId": "usareur-centag-harrier-gr3-2", 
     "type": "aircraft", 
     "aircraftName": "Harrier GR3", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Matra rocket pads"] 
   },
   { 
-    "equipmentId": "uk-northag-jaguar-gr1", 
+    "equipmentId": "usareur-centag-jaguar-gr1", 
     "type": "aircraft", 
     "aircraftName": "Jaguar GR1", 
     "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
     "weapons": ["8 Large Bombs"] 
   },
   { 
-    "equipmentId": "uk-northag-tornado-gr1-1", 
+    "equipmentId": "usareur-centag-tornado-gr1-1", 
     "type": "aircraft", 
     "aircraftName": "Tornado GR1", 
     "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
     "weapons": ["4 very Large Bombs"] 
   },
   { 
-    "equipmentId": "uk-northag-tornado-gr1-2", 
+    "equipmentId": "usareur-centag-tornado-gr1-2", 
     "type": "aircraft", 
     "aircraftName": "Tornado GR1", 
     "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
     "weapons": ["4 Cluster Bombs"] 
   },
   { 
-    "equipmentId": "uk-northag-30mm-rarden", 
+    "equipmentId": "usareur-centag-30mm-rarden", 
     "type": "weapon", 
     "weaponName": "30mm Rarden", 
     "ammo": [{"AP": "2,2,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
   },
   { 
-    "equipmentId": "uk-northag-76mml23", 
+    "equipmentId": "usareur-centag-76mml23", 
     "type": "weapon", 
     "weaponName": "76mmL23", 
     "ammo": [{"AP": "2,2,1,1,1"}, {"HE": "Light, 1,1,1,1,1"}] 
   },
   { 
-    "equipmentId": "uk-northag-120mml55", 
+    "equipmentId": "usareur-centag-120mml55", 
     "type": "weapon", 
     "weaponName": "120mmL55", 
     "ammo": [{"AP": "9,9,8,7,6"}, {"HE": "Medium, 4,4,4,4,4"}] 
   },
   { 
-    "equipmentId": "uk-northag-165mml9", 
+    "equipmentId": "usareur-centag-165mml9", 
     "type": "weapon", 
     "weaponName": "165mmL9", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
   },
   { 
-    "equipmentId": "uk-northag-carl-gustav", 
+    "equipmentId": "usareur-centag-carl-gustav", 
     "type": "weapon", 
     "weaponName": "Carl Gustav", 
     "ammo": [{"AP": "3,3,3,-,-"}, {"HE": "Light, 1,1,1,-,-"}] 
   },
   { 
-    "equipmentId": "uk-northag-m72-law-66", 
+    "equipmentId": "usareur-centag-m72-law-66", 
     "type": "weapon", 
     "weaponName": "M72 Law '66'", 
     "ammo": [{"AP": "4,-,-,-,-"}] 
   },
   { 
-    "equipmentId": "uk-northag-swingfire", 
+    "equipmentId": "usareur-centag-swingfire", 
     "type": "weapon", 
     "weaponName": "Swingfire", 
     "ammo": [{"AP": "9,9,9,9,9"}],
     "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "uk-northag-milan", 
+    "equipmentId": "usareur-centag-milan", 
     "type": "weapon", 
     "weaponName": "Milan", 
     "ammo": [{"AP": "7,7,7,7,7"}],
      "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "uk-northag-tow", 
+    "equipmentId": "usareur-centag-tow", 
     "type": "weapon", 
     "weaponName": "TOW", 
     "ammo": [{"AP": "8,8,8,8,8"}],
      "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "uk-northag-matra-68mm", 
+    "equipmentId": "usareur-centag-matra-68mm", 
     "type": "weapon", 
     "weaponName": "Matra (68mm)", 
     "ammo": [{"HE": "Various, 2,2,2,2,2"}] 
   },
   { 
-    "equipmentId": "uk-northag-blowpipe", 
+    "equipmentId": "usareur-centag-blowpipe", 
     "type": "weapon", 
     "weaponName": "Blowpipe", 
     "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
   },
   { 
-    "equipmentId": "uk-northag-rapier", 
+    "equipmentId": "usareur-centag-rapier", 
     "type": "weapon", 
     "weaponName": "Rapier", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
   },
   { 
-    "equipmentId": "uk-northag-81mm-mortar", 
+    "equipmentId": "usareur-centag-81mm-mortar", 
     "type": "weapon", 
     "weaponName": "81mm Mortar", 
     "ammo": [{"HE": "Light, 1,1,1,1,1"}] 
   },
   { 
-    "equipmentId": "uk-northag-105mm", 
+    "equipmentId": "usareur-centag-105mm", 
     "type": "weapon", 
     "weaponName": "105mm", 
     "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
   },
   { 
-    "equipmentId": "uk-northag-155mm", 
+    "equipmentId": "usareur-centag-155mm", 
     "type": "weapon", 
     "weaponName": "155mm", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
   },
   { 
-    "equipmentId": "uk-northag-175mm", 
+    "equipmentId": "usareur-centag-175mm", 
     "type": "weapon", 
     "weaponName": "175mm", 
     "ammo": [{"HE": "Heavy, 6,6,6,6,6"}] 
   },
   { 
-    "equipmentId": "uk-northag-203mm", 
+    "equipmentId": "usareur-centag-203mm", 
     "type": "weapon", 
     "weaponName": "203mm", 
     "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
   },
 
   { 
-    "equipmentId": "uk-northag-infantry-fire-team", 
+    "equipmentId": "usareur-centag-infantry-fire-team", 
     "type": "infantry", 
     "infantryName": "Infantry Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
   { 
-    "equipmentId": "uk-northag-infantry-command-team", 
+    "equipmentId": "usareur-centag-infantry-command-team", 
     "type": "infantry", 
     "infantryName": "Infantry Command Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
   { 
-    "equipmentId": "uk-northag-infantry-Weapons-team", 
+    "equipmentId": "usareur-centag-infantry-Weapons-team", 
     "type": "infantry", 
     "infantryName": "Infantry Command Team (without wepaon)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
   { 
-    "equipmentId": "uk-northag-infantry-sgpmg-team", 
+    "equipmentId": "usareur-centag-infantry-sgpmg-team", 
     "type": "infantry", 
     "infantryName": "Infantry sGPMG Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "High", "range": 40}] 
   },
   { 
-    "equipmentId": "uk-northag-infantry-sniper-team", 
+    "equipmentId": "usareur-centag-infantry-sniper-team", 
     "type": "infantry", 
     "infantryName": "Infantry Sniper Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
   { 
-    "equipmentId": "uk-northag-vehicle-mg", 
+    "equipmentId": "usareur-centag-vehicle-mg", 
     "type": "infantry", 
     "infantryName": "Vehicle MG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
   { 
-    "equipmentId": "uk-northag-land-rover", 
+    "equipmentId": "usareur-centag-land-rover", 
     "type": "vehicle", 
     "vehicleName": "Land Rover", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
@@ -1770,7 +1770,7 @@
     "specialRules": ["Capacity 1"] 
   },
   { 
-    "equipmentId": "uk-northag-land-rover-1-tonne", 
+    "equipmentId": "usareur-centag-land-rover-1-tonne", 
     "type": "vehicle", 
     "vehicleName": "Land Rover (1 tonne)", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
@@ -1778,7 +1778,7 @@
     "specialRules": ["Capacity 1 + 1 towed gun"] 
   },
   { 
-    "equipmentId": "uk-northag-bedford-mk4-truck", 
+    "equipmentId": "usareur-centag-bedford-mk4-truck", 
     "type": "vehicle", 
     "vehicleName": "Bedford Mk4 Truck", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1786,7 +1786,7 @@
     "specialRules": ["Capacity 4"] 
   },
   { 
-    "equipmentId": "uk-northag-stalwart-truck", 
+    "equipmentId": "usareur-centag-stalwart-truck", 
     "type": "vehicle", 
     "vehicleName": "Stalwart Truck", 
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
