@@ -10,7 +10,7 @@
       "id": "usareur-centag-fsu-armoured-car-patrol",
       "name": "Armoured Car Patrol",
       "category": "Forward Screen Units",
-      "minQty": 0,
+      "minQty": 0,E
       "maxQty": 2,
       "points": 32,
       "br": 2,
@@ -1319,265 +1319,224 @@
     }  
   ],
 "equipment": [ 
-  { 
-    "equipmentId": "usareur-centag-fv701-ferret", 
+{ 
+    "equipmentId": "usareur-centag-m3-bradley-cfv", 
     "type": "vehicle", 
-    "vehicleName": "FV701 Ferret", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "vehicleName": "M3 Bradley CFV", 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "usareur-centag-25mm-ac" },{"weapon": "TOW (6)", "mount": "Turret", "equipmentId": "usareur-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": [] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m60a1-rise-patton", 
+    "type": "vehicle", 
+    "vehicleName": "M60A1 RISE Patton", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "specialRules": [] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m60a3-patton", 
+    "type": "vehicle", 
+    "vehicleName": "M60A3 Patton", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "specialRules": ["Advanced Sights"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m1-abrams", 
+    "type": "vehicle", 
+    "vehicleName": "M1 Abrams", 
+     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "armour": [{"Front": 9, "Side": 6, "Rear": 4}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "specialRules": ["Advanced Gunnery","Advanced Sights"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m113", 
+    "type": "vehicle", 
+    "vehicleName": "M113", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Capacity 2"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m577", 
+    "type": "vehicle", 
+    "vehicleName": "M577", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Capacity 1","Communications"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m113-ambulance", 
+    "type": "vehicle", 
+    "vehicleName": "M113 Ambulance", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Ambulance"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m901-itv", 
+    "type": "vehicle", 
+    "vehicleName": "M901 ITV", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "iTOW (6)", "mount": "Turret", "equipmentId": "usareur-centag-itow"}],
+    "specialRules": ["Ambush","ATGM"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m548-cargo-carrier", 
+    "type": "vehicle", 
+    "vehicleName": "M548 Cargo Carrier", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "MG", "mount": "Turret", "rof": "Low", "range": 30}],
-    "specialRules": ["Scout"] 
-  }, 
-  { 
-     "equipmentId": "usareur-centag-fv721-fox", 
-    "type": "vehicle", 
-    "vehicleName": "FV721 Fox", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "usareur-centag-30mm-rarden" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
-    "specialRules": ["Scout"] 
+    "weapons": [],
+    "specialRules": ["Resupply"] 
   },
-  { 
-    "equipmentId": "usareur-centag-fv101-scorpion", 
+{ 
+    "equipmentId": "usareur-centag-m1015", 
     "type": "vehicle", 
-    "vehicleName": "FV101 Scorpion", 
+    "vehicleName": "M1015 with AN/MLQ-34 TACJAM", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Electronic Warfare"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-m2-bradley-ifv", 
+    "type": "vehicle", 
+    "vehicleName": "M2 Bradley IFV", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "76mmL23", "mount": "Turret","equipmentId": "usareur-centag-76mml23" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
-    "specialRules": ["Scout"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-fv107-scimitar", 
-    "type": "vehicle", 
-    "vehicleName": "FV107 Scimitar", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "30mm Rarden", "mount": "Turret", "rof": "High","equipmentId": "usareur-centag-30mm-rarden"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
-    "specialRules": ["Scout"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-mk9-chiftain", 
-    "type": "vehicle", 
-    "vehicleName": "Mk9 Chieftain", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 7, "Side": 5, "Rear": 3}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Sights", "Advanced Gunnery","Unreliable"] 
-  },
-  {
-    "equipmentId": "usareur-centag-mk9-chiftain-stillbrew", 
-    "type": "vehicle", 
-    "vehicleName": "Mk9 Chieftain (Stillbrew Armour)", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 8, "Side": 5, "Rear": 3}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Sights", "Advanced Gunnery","Unreliable"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-challenger", 
-    "type": "vehicle", 
-    "vehicleName": "Challenger", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 10, "Side": 6, "Rear": 4}], 
-    "weapons": [{"weapon": "120mmL55", "mount": "Turret","equipmentId": "usareur-centag-120mml55"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Sights", "Advanced Gunnery"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-fv432", 
-    "type": "vehicle", 
-    "vehicleName": "FV432", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Low", "range": 30}],
-    "specialRules": ["Capacity 2","Unreliable"],
-    "notes": "FV432 Special Rule: Once the infantry disembark from an FV432 it no longer counts as being equipped with a pintle mounted MG. It now has no wepaons."  
-  },
-  { 
-    "equipmentId": "usareur-centag-fv438-swingfire", 
-    "type": "vehicle", 
-    "vehicleName": "FV438 Swingfire", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "Swingfire (7)", "mount": "Hull","equipmentId": "usareur-centag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["ATGM","Ambush","Unreliable"]
-  },
-  { 
-    "equipmentId": "usareur-centag-fv439", 
-    "type": "vehicle", 
-    "vehicleName": "FV439", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Capacity 1","Comms","Unreliable"]
-  },
-  { 
-    "equipmentId": "usareur-centag-fv432-ambulance", 
-    "type": "vehicle", 
-    "vehicleName": "FV432 Ambulance", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "specialRules": ["Ambulance","Unreliable"]
-  },
-  { 
-    "equipmentId": "usareur-centag-fv103-spartan", 
-    "type": "vehicle", 
-    "vehicleName": "FV103 Spartan", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "usareur-centag-25mm-ac" },{"weapon": "TOW (2)", "mount": "Turret", "equipmentId": "usareur-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Capacity 1"] 
   },
-  { 
-    "equipmentId": "usareur-centag-fv102-striker", 
+{ 
+    "equipmentId": "usareur-centag-m60-avlb", 
     "type": "vehicle", 
-    "vehicleName": "FV102 Striker", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "Swingfire (5)", "mount": "Hull","equipmentId": "usareur-centag-swingfire"},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["ATGM", "Ambush"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-fv105-sultan", 
-    "type": "vehicle", 
-    "vehicleName": "FV105 Sultan", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Capacity 1","Comms"] 
-  },
-  { "equipmentId": "usareur-centag-fv104-samaritan", 
-    "type": "vehicle", 
-    "vehicleName": "FV432 Ambulance", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "specialRules": ["Ambulance"]
-  },
-  { 
-    "equipmentId": "usareur-centag-m2-alligator", 
-    "type": "vehicle", 
-    "vehicleName": "M2 Alligator", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": "Soft Skin", 
-    "weapons": [],
-    "specialRules": ["Bridging","Amphibious"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-chieftain-avlb", 
-    "type": "vehicle", 
-    "vehicleName": "Chieftain AVLB", 
+    "vehicleName": "M60 AVLB", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 5, "Side": 4, "Rear": 3}],  
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [],
     "specialRules": ["Bridging"] 
   },
-  { 
-    "equipmentId": "usareur-centag-fv106-samson", 
+{ 
+    "equipmentId": "usareur-centag-m570-arv", 
     "type": "vehicle", 
-    "vehicleName": "FV106 Samson", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}],  
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Repair","Recovery"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-fv434", 
-    "type": "vehicle", 
-    "vehicleName": "FV434n", 
+    "vehicleName": "M578 ARV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}],  
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "usareur-centag-m578", 
+    "equipmentId": "usareur-centag-m88a1-arv", 
     "type": "vehicle", 
-    "vehicleName": "M578", 
+    "vehicleName": "M88A1 ARV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
+    "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Repair","Recovery"] 
   },
-  { 
-    "equipmentId": "usareur-centag-chieftain-arrv", 
+   { 
+    "equipmentId": "usareur-centag-m728-cev", 
     "type": "vehicle", 
-    "vehicleName": "Chieftain ARRV", 
+    "vehicleName": "M728 CEV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 5, "Side": 4, "Rear": 3}],  
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Repair","Recovery"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-centurion-avre", 
-    "type": "vehicle", 
-    "vehicleName": "Centurion AVRE", 
-    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
-    "armour": [{"Front": 5, "Side": 3, "Rear": 1}],  
-    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "usareur-centag-165mml9"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
+    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "usareur-centag-165mml9"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
     "specialRules": ["Engineer"] 
   },
   { 
-    "equipmentId": "usareur-centag-fv180-cet", 
+    "equipmentId": "usareur-centag-m163-vads", 
     "type": "vehicle", 
-    "vehicleName": "FV180 CET", 
-    "movement": [{"cat": "Med Track", "move": "6\"/10\""}], 
-    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
-    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Engineer","Recovery","Amphibious"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-tracked-rapier", 
-    "type": "vehicle", 
-    "vehicleName": "Tracked Rapier", 
-    "movement": [{"cat": "Fast Track", "move": "6\"/10\""}], 
-    "armour": [{"Front": 0, "Side": 0, "Rear": 0}],  
-    "weapons": [{"weapon": "Rapier (4)", "mount": "Turret","equipmentId": "usareur-centag-rapier" }],
+    "vehicleName": "M163 VADS", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "20mm Gatling", "mount": "Turrent", "rof": "High*", "range": 30}],
     "specialRules": ["AA"] 
   },
   { 
-    "equipmentId": "usareur-centag-gazelle", 
-    "type": "helicopter", 
-    "helicopterName": "Gazelle", 
-    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
-    "armour": "Soft Skin", 
-    "weapons": [{"weapon": "", "mount": "", "rof": ""}], 
-    "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
+    "equipmentId": "usareur-centag-m48-chaparral", 
+    "type": "vehicle", 
+    "vehicleName": "M48 Chaparral", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "Chaparral (4)", "mount": "Turrent", "equipmentId": "usareur-centag-chaparral"}],
+    "specialRules": ["AA"] 
   },
   { 
-    "equipmentId": "usareur-centag-puma", 
+    "equipmentId": "usareur-centag-oh-58-kiowa", 
     "type": "helicopter", 
-    "helicopterName": "Puma", 
+    "helicopterName": "OH-58 Kiowa", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "usareur-centag-hydra70" }], 
+    "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-oh-6-cayuse", 
+    "type": "helicopter", 
+    "helicopterName": "OH-68 Cayuse", 
+    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
+    "armour": "Soft Skin", 
+    "weapons": [], 
+    "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-uh-1-huey", 
+    "type": "helicopter", 
+    "helicopterName": "UH-1 Huey", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [{"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}], 
-    "specialRules": ["Capacity 4", "Helicopter"] 
+    "specialRules": ["Capacity 2", "Helicopter"] 
   },
-  { 
-    "equipmentId": "usareur-centag-lynx", 
+{ 
+    "equipmentId": "usareur-centag-ah-1s-cobra", 
     "type": "helicopter", 
-    "helicopterName": "Lynx  (TOW)", 
+    "helicopterName": "AH-1S Cobra", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
-    "weapons": [{"weapon": "TOW Missiles (4)", "mount": "Hull","equipmentId": "usareur-centag-tow" }], 
-    "specialRules": ["Helicopter"] 
+    "weapons": [{"weapon": "20mm Gatling", "mount": "Hull", "rof": "High*", "range": 30},{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "usareur-centag-hydra70" },{"weapon": "iTOW (2)", "mount": "Turret", "equipmentId": "usareur-centag-itow"}], 
+    "specialRules": ["ATGM", "Helicopter"] 
   },
-  { 
-    "equipmentId": "usareur-centag-lynx-transport", 
+{ 
+    "equipmentId": "usareur-centag-ch-47-chinook", 
     "type": "helicopter", 
-    "helicopterName": "Lynx  (Transport)", 
-    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
-    "armour": "Soft Skin", 
-    "weapons": [{"weapon": "MG)", "mount": "Door", "rof": "Medium", "range": 30}], 
-    "specialRules": ["Capacity 2","Helicopter"] 
-  },
-   { 
-    "equipmentId": "usareur-centag-chinook", 
-    "type": "helicopter", 
-    "helicopterName": "chinook", 
+    "helicopterName": "CH-47 Chinook", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [{"weapon": "MG)", "mount": "Door", "rof": "Medium", "range": 30}], 
     "specialRules": ["Capacity 8","Helicopter"] 
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+   
   { 
     "equipmentId": "usareur-centag-harrier-gr3-1", 
     "type": "aircraft", 
