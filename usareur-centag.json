@@ -7,48 +7,51 @@
   "colour": "#3F5C34",
   "units": [
     {
-      "id": "usareur-centag-fsu-armoured-car-patrol",
-      "name": "Armoured Car Patrol",
+      "id": "usareur-centag-fsu-jeep-patrol",
+      "name": "Jeep Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 2,
-      "points": 32,
-      "br": 2,
+      "maxQty": 3,
+      "points": 15,
+      "br": 1,
       "morale": "P",
       "unitComposition": [
+          {
+          "qty": 1,
+          "name": "1 MG armed M825 (4)",
+          "equipmentId": "usareur-centag-m825-mg"
+        },
         {
-          "qty": 2,
-          "name": "FV721 Fox armoured cars",
-          "equipmentId": "usareur-centag-fv721-fox"
+          "qty": 1,
+          "name": "1 M40 Recoiless rifle armed M825 (4)",
+          "equipmentId": "usareur-centag-m825-m40"
         }
       ],
       "specialRules": [
         {"name": "Scout"},
         {"name": "Mortar Spotter"}
       ],
-            "optionalSpecialRules": []
+
     },
     {
-      "id": "usareur-centag-fsu-gazelle-scout-helicopter",
-      "name": "Gazelle Scout Helicopter",
+      "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter",
+      "name": "OH-6 Cayuse Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 24,
+      "points": 20,
       "br": 2,
       "morale": "P",
-      "unitComposition": [{"qty": 1,"name": "Gazelle Scout Helicopter","equipmentId": "usareur-centag-gazelle"}],
+      "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "usareur-centag-oh-6-caysue"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
-      "options": [
-      {
-"id": "usareur-centag-fsu-gazelle-scout-helicopter-1",
-"name": "Add 1 Timed 105mm Artillery Strike",
-"points": 12,
-"br": 0, 
-"composition": [{"qty": 1,"name": "Timed 105mm Artillery Strike", "mode": "append", "equipmentId": "usareur-centag-105mm"}]}
-      ]
+"options": []
     },
+
+
+
+
+    
     {
       "id": "usareur-centag-fsu-dismounted-infantry-platoon",
       "name": "Dismounted Infantry Platoon",
@@ -1593,6 +1596,24 @@
     "vehicleName": "M151 Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+    { 
+    "equipmentId": "usareur-centag-m825-mg", 
+    "type": "vehicle", 
+    "vehicleName": "M825 Jeep with MG", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+      "weapons": [{"weapon": "M40 Recoiless Rifle", "mount": "Hull", "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle"}] 
+    "specialRules": ["Capacity 1"] 
+  },
+     { 
+    "equipmentId": "usareur-centag-m825-m40", 
+    "type": "vehicle", 
+    "vehicleName": "M825 Jeep with MG", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+      "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}] 
     "specialRules": ["Capacity 1"] 
   },
  { 
