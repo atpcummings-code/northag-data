@@ -18,12 +18,12 @@
       "unitComposition": [
           {
           "qty": 1,
-          "name": "1 MG armed M825 (4)",
+          "name": "MG armed M825 (4)",
           "equipmentId": "usareur-centag-m825-mg"
         },
         {
           "qty": 1,
-          "name": "1 M40 Recoiless rifle armed M825 (4)",
+          "name": "M40 Recoiless rifle armed M825 (4)",
           "equipmentId": "usareur-centag-m825-m40"
         }
       ],
@@ -57,7 +57,7 @@
           ]
 },
   {
-          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-1",
+          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-2",
           "name": "Replace OH-6 with OH-58 Kiowa",
           "points": 10,
           "br": 0,
