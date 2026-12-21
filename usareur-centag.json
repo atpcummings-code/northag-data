@@ -1517,12 +1517,100 @@
     "weapons": [{"weapon": "MG)", "mount": "Door", "rof": "Medium", "range": 30}], 
     "specialRules": ["Capacity 8","Helicopter"] 
   },
-
-
-
-
-
-
+{ 
+    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-1", 
+    "type": "aircraft", 
+    "aircraftName": "A10 Thunderbolt II (Warthog)", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["30mm Avenger Cannon","4 Hydra70 Multiple Rocket Pods"] 
+  },
+  { 
+    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-2", 
+    "type": "aircraft", 
+    "aircraftName": "A10 Thunderbolt II (Warthog)", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["30mm Avenger Cannon","8 Medium Bombs"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-3", 
+    "type": "aircraft", 
+    "aircraftName": "A10 Thunderbolt II (Warthog)", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["30mm Avenger Cannon","4 Maverick guided Missiles (Off Table)"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-f-4-phantom-1", 
+    "type": "aircraft", 
+    "aircraftName": "F-4 Phantom", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Very Large Bombs"] 
+  },
+  { 
+    "equipmentId": "usareur-centag-f-4-phantom-2", 
+    "type": "aircraft", 
+    "aircraftName": "F-4 Phantom", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["9 Large Bombs"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-f-4-phantom-3", 
+    "type": "aircraft", 
+    "aircraftName": "F-4 Phantom", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Cluster Bombs"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-f-16-fighting-falcon-1", 
+    "type": "aircraft", 
+    "aircraftName": "F-16 Fighting Falcon", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["4 Large Bombs"] 
+  },
+  { 
+    "equipmentId": "usareur-centag-f-16-fighting-falcon-2", 
+    "type": "aircraft", 
+    "aircraftName": "F-16 Fighting Falcon", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["4 Hydra70 Multiple Rocket Pods"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-f-16-fighting-falcon-3", 
+    "type": "aircraft", 
+    "aircraftName": "F-16 Fighting Falcon", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["4 Maverick guided Missiles (Off Table)"] 
+  },
+{ 
+    "equipmentId": "usareur-centag-f-15-eagle-3", 
+    "type": "aircraft", 
+    "aircraftName": "F-15 Eagle", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["4 Maverick guided Missiles (Off Table)"] 
+  },
+   { 
+    "equipmentId": "usareur-centag-m151-jeep", 
+    "type": "vehicle", 
+    "vehicleName": "M151 Jeep", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+  },
+ { 
+    "equipmentId": "usareur-centag-m809-heavy-truck", 
+    "type": "vehicle", 
+    "vehicleName": "M809 Heavy Truck", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  },
+  { 
+    "equipmentId": "usareur-centag-m809-heavy-truck-pontoon", 
+    "type": "vehicle", 
+    "vehicleName": "M809 Heavy Truck (Pontoon Bridge)", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["1 Pontoon Bridge Section"] 
+  },
 
 
 
@@ -1537,41 +1625,7 @@
   
   
    
-  { 
-    "equipmentId": "usareur-centag-harrier-gr3-1", 
-    "type": "aircraft", 
-    "aircraftName": "Harrier GR3", 
-    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
-    "weapons": ["4 Large Bombs"] 
-  },
-   { 
-    "equipmentId": "usareur-centag-harrier-gr3-2", 
-    "type": "aircraft", 
-    "aircraftName": "Harrier GR3", 
-    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
-    "weapons": ["4 Matra rocket pads"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-jaguar-gr1", 
-    "type": "aircraft", 
-    "aircraftName": "Jaguar GR1", 
-    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
-    "weapons": ["8 Large Bombs"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-tornado-gr1-1", 
-    "type": "aircraft", 
-    "aircraftName": "Tornado GR1", 
-    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}],  
-    "weapons": ["4 very Large Bombs"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-tornado-gr1-2", 
-    "type": "aircraft", 
-    "aircraftName": "Tornado GR1", 
-    "movement": [{"cat": "Fighter-Bomber", "move": "Unlimited"}], 
-    "weapons": ["4 Cluster Bombs"] 
-  },
+  
   { 
     "equipmentId": "usareur-centag-30mm-rarden", 
     "type": "weapon", 
