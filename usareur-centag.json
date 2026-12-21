@@ -10,7 +10,7 @@
       "id": "usareur-centag-fsu-armoured-car-patrol",
       "name": "Armoured Car Patrol",
       "category": "Forward Screen Units",
-      "minQty": 0,E
+      "minQty": 0,
       "maxQty": 2,
       "points": 32,
       "br": 2,
@@ -1611,115 +1611,144 @@
     "armour": "Soft Skin", 
     "specialRules": ["1 Pontoon Bridge Section"] 
   },
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-   
-  
-  { 
-    "equipmentId": "usareur-centag-30mm-rarden", 
+{ 
+    "equipmentId": "usareur-centag-20mm-gatling", 
     "type": "weapon", 
-    "weaponName": "30mm Rarden", 
-    "ammo": [{"AP": "2,2,1,1,-"}, {"HE": "Light, 1,1,1,1,-"}] 
+    "weaponName": "20mm Gatling", 
+    "ammo": [{"AP": "2,2,1,-,-"}] 
   },
-  { 
-    "equipmentId": "usareur-centag-76mml23", 
+{ 
+    "equipmentId": "usareur-centag-25mm-ac", 
     "type": "weapon", 
-    "weaponName": "76mmL23", 
-    "ammo": [{"AP": "2,2,1,1,1"}, {"HE": "Light, 1,1,1,1,1"}] 
+    "weaponName": "25mm Autocannon", 
+    "ammo": [{"AP": "2,2,1,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
   },
-  { 
-    "equipmentId": "usareur-centag-120mml55", 
+{ 
+    "equipmentId": "usareur-centag-30mm-gatling", 
     "type": "weapon", 
-    "weaponName": "120mmL55", 
-    "ammo": [{"AP": "9,9,8,7,6"}, {"HE": "Medium, 4,4,4,4,4"}] 
+    "weaponName": "30mm Gatling", 
+    "ammo": [{"AP": "3,3,2,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
   },
-  { 
+ { 
+    "equipmentId": "usareur-centag-105mml52", 
+    "type": "weapon", 
+    "weaponName": "105mmL52", 
+    "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Light, 3,3,3,3,3"}] 
+  },
+ { 
+    "equipmentId": "usareur-centag-105mml60", 
+    "type": "weapon", 
+    "weaponName": "105mmL60", 
+    "ammo": [{"AP": "8,8,7,6,5"}, {"HE": "Light, 3,3,3,3,3"}] 
+  },
+{ 
     "equipmentId": "usareur-centag-165mml9", 
     "type": "weapon", 
     "weaponName": "165mmL9", 
-    "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
+    "ammo": [{"HE": "Light, 5,5,5,5,5"}] 
   },
-  { 
-    "equipmentId": "usareur-centag-carl-gustav", 
+{ 
+    "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle", 
     "type": "weapon", 
-    "weaponName": "Carl Gustav", 
-    "ammo": [{"AP": "3,3,3,-,-"}, {"HE": "Light, 1,1,1,-,-"}] 
+    "weaponName": "M40 106mm Recoiless Rifle", 
+    "ammo": [{"AP": "3,3,3,3,-"}] 
   },
-  { 
-    "equipmentId": "usareur-centag-m72-law-66", 
+{ 
+    "equipmentId": "usareur-centag-dragon", 
     "type": "weapon", 
-    "weaponName": "M72 Law '66'", 
-    "ammo": [{"AP": "4,-,-,-,-"}] 
-  },
-  { 
-    "equipmentId": "usareur-centag-swingfire", 
-    "type": "weapon", 
-    "weaponName": "Swingfire", 
-    "ammo": [{"AP": "9,9,9,9,9"}],
+    "weaponName": "Dragon", 
+    "ammo": [{"AP": "6,6,6,-,-"}], 
     "notes": "Under 10\" the missile has no effect"
   },
-  { 
-    "equipmentId": "usareur-centag-milan", 
+{ 
+    "equipmentId": "usareur-centag-m72-law", 
     "type": "weapon", 
-    "weaponName": "Milan", 
-    "ammo": [{"AP": "7,7,7,7,7"}],
-     "notes": "Under 10\" the missile has no effect"
+    "weaponName": "M72 LAW", 
+    "ammo": [{"AP": "4,-,-,-,-"}] 
   },
   { 
     "equipmentId": "usareur-centag-tow", 
     "type": "weapon", 
     "weaponName": "TOW", 
-    "ammo": [{"AP": "8,8,8,8,8"}],
-     "notes": "Under 10\" the missile has no effect"
+    "ammo": [{"AP": "8,8,8,8,8"}], 
+    "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "usareur-centag-matra-68mm", 
+    "equipmentId": "usareur-centag-itow", 
     "type": "weapon", 
-    "weaponName": "Matra (68mm)", 
-    "ammo": [{"HE": "Various, 2,2,2,2,2"}] 
+    "weaponName": "iTOW", 
+    "ammo": [{"AP": "9,9,9,9,9"}], 
+    "notes": "Under 10\" the missile has no effect"
+  },
+{ 
+    "equipmentId": "usareur-centag-maverick", 
+    "type": "weapon", 
+    "weaponName": "Maverick", 
+    "ammo": [{"AP": "-,-,-,-,10"}], 
+    "notes": "Maverick attacks the target's rear (actually top) armour value"
   },
   { 
-    "equipmentId": "usareur-centag-blowpipe", 
+    "equipmentId": "usareur-centag-hydra70", 
     "type": "weapon", 
-    "weaponName": "Blowpipe", 
+    "weaponName": "Hydra70", 
+    "ammo": [{"HE": "Various, 2,2,2,2,2"}], 
+    "notes": "Maverick attacks the target's rear (actually top) armour value"
+  },
+ {
+   "equipmentId": "usareur-centag-redeye", 
+    "type": "weapon", 
+    "weaponName": "Redeye", 
+    "ammo": [{"HE": "Light, -,-,-,-,-"}]
+  },
+   {
+   "equipmentId": "usareur-centag-stinger", 
+    "type": "weapon", 
+    "weaponName": "Stinger", 
+    "ammo": [{"HE": "Medium, -,-,-,-,-"}]
+  },
+  {
+   "equipmentId": "usareur-centag-chaparral", 
+    "type": "weapon", 
+    "weaponName": "Chaparral", 
+    "ammo": [{"HE": "Medium, -,-,-,-,-"}]
+  },
+   {
+   "equipmentId": "usareur-centag-i-hawk", 
+    "type": "weapon", 
+    "weaponName": "I Hawk", 
+    "ammo": [{"HE": "Heavy, -,-,-,-,-"}]
+  },
+{
+   "equipmentId": "usareur-centag-patriot", 
+    "type": "weapon", 
+    "weaponName": "Patriot", 
+    "ammo": [{"HE": "Very Heavy, -,-,-,-,-"}]
+  },
+   { 
+    "equipmentId": "usareur-centag-107mm-mortar", 
+    "type": "weapon", 
+    "weaponName": "107mm Mortar", 
     "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
   },
-  { 
-    "equipmentId": "usareur-centag-rapier", 
-    "type": "weapon", 
-    "weaponName": "Rapier", 
-    "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
-  },
-  { 
-    "equipmentId": "usareur-centag-81mm-mortar", 
-    "type": "weapon", 
-    "weaponName": "81mm Mortar", 
-    "ammo": [{"HE": "Light, 1,1,1,1,1"}] 
-  },
-  { 
+ { 
     "equipmentId": "usareur-centag-105mm", 
     "type": "weapon", 
     "weaponName": "105mm", 
     "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
   },
-  { 
+{ 
     "equipmentId": "usareur-centag-155mm", 
     "type": "weapon", 
     "weaponName": "155mm", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
   },
   { 
+    "equipmentId": "usareur-centag-155mm-copperhead", 
+    "type": "weapon", 
+    "weaponName": "155mm Copperhead", 
+    "ammo": [{"HE": "Light, 6,6,6,6,6"}] 
+  },
+{ 
     "equipmentId": "usareur-centag-175mm", 
     "type": "weapon", 
     "weaponName": "175mm", 
@@ -1731,11 +1760,32 @@
     "weaponName": "203mm", 
     "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
   },
+   { 
+    "equipmentId": "usareur-centag-DPICM", 
+    "type": "weapon", 
+    "weaponName": "DPICM", 
+    "ammo": [{"HE": "Heavy, 2,2,2,2,2"}],
+     "notes": "Also counts as a minefield"
+  },
 
-  { 
-    "equipmentId": "usareur-centag-infantry-fire-team", 
+{ 
+    "equipmentId": "usareur-centag-mg-fire-team", 
     "type": "infantry", 
-    "infantryName": "Infantry Fire Team", 
+    "infantryName": "MG Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 30}] 
+  },
+{ 
+    "equipmentId": "usareur-centag-anti-tank-fire-team-no-dragon", 
+    "type": "infantry", 
+    "infantryName": "Anti-tank Fire Team (without Dragon)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20}] 
+  },
+{ 
+    "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
+    "type": "infantry", 
+    "infantryName": "Mechanised Infantry Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
@@ -1747,67 +1797,40 @@
     "weapons": [{"rof": "Low", "range": 20}] 
   },
   { 
-    "equipmentId": "usareur-centag-infantry-Weapons-team", 
+    "equipmentId": "usareur-centag-infantry-Weapons-team-no-weapon", 
     "type": "infantry", 
-    "infantryName": "Infantry Command Team (without wepaon)", 
+    "infantryName": "Infantry Command Team (without weapon)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
-  { 
-    "equipmentId": "usareur-centag-infantry-sgpmg-team", 
-    "type": "infantry", 
-    "infantryName": "Infantry sGPMG Team", 
-    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "High", "range": 40}] 
-  },
-  { 
+{ 
     "equipmentId": "usareur-centag-infantry-sniper-team", 
     "type": "infantry", 
     "infantryName": "Infantry Sniper Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
-  { 
-    "equipmentId": "usareur-centag-vehicle-mg", 
+{ 
+    "equipmentId": "usareur-centag-vehicle-mg-ch", 
     "type": "infantry", 
     "infantryName": "Vehicle MG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
   { 
-    "equipmentId": "usareur-centag-land-rover", 
-    "type": "vehicle", 
-    "vehicleName": "Land Rover", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"] 
+    "equipmentId": "usareur-centag-vehicle-mg-ptd", 
+    "type": "infantry", 
+    "infantryName": "Vehicle MG", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Medium", "range": 40}] 
   },
   { 
-    "equipmentId": "usareur-centag-land-rover-1-tonne", 
-    "type": "vehicle", 
-    "vehicleName": "Land Rover (1 tonne)", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1 + 1 towed gun"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-bedford-mk4-truck", 
-    "type": "vehicle", 
-    "vehicleName": "Bedford Mk4 Truck", 
-    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 4"] 
-  },
-  { 
-    "equipmentId": "usareur-centag-stalwart-truck", 
-    "type": "vehicle", 
-    "vehicleName": "Stalwart Truck", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 2","Amphibious"] 
+    "equipmentId": "usareur-centag-vehicle-multiple-mg", 
+    "type": "infantry", 
+    "infantryName": "Multiple MG", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "High", "range": 30}] 
   }
-
-
-  
+ 
 ] 
 }
