@@ -68,25 +68,7 @@
 }
 	]
     },
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-    
-    {
+{
       "id": "usareur-centag-fsu-dismounted-infantry-platoon",
       "name": "Dismounted Infantry Platoon",
       "category": "Forward Screen Units",
@@ -97,9 +79,14 @@
       "morale": "P",
       "unitComposition": [
         {
-          "qty": 7,
-          "name": "Infantry Fire Teams in foxholes",
-          "equipmentId": "usareur-centag-infantry-fire-team" 
+          "qty": 4,
+          "name": "Machine Gun Fire Teams in foxholes",
+          "equipmentId": "usareur-centag-mg-fire-team" 
+        },
+		  {
+          "qty": 3,
+          "name": "Anti-tank Fire Teams in foxholes",
+          "equipmentId": ["usareur-centag-anti-tank-fire-team","usareur-centag-dragon"]
         }
       ],
       "specialRules": [
@@ -108,6 +95,24 @@
             
       "options": []
     },
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    
+    
     {
       "id": "usareur-centag-fsu-sas-patrol",
       "name": "SAS Patrol",
@@ -1830,12 +1835,13 @@
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30}] 
   },
+	
 { 
-    "equipmentId": "usareur-centag-anti-tank-fire-team-no-dragon", 
+    "equipmentId": "usareur-centag-anti-tank-fire-team", 
     "type": "infantry", 
-    "infantryName": "Anti-tank Fire Team (without Dragon)", 
+    "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20}] 
+    "weapons": [{"rof": "Low", "range": 30}] 
   },
 { 
     "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
