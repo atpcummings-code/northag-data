@@ -86,12 +86,7 @@
 		  {
           "qty": 3,
           "name": "Anti-tank Fire Teams in foxholes",
-          "equipmentId": "usareur-centag-anti-tank-fire-team"
-        },
-		  {
-          "qty": 3,
-          "name": "Dragon ATGM (3)",
-          "equipmentId": "usareur-centag-dragon"
+          "equipmentId": "usareur-centag-anti-tank-fire-team-dragon"
         }
       ],
       "specialRules": [
@@ -101,7 +96,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-armoured-cavalry-[patrol",
+      "id": "usareur-centag-fsu-armoured-cavalry-patrol",
       "name": "Armoured Cavalry Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -111,7 +106,7 @@
       "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "MG Fire Teams","equipmentId": "usareur-centag-mg-fire-team" },
-		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "usareur-centag-anti-tank-fire-team"},
+		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "usareur-centag-anti-tank-fire-team-dragon"},
          {"qty": 1, "name": "M113","equipmentId": "usareur-centag-m113"}
       ],
       "specialRules": [
@@ -121,10 +116,81 @@
       "options": []
     },
 
+{
+      "id": "usareur-centag-fsu-road-block",
+      "name": "Road Block",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "Rubble, trees, wrecks, tank traps, etc. that block a single road anywhere in your deployment zone or no-mans land. The road is impassable at the road-block unless the road-block is destoryed.",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-m3-cfv-section",
+      "name": "M3 CFV Section",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+	  "restricted": "yes",
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "M3 CFV","equipmentId": "usareur-centag-m3-bradley-cfv" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},{"name": "Mortar Spotter"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-m901-itv-section",
+      "name": "M901 ITV Section",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "M901 ITV","equipmentId": "usareur-centag-m901-itv" }
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-m151-jeep-tow-section",
+      "name": "M151 Jeep TOW Secion",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 36,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+          {
+          "qty": 2,
+          "name": "M151 A2 Jeeps with TOW (3)",
+          "equipmentId": "usareur-centag-m151-jeep-tow"
+        }
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ]
 
-
-
-
+    },
 
 
 
@@ -435,23 +501,7 @@
       
       "options": []
     },
-    {
-      "id": "usareur-centag-fsu-road-block",
-      "name": "Road Block",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "Rubble, trees, wrecks, tank traps, etc. that block a single road anywhere in your deployment zone or no-mans land. The road is impassable at the road-block unless the road-block is destoryed.",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
+    
     {
       "id": "usareur-centag-vu-chieftain-troop",
       "name": "Chieftain Troop",
@@ -1641,6 +1691,15 @@
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"] 
   },
+	 { 
+    "equipmentId": "usareur-centag-m151-jeep-tow", 
+    "type": "vehicle", 
+    "vehicleName": "M151 Jeep TOW (3)", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"], 
+    "weapons": [{"weapon": "TOW", "mount": "Hull","equipmentId": "usareur-centag-tow" }]
+  },
     { 
     "equipmentId": "usareur-centag-m825-mg", 
     "type": "vehicle", 
@@ -1846,6 +1905,13 @@
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
+  },
+{ 
+    "equipmentId": "usareur-centag-anti-tank-fire-team-dragon", 
+    "type": "infantry", 
+    "infantryName": "Anti-tank Fire Team", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+	"weapons": [{"rof": "Low", "range": 20},{"weapon": "Dragon ATGM (3)", "equipmentId": "usareur-centag-dragon" }]
   },
 { 
     "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
