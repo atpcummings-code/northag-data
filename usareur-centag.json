@@ -110,13 +110,12 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Teams","equipmentId": "usareur-centag-infantry-fire-team" },
-         {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
+        {"qty": 1, "name": "MG Fire Teams","equipmentId": "usareur-centag-mg-fire-team" },
+		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "usareur-centag-anti-tank-fire-team"},
+         {"qty": 1, "name": "M113","equipmentId": "usareur-centag-m113"}
       ],
       "specialRules": [
-        {"name": "Scout"},
-        {"name": "Artillery Spotter"},
-        {"name": "Behind Enemy Lines"}
+        {"name": "Scout"}
       ],
       
       "options": []
