@@ -87,6 +87,11 @@
           "qty": 3,
           "name": "Anti-tank Fire Teams in foxholes",
           "equipmentId": "usareur-centag-anti-tank-fire-team"
+        },
+		  {
+          "qty": 3,
+          "name": "Dragon ATGM (3)",
+          "equipmentId": "usareur-centag-dragon"
         }
       ],
       "specialRules": [
@@ -95,33 +100,15 @@
             
       "options": []
     },
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-    
-    
-    {
-      "id": "usareur-centag-fsu-sas-patrol",
-      "name": "SAS Patrol",
+{
+      "id": "usareur-centag-fsu-armoured-cavalry-[patrol",
+      "name": "Armoured Cavalry Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 1,
-      "points": 25,
-      "br": 1,
-      "morale": "E",
+      "maxQty": 3,
+      "points": 30,
+      "br": 3,
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Fire Teams","equipmentId": "usareur-centag-infantry-fire-team" },
          {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
@@ -134,6 +121,24 @@
       
       "options": []
     },
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    
+    
+    
     {
       "id": "usareur-centag-fsu-chieftain-tank-troop",
       "name": "Chieftain Tank Troop",
@@ -1841,7 +1846,7 @@
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 30},{"weapon": "Dragon ATGM", "equipmentId": "usareur-centag-dragon"}] 
+    "weapons": [{"rof": "Low", "range": 20}] 
   },
 { 
     "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
