@@ -86,7 +86,7 @@
 		  {
           "qty": 3,
           "name": "Anti-tank Fire Teams in foxholes",
-          "equipmentId": ["usareur-centag-anti-tank-fire-team","usareur-centag-dragon"]
+          "equipmentId": "usareur-centag-anti-tank-fire-team"
         }
       ],
       "specialRules": [
@@ -1841,7 +1841,7 @@
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 30}] 
+    "weapons": [{"rof": "Low", "range": 30},{"weapon": "Dragon ATGM", "equipmentId": "usareur-centag-dragon"}] 
   },
 { 
     "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
