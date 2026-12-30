@@ -1069,7 +1069,7 @@
       "morale": "",
       "notes": "A single air strike by an A-10 Thunderbolt II armed with eight medium bombs or four Hydra70 multiple rocket pods (players choice).",
 		"optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-thunderbolt-ii-air-strike-1", "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-thunderbolt-ii-air-strike-1", "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2","usareur-centag-afs-timed-thunderbolt-ii-air-strike-3"], "min": 0, "max": 1 }
       ],
       "unitComposition": [ ],
       "specialRules": [],
@@ -1092,43 +1092,81 @@
           "composition": [
               {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-2" }
           ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2",
+          "name": "8 Medium Bombs (Paveway)",
+          "points": 5,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-2a" }
+          ]
         }
 	  ]
     },
     {
-      "id": "usareur-centag-afs-timed-tornado-gr1-air-strike",
-      "name": "Timed Tornado GR1 Air Strike", 
+      "id": "usareur-centag-afs-timed-f4-phantom-air-strike",
+      "name": "Timed F-4 Phantom Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-
-      "points": 30,
+      "points": 45,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by a Tornado GR1 armed with four very large bombs or four cluster bombs",
+      "notes": "A single air strike by an F-4 Phantom1 armed with four very large bombs or nine large bombs or four cluster bombs.",
       "unitComposition": [],
       "specialRules": [],
       "optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-tornado-gr1-air-strike-1", "usareur-centag-afs-timed-tornado-gr1-air-strike-2"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-f4-phantom-air-strike-1", "usareur-centag-afs-timed-f4-phantom-air-strike-1a", "usareur-centag-afs-timed-f4-phantom-air-strike-2", "usareur-centag-afs-timed-f4-phantom-air-strike-2a", "usareur-centag-afs-timed-f4-phantom-air-strike-3"], "min": 0, "max": 1 }
       ],
       "options": [
         {
-          "id": "usareur-centag-afs-timed-tornado-gr1-air-strike-1",
-          "name": "Very Large Bombs",
+          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-1",
+          "name": "4 Very Large Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Tornado GR1","equipmentId": "usareur-centag-tornado-gr1-1" },{"qty": 4, "name": "Very Large Bombs"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" },{"qty": 4, "name": "Very Large Bombs"}
+          ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-1a",
+          "name": "4 Very Large Bombs (Paveway)",
+          "points": 0,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" },{"qty": 4, "name": "Very Large Bombs"}
+          ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-2",
+          "name": "9 Large Bombs",
+          "points": 0,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" },{"qty": 9, "name": "Large Bombs (Paveway)"}
+          ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-2a",
+          "name": "9 Large Bombs (Paveway)",
+          "points": 0,
+          "br": 0,
+          
+          "composition": [
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" },{"qty": 9, "name": "Large Bombs (Paveway)"}
           ]
         },
         {
-          "id": "usareur-centag-afs-timed-tornado-gr1-air-strike-2",
-          "name": "Cluster Bombs",
+          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-3",
+          "name": "4 Cluster Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "Tornado GR1","equipmentId": "usareur-centag-tornado-gr1-2"},{"qty": 4, "name": "Cluster Bombs"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-3"},{"qty": 4, "name": "Cluster Bombs"}
           ]
         }
       ]
@@ -1568,6 +1606,13 @@
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["8 Medium Bombs"] 
   },
+	 { 
+    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-2a", 
+    "type": "aircraft", 
+    "aircraftName": "A10 Thunderbolt II (Warthog)", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["8 Medium Bombs (Paveway)"] 
+  },
 { 
     "equipmentId": "usareur-centag-a-10-thunderbolt-ii-3", 
     "type": "aircraft", 
@@ -1582,8 +1627,22 @@
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Very Large Bombs"] 
   },
+	{ 
+    "equipmentId": "usareur-centag-f-4-phantom-1a", 
+    "type": "aircraft", 
+    "aircraftName": "F-4 Phantom", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["4 Very Large Bombs"] 
+  },
   { 
     "equipmentId": "usareur-centag-f-4-phantom-2", 
+    "type": "aircraft", 
+    "aircraftName": "F-4 Phantom", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["9 Large Bombs"] 
+  },
+	  { 
+    "equipmentId": "usareur-centag-f-4-phantom-2a", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
