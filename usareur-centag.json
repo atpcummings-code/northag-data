@@ -796,35 +796,12 @@
       "br": 0,
       "morale": "P",
       "unitComposition": [
+		  {"qty": 1, "name": "M113 Ambulance", "equipmentId": "usareur-centag-m113-ambulance"}
        ],
       "specialRules": [
         {"name": "Ambulance"}
-      ],
-      "optionGroupLimits": [
-
-{"groupName": "Choose vehicle", "options": ["usareur-centag-mc-ambulance-1", "usareur-centag-mc-ambulance-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "usareur-centag-mc-ambulance-1",
-          "name": "M113 Ambulance",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "M113 Ambulance", "equipmentId": "usareur-centag-m113-ambulance"}  
-            ]
-          },
-       {
-          "id": "usareur-centag-mc-ambulance-2",
-          "name": "M718 Jeep Ambulance",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "M718 Jeep Ambulance", "equipmentId": "usareur-centag-m718-jeep-ambulance"}
-          ]
-            }
-          ]
+      ]    
+         
 },
 
 
