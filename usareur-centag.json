@@ -1124,7 +1124,6 @@
           "name": "4 Very Large Bombs",
           "points": 0,
           "br": 0,
-          
           "composition": [
               {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" },{"qty": 4, "name": "Very Large Bombs"}
           ]
@@ -1132,9 +1131,8 @@
 		  {
           "id": "usareur-centag-afs-timed-f4-phantom-air-strike-1a",
           "name": "4 Very Large Bombs (Paveway)",
-          "points": 0,
+          "points": 5,
           "br": 0,
-          
           "composition": [
               {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" },{"qty": 4, "name": "Very Large Bombs"}
           ]
@@ -1152,7 +1150,7 @@
 		  {
           "id": "usareur-centag-afs-timed-f4-phantom-air-strike-2a",
           "name": "9 Large Bombs (Paveway)",
-          "points": 0,
+          "points": 5,
           "br": 0,
           
           "composition": [
