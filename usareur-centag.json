@@ -769,12 +769,22 @@
        ],
       "specialRules": [
         {"name": "Resupply"}
-      ]
+      ],
+	"optionGroupLimits": [
+	{ "groupName": "Replace Truck with M548 Cargo Carrier","options": ["usareur-centag-mc-supply-truck-1"], "min": 0, "max": 1 }
+	],
+	"options": [
+		{
+          "id": "usareur-centag-mc-ground-surveillance-radar-team-1",
+          "name": "M548 Cargo Carrier",
+          "points": 4,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "M548 Cargo Carrier","mode": "modify", "replaces": "Truck", "equipmentId": "usareur-centag-m548-cargo-carrier" }
+          ]
+            }
+	]
 },
-
-
-
-	  usareur-centag-m458-cargo-carrier
 {
       "id": "usareur-centag-mc-ambulance",
       "name": "Ambulance",
@@ -798,20 +808,20 @@
       "options": [
     {
           "id": "usareur-centag-mc-ambulance-1",
-          "name": "FV104 Samaritan",
+          "name": "M113 Anmbulance",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV104 Samaritan", "equipmentId": "usareur-centag-fv104-samaritan"}  
+              {"qty": 1, "name": "M113 Anmbulance", "equipmentId": "usareur-centag-m113-ambulance"}  
             ]
           },
        {
           "id": "usareur-centag-mc-ambulance-2",
-          "name": "FV432 Ambulance",
+          "name": "M718 Jeep Ambulance",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "FV432 Ambulance", "equipmentId": "usareur-centag-fv432-ambulance"}
+              {"qty": 1, "name": "M718 Jeep Ambulance", "equipmentId": "usareur-centag-m718-jeep-ambulance"}
           ]
             }
           ]
@@ -1418,6 +1428,14 @@
     "weapons": [{"weapon": "iTOW (6)", "mount": "Turret", "equipmentId": "usareur-centag-itow"}],
     "specialRules": ["Ambush","ATGM"] 
   },
+	{ 
+    "equipmentId": "usareur-centag-supply-truck", 
+    "type": "vehicle", 
+    "vehicleName": "Supply Truck", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  },
 { 
     "equipmentId": "usareur-centag-m548-cargo-carrier", 
     "type": "vehicle", 
@@ -1629,6 +1647,14 @@
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"] 
+  },
+	{ 
+    "equipmentId": "usareur-centag-m718-jeep-ambulance", 
+    "type": "vehicle", 
+    "vehicleName": "M718 Jeep Ambulance", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Ambulance"] 
   },
 	 { 
     "equipmentId": "usareur-centag-m151-jeep-tow", 
