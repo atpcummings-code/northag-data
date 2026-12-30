@@ -191,9 +191,223 @@
       ]
 
     },
-
-
-
+{
+      "id": "usareur-centag-fsu-armoured-cavalry-tank-platoon",
+      "name": "Armoured Cavalry Tank Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 150,
+      "br": 12,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4, "name": "M60A1 Rise Tanks","equipmentId": "usareur-centag-m60a1-rise-patton" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+      
+      "options": [
+		  {
+          "id": "usareur-centag-fsu-armoured-cavalry-tank-platoon-1",
+          "name": "Upgrade all M60A1 RISE to M60A3s",
+          "points": 20,
+          "br": 0,
+         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton"}],"compositionMode": "replace" }
+	  ]
+    },
+{
+      "id": "usareur-centag-fsu-artillery-observation-officer",
+      "name": "Artillery Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Artillery Spotter"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-anti-tank-ditch",
+      "name": "Anti-tank Ditch",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "Up to 10\" of ditch. The anti-tank ditch is impassable to all vehicles.",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-bridge-demolition",
+      "name": "Bridge Demolition",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 teh demolition charge fails to go off.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 30,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team with a TOW ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "usareur-centag-tow"}
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-sniper-hideout",
+      "name": "Sniper-Hideout",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "usareur-centag-infantry-sniper-team"}
+      ],
+      "specialRules": [
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+         {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 27,
+      "br": 2,
+	  "morale": "P",
+      "notes": "" ,
+      "unitComposition": [
+         {"qty": 1, "name": "M48 Chaparral","equipmentId": "usareur-centag-m48-chaparral" },
+        {"qty": 1, "name": "M163 VAD","equipmentId": "usareur-centag-m163-vads" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "usareur-centag-fsu-marked-minefield",
+      "name": "Marked Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+    {
+      "id": "usareur-centag-fsu-hidden-minefield",
+      "name": "Hidden Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 25,
+      "br": 0,
+      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+     {
+      "id": "usareur-centag-fsu-hidden-claymore-anti-personnel-minefield",
+      "name": "Hidden Claymore Anti-personnel Minefield",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "notes": "A single, unmarked anti-personnel minefield . Note down on a sketch map where the centre of the claymore minefiled is.",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
+	  {
+      "id": "usareur-centag-fsu-fortified-building",
+      "name": "Fortified Building",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 4,
+      "points": 20,
+      "br": 0,
+      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+	 {
+      "id": "usareur-centag-fsu-mortar-observation-officer",
+      "name": "Mortar Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": []
+    }, 
 
 
 
@@ -232,20 +446,7 @@
          "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour) in tank scrapes","equipmentId": "usareur-centag-mk9-chiftain-stillbrew"}],"compositionMode": "replace" }
       ]
     },
-    {
-      "id": "usareur-centag-fsu-fortified-building",
-      "name": "Fortified Building",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 4,
-      "points": 20,
-      "br": 0,
-      "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
+    
     {
       "id": "usareur-centag-fsu-recce-tank-patrol",
       "name": "Recce Tank Patrol",
@@ -323,148 +524,12 @@
       
       "options": []
     },
-    {
-      "id": "usareur-centag-fsu-forward-observation-officer",
-      "name": "Forward Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 12,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Artillery Spotter"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-sniper-hideout",
-      "name": "Sniper-Hideout",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 1,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "usareur-centag-infantry-sniper-team"}
-      ],
-      "specialRules": [
-        {"name": "Sniper"},
-         {"name": "Behind Enemy Lines"},
-         {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-atgm-dug-out",
-      "name": "ATGM Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 28,
-      "br": 1,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team with a MILAN ATGM deployed in a dug-out. The cover is lost of the unit moves.","equipmentId": "usareur-centag-milan"}
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-marked-minefield",
-      "name": "Marked Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "notes": "A single, marked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-hidden-minefield",
-      "name": "Hidden Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 25,
-      "br": 0,
-      "notes": "A single, unmarked mixed minefield (anti-tank and anti-personel mines).",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-     {
-      "id": "usareur-centag-fsu-hidden-claymore-anti-personnel-minefield",
-      "name": "Hidden Claymore Anti-personnel Minefield",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "notes": "A single, unmarked anti-personnel minefield . Note down on a sketch map where the centre of the claymore minefiled is.",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-anti-tank-ditch",
-      "name": "Anti-tank Ditch",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 15,
-      "br": 0,
-      "notes": "Up to 10\" of ditch. The anti-tank ditch is impassable to all vehicles.",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-     {
-      "id": "usareur-centag-fsu-air-defence-team",
-      "name": "Air Defence Team",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 10,
-      "br": 0,
-      "notes": "" ,
-      "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a Blowpipe MANPAD in foxholes.","equipmentId": "usareur-centag-blowpipe" }
-        
-      ],
-      "specialRules": [
-        {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    },
+    
+    
+    
+    
+    
+     
     {
       "id": "usareur-centag-fsu-sgpmg-dug-out",
       "name": "sGPMG Dug-Out",
@@ -486,21 +551,7 @@
       
       "options": []
     },
-    {
-      "id": "usareur-centag-fsu-bridge-demolition",
-      "name": "Bridge Demolition",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 teh demolition charge fails to go off.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
+    
     
     {
       "id": "usareur-centag-vu-chieftain-troop",
