@@ -214,7 +214,7 @@
           "points": 20,
           "br": 0,
          "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
-		 "specialRules": [{"name": "Dug-in"},{"name": "Advanced Sights"}]
+		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
 },
