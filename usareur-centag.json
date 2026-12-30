@@ -158,7 +158,7 @@
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 48,
+      "points": 56,
       "br": 4,
       "morale": "P",
       "unitComposition": [
@@ -801,22 +801,8 @@
       "specialRules": [
         {"name": "Ambulance"}
       ]    
-         
 },
-
-
-
-
-	  
-    
-    
-    
-    
-    
-  
-
-
-    {
+{
       "id": "usareur-centag-mc-military-police-team",
       "name": "Military Police Team",
       "category": "Main Column",
@@ -827,7 +813,7 @@
       "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
+        {"qty": 1, "name": "M151 Jeep","equipmentId": "usareur-centag-m151-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -836,18 +822,18 @@
       
       "options": []
     },
-    {
+{
       "id": "usareur-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 18,
+      "points": 13,
       "br": 2,
       "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "Land Rover","equipmentId": "usareur-centag-land-rover"}
+        {"qty": 1, "name": "M151 Jeep","equipmentId": "usareur-centag-m151-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -856,110 +842,109 @@
       
       "optionGroupLimits": [
 
-{ "options": ["usareur-centag-mc-forward-observation-officer-1", "usareur-centag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
+{ "options": ["usareur-centag-mc-forward-observation-officer-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
           "id": "usareur-centag-mc-forward-observation-officer-1",
-          "name": "Replace Land Rover with FV432",
-          "points": 4,
+          "name": "Replace M151 Jeep with M113",
+          "points": 6,
           "br": 1,
           
           "composition": [
-              {"qty": 1, "name": "FV432", "mode": "modify", "replaces": "Land Rover","equipmentId": "usareur-centag-fv432" }  
+              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M151 Jeep","equipmentId": "usareur-centag-m113" }  
             ]
-          },
-       {
-          "id": "usareur-centag-mc-forward-observation-officer-2",
-          "name": "Replace Infantry Command Team and Land Rover with Ferret Armoured Car",
-
-          "points": 0,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "Ferret Armoured Car","equipmentId": "usareur-centag-fv701-ferret" }
-          ]
-            }
+		}
           ]
         },
 {
-      "id": "usareur-centag-mc-guided-weapons-carrier-section",
-      "name": "Guided Weapons Carrier Section", 
+      "id": "usareur-centag-mc-m901-itv-section",
+      "name": "M901 ITV Section",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 56,
+      "points": 52,
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "FV438 Swingfires","equipmentId": "usareur-centag-fv438-swingfire" }
+        {"qty": 2, "name": "M901 ITV","equipmentId": "usareur-centag-m901-itv" }
       ],
-      "specialRules": [{"name": "Ambush"}],
+      "specialRules": [
+        {"name": "Ambush"}
+      ],
       
       "options": []
     },
-    {
-      "id": "usareur-centag-mc-surface-to-air-missile-launcher",
-      "name": "Surface to Air Missile Launcher", 
-      "category": "Main Column",
+{
+      "id": "usareur-centag-mc-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 14,
-      "br": 1,
-      "morale": "P",
+      "points": 27,
+      "br": 2,
+	  "morale": "P",
+      "notes": "" ,
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team","equipmentId": "usareur-centag-infantry-Weapons-team" },
-        {"qty": 1, "name": "Towed Rapier SAM","equipmentId": "usareur-centag-rapier" },
-        {"qty": 1, "name": "Land Rover (1 tonne)","equipmentId": "usareur-centag-land-rover-1-tonne"}
+         {"qty": 1, "name": "M48 Chaparral","equipmentId": "usareur-centag-m48-chaparral" },
+        {"qty": 1, "name": "M163 VAD","equipmentId": "usareur-centag-m163-vads" }
       ],
-      "specialRules": [{"name": "AA"}],
+      "specialRules": [
+        {"name": "AA"}
+      ],
       
-      "options": [
-        {
-          "id": "usareur-centag-mc-surface-to-air-missile-launcher-1",
-          "name": "Replace Infantry Weapon Team, Towed Rapier SAM and Land Rover (1 tonne) with Tracked Rapier",
-          "points": 2,
-          "restricted": "yes",
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "Tracked Rapier"}
-          ]
-        }
-      ]
+      "options": []
     },
-    {
-      "id": "usareur-centag-mc-mine-clearance-vehicle",
-      "name": "Mine Clearance Vehicle", 
+	 {
+      "id": "usareur-centag-mc-combat-engineering-vehicle",
+      "name": "M728 CEV",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 12,
-      "br": 1,
+      "points": 18,
+      "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "FV180 CET","equipmentId": "usareur-centag-fv180-cet" },
-        {"qty": 1, "name": "Giant Viper"}
+        {"qty": 1, "name": "M728 CEV","equipmentId": "usareur-centag-m728-cev" }
       ],
       "specialRules": [
         {"name": "Engineer"}
       ],
       
       "options": []
-    },
-{
-      "id": "usareur-centag-mc-81mm-mortar-battery",
-      "name": "81mm Mortar Battery", 
+    }, 
+   {
+      "id": "usareur-centag-mc-107mm-mortar-battery",
+      "name": "107mm Mortar Battery", 
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 48,
+      "points": 44,
       "br": 0,
       "morale": "",
       "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
       "unitComposition": [
-        {"qty": 6, "name": "81mm Mortar","equipmentId": "usareur-centag-81mm-mortar" }
+        {"qty": 4, "name": "107mm Mortar","equipmentId": "usareur-centag-107mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    }, 
+    {
+      "id": "usareur-centag-mc-155mm-artillery-battery",
+      "name": "155mm Artillery Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 88,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Artillery Spotter rule to use.",
+      "unitComposition": [
+        {"qty": 6, "name": "155mm guns","equipmentId": "usareur-centag-155mm" }
       ],
       "specialRules": [
         {"name": "Off-table"}
@@ -967,25 +952,17 @@
       
       "options": []
     },
-{
-      "id": "usareur-centag-mc-105mm-abbot-battery",
-      "name": "105mm Abbot Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 64,
-      "br": 0,
-      "morale": "",
-      "notes": "Requires a unit with the Artillery Spotter rule to use.",
-      "unitComposition": [
-        {"qty": 4, "name": "105mm Abbot","equipmentId": "usareur-centag-105mm" }
-      ],
-      "specialRules": [
-        {"name": "Off-table"}
-      ],
-      
-      "options": []
-    },  
+    
+    
+    
+  
+
+
+    
+    
+
+
+  
     {
       "id": "usareur-centag-afs-timed-harrier-gr3-air-strike",
       "name": "Timed Harrier GR3 Air Strike", 
