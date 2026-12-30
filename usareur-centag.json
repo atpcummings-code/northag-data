@@ -514,8 +514,100 @@
             }
           ]
     },
+{
+      "id": "usareur-centag-mc-m60-tank-platoon",
+      "name": "M60 Tank Platoon",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 150,
+      "br": 15,
+      "morale": "P",
+      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "usareur-centag-m60a1-rise-patton"}],
+      "specialRules": [],
+      
+       "options": [
+		  {
+          "id": "usareur-centag-mc-m60-tank-platoon-1",
+          "name": "Upgrade all M60A1 RISE to M60A3s",
+          "points": 25,
+          "br": 0,
+         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
+		 "addSpecialRules": ["Advanced Sights"]
+    }
+	  ]
+    },
+{
+      "id": "usareur-centag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 23,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
+        {"qty": 1, "name": "m113","equipmentId": "usareur-centag-m113" }
+      ],
+      "specialRules": [{"name": "Senior Officer"}],
+     "options": [
+        { "id": "usareur-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "usareur-centag-m60a3-patton"}] }
+      ],
+"optionGroupLimits": [
+{ "groupName": "Replace Infantry Command Team and M113 with M60A3 Patton","options": ["usareur-centag-mc-battlegroup-commander-1"], "min": 0, "max": 1 }
 
+]
+    },
+	  {
+      "id": "usareur-centag-mc-mechanised-infantry-platoon",
+      "name": "Mechanised Infantry Platoon",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 113,
+      "br": 11,
+      "morale": "P",      
+      "unitComposition": [
+        {"qty": 4, "name": "MG Fire Team","equipmentId": "usareur-centag-mg-fire-team" },
+		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "usareur-centag-anti-tank-fire-team-dragon" },
+         {"qty": 4, "name": "M113","equipmentId": "usareur-centag-m113" }
+      ],
+      "specialRules": [],
+	"optionGroupLimits": [
+{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["usareur-centag-mc-mechanised-infantry-platoon-1", "usareur-centag-mc-mechanised-infantry-platoon-2", "usareur-centag-mc-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
 
+],
+	"options": [
+        {
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-1",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team" }  
+            ]
+          },
+       {
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-2",
+          "name": "Redeye MANPAD Team",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "usareur-centag-redeye"}
+          ]
+            },
+		{
+          "id": "usareur-centag-mc-mechanised-infantry-platoon-3",
+          "name": "Stinger MANPAD Team",
+          "points": 10,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
+          ]
+            }
+          ]
+    },
 
 
 
@@ -527,29 +619,7 @@
 	  
     
     
-    {
-      "id": "usareur-centag-mc-battlegroup-commander",
-      "name": "Battlegroup Commander",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 22,
-      "br": 4,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "FV432","equipmentId": "usareur-centag-fv432" }
-      ],
-      "specialRules": [{"name": "Senior Officer"}],
-     "options": [
-        { "id": "usareur-centag-mc-battlegroup-commander-1", "name": "Ferret Armoured Car", "points": 0, "br": 0, "composition": [{"qty": 1, "name": "Ferret Armoured Car", "equipmentId": "usareur-centag-fv701-ferret"}] }, 
-        { "id": "usareur-centag-mc-battlegroup-commander-2", "name": "Mk9 Chieftain (Stillbrew)", "points": 33, "br": 1, "composition": [{"qty": 1, "name": "Mk9 Chieftain (Stillbrew)","equipmentId": "usareur-centag-mk9-chiftain-stillbrew" }] }
-      ],
-"optionGroupLimits": [
-{ "groupName": "Replace Infantry Command Team and FV432 with:","options": ["usareur-centag-mc-battlegroup-commander-1", "usareur-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 }
-
-]
-    },
+    
     {
       "id": "usareur-centag-mc-mechanised-infantry-platoon",
       "name": "Mechanised Infantry Platoon",
