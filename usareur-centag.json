@@ -952,71 +952,148 @@
       
       "options": []
     },
-    
-    
-    
-  
-
-
-    
-    
-
-
-  
     {
-      "id": "usareur-centag-afs-timed-harrier-gr3-air-strike",
-      "name": "Timed Harrier GR3 Air Strike", 
+      "id": "usareur-centag-afs-counter-battery-fire-mission",
+      "name": "Counter Battery Fire Mission (3+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
-
-      "points": 20,
+      "points": 5,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by a Harrier GR3 armed with four large bombs or four Marra 68mm multiple rocket pods",
-      "unitComposition": [ ],
+      "notes": "",
+      "unitComposition": [],
       "specialRules": [],
-      "optionGroupLimits": [
-        { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-harrier-gr3-air-strike-1", "usareur-centag-afs-timed-harrier-gr3-air-strike-2"], "min": 0, "max": 1 }
-      ],
-      "options": [
-        {
-          "id": "usareur-centag-afs-timed-harrier-gr3-air-strike-1",
-          "name": "Large Bombs",
-          "points": 0,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "Harrier GR3","equipmentId": "usareur-centag-harrier-gr3-1"},{"qty": 4, "name": "Large Bombs"}
-          ]
-        },
-        {
-          "id": "usareur-centag-afs-timed-harrier-gr3-air-strike-2",
-          "name": "68mm Multiple Rocket Pods",
-          "points": 0,
-          "br": 0,
-          
-          "composition": [
-              {"qty": 1, "name": "Harrier GR3","equipmentId": "usareur-centag-harrier-gr3-2"},{"qty": 4, "name": "68mm Multiple Rocket Pods"}
-          ]
-        }
-      ]
+      "options": []
     },
-    {
-      "id": "usareur-centag-afs-timed-jaguar-gr1-air-strike",
-      "name": "Timed Jaguar GR1 Air Strike", 
+	  {
+      "id": "usareur-centag-afs-timed-155mm-artillery-strike",
+      "equipmentId": "usareur-centag-155mm", 
+      "name": "Timed 155mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-
-      "points": 40,
+      "maxQty": 4,
+      "points": 24,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by a Jaguar GR1 armed with eight large bombs",
-      "unitComposition": [
-        {"qty": 1, "name": "Jaguar GR1","equipmentId": "usareur-centag-jaguar-gr1" },{"qty": 4, "name": "Large Bombs"}
-      ],
+      "notes": "A single strike by a battery of 6 155mm M109A2 self-propelled guns.",
+      "unitComposition": [],
       "specialRules": [],
       
       "options": []
+    },
+    {
+      "id": "usareur-centag-afs-timed-155mm-copperhead-artillery-strike",
+      "equipmentId": "usareur-centag-155mm-copperhead", 
+      "name": "Timed 155mm Copperhead Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 6,
+      "points": 5,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by 1 155mm M109A2 self-propelled gun firing M712 Copperhead ammunition.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "usareur-centag-afs-timed-155mm-fascam-artillery-strike",
+      "equipmentId": "usareur-centag-155mm-fascam", 
+      "name": "Timed 155mm FASCAM Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 15,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by 1 155mm M109A2 self-propelled gun firing FASCAM ammunition.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+    {
+      "id": "usareur-centag-afs-timed-203mm-artillery-strike",
+      "equipmentId": "usareur-centag-203mm", 
+      "name": "Timed 203mm Artillery Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 40,
+		"restricted": "yes",
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 203mm M110 self-propelled gun.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+	  {
+      "id": "usareur-centag-afs-timed-dpicm-rocket-strike",
+      "equipmentId": "usareur-centag-dpicm", 
+      "name": "Timed DPICM Rocket Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 60,
+		"restricted": "yes",
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 4 M270s firing DPICM armed rockets.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+ {
+      "id": "usareur-centag-afs-timed-thunderbolt-ii-avenger-strafing-run",
+      "name": "Timed Thunderbolt II Avenger Strafing Run", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strafing run (See A-10 special rules) with 30mm Gatling canon.",
+      "unitComposition": [
+		  {"qty": 1, "name": "Thunderbolt II","equipmentId": " usareur-centag-a-10-thunderbolt-ii-gatling"}],
+      "specialRules": [],
+      "options": []
+    },
+    {
+      "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike",
+      "name": "Timed Thunderbolt II Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 00,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by an A-10 Thunderbolt II armed with eight medium bombs or four Hydra70 multiple rocket pods (players choice).",
+		"optionGroupLimits": [
+         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-thunderbolt-ii-air-strike-1", "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2"], "min": 0, "max": 1 }
+      ],
+      "unitComposition": [ ],
+      "specialRules": [],
+      
+      "options": [
+		  {
+          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-1",
+          "name": "4 Hydra70 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-1" }
+          ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2",
+          "name": 8 Medium Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-2" }
+          ]
+        }
+	  ]
     },
     {
       "id": "usareur-centag-afs-timed-tornado-gr1-air-strike",
@@ -1117,53 +1194,7 @@
       
       "options": []
     },
-{
-      "id": "usareur-centag-afs-counter-battery-fire-mission",
-      "name": "Counter Battery Fire Mission (4+)", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
 
-      "points": 5,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-{
-      "id": "usareur-centag-afs-timed-105mm-artillery-strike",
-  "equipmentId": "usareur-centag-105mm",
-      "name": "Timed 105mm Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 4,
-      "points": 12,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 4 105mm Abbot self-propelled guns.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-afs-timed-155mm-artillery-strike",
-      "equipmentId": "usareur-centag-155mm", 
-      "name": "Timed 155mm Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 18,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 4 155mm M109A2 self-propelled guns.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
     {
       "id": "usareur-centag-afs-timed-175mm-artillery-strike",
       "equipmentId": "usareur-centag-175mm", 
@@ -1516,26 +1547,33 @@
     "weapons": [{"weapon": "MG)", "mount": "Door", "rof": "Medium", "range": 30}], 
     "specialRules": ["Capacity 8","Helicopter"] 
   },
+	{ 
+    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-gatling", 
+    "type": "aircraft", 
+    "aircraftName": "A10 Thunderbolt II (Warthog)", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
+    "weapons": ["30mm Avenger Cannon"] 
+  },
 { 
     "equipmentId": "usareur-centag-a-10-thunderbolt-ii-1", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["30mm Avenger Cannon","4 Hydra70 Multiple Rocket Pods"] 
+    "weapons": ["4 Hydra70 Multiple Rocket Pods"] 
   },
   { 
     "equipmentId": "usareur-centag-a-10-thunderbolt-ii-2", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["30mm Avenger Cannon","8 Medium Bombs"] 
+    "weapons": ["8 Medium Bombs"] 
   },
 { 
     "equipmentId": "usareur-centag-a-10-thunderbolt-ii-3", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["30mm Avenger Cannon","4 Maverick guided Missiles (Off Table)"] 
+    "weapons": ["4 Maverick guided Missiles (Off Table)"] 
   },
 { 
     "equipmentId": "usareur-centag-f-4-phantom-1", 
@@ -1803,7 +1841,7 @@
     "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
   },
    { 
-    "equipmentId": "usareur-centag-DPICM", 
+    "equipmentId": "usareur-centag-dpicm", 
     "type": "weapon", 
     "weaponName": "DPICM", 
     "ammo": [{"HE": "Heavy, 2,2,2,2,2"}],
