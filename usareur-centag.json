@@ -1105,14 +1105,14 @@
 	  ]
     },
     {
-      "id": "usareur-centag-afs-timed-f4-phantom-air-strike",
+	"id": "usareur-centag-afs-timed-f4-phantom-air-strike",
       "name": "Timed F-4 Phantom Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "points": 45,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by an F-4 Phantom1 armed with four very large bombs or nine large bombs or four cluster bombs.",
+      "notes": "A single air strike by an F-4 Phantom armed with four very large bombs or nine large bombs or four cluster bombs.",
       "unitComposition": [],
       "specialRules": [],
       "optionGroupLimits": [
@@ -1125,7 +1125,7 @@
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" },{"qty": 4, "name": "Very Large Bombs"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" }
           ]
         },
 		  {
@@ -1134,7 +1134,7 @@
           "points": 5,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" },{"qty": 4, "name": "Very Large Bombs"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" }
           ]
         },
 		  {
@@ -1144,7 +1144,7 @@
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" },{"qty": 9, "name": "Large Bombs (Paveway)"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" }
           ]
         },
 		  {
@@ -1154,7 +1154,7 @@
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" },{"qty": 9, "name": "Large Bombs (Paveway)"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" }
           ]
         },
         {
@@ -1164,11 +1164,82 @@
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-3"},{"qty": 4, "name": "Cluster Bombs"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-3"}
           ]
         }
       ]
     },
+	  {
+      "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike",
+      "name": "Timed F-15 Fighting Falcon Air Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "points": 30,
+      "br": 0,
+      "morale": "",
+      "notes": "A single air strike by an F-16 Fihghting Flacon armed with four large bombs or four cluster bombs or four Hydra70 multiple rocket pods (players choice).",
+      "unitComposition": [],
+      "specialRules": [],
+      "optionGroupLimits": [
+         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1a", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-2", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-3"], "min": 0, "max": 1 }
+      ],
+      "options": [
+        {
+          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1",
+          "name": "4 Large Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-1" }
+          ]
+        },
+		  {
+          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1a",
+          "name": "4 Large Bombs (Paveway)",
+          "points": 5,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-16-fighting-falcon-1a" }
+          ]
+        },
+		   {
+          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-2",
+          "name": "4 Cluster Bombs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-2" }
+          ]
+        },
+		   {
+          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-3",
+          "name": "4 Hydra70 Rocket Pods",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-3" }
+          ]
+        }
+      ]
+    },
+{
+      "id": "usareur-centag-afs-timed-maverick-air-to-surface-guided-missile-strike",
+      "equipmentId": "usareur-centag-maverick", 
+      "name": "Timed Maverick Air-to-Surface Guided Missile Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 20,
+      "br": 0,
+      "morale": "",
+      "notes": "See Maverick Missiles Special Rules",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+
+
+	  
     {
       "id": "usareur-centag-afs-combat-air-patrol",
       "name": "Combat Air Patrol", 
@@ -1178,10 +1249,9 @@
       "points": 30,
       "br": 0,
       "morale": "",
-      "notes": "",
+      "notes": "F15 or F16 on CAP",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
     {
@@ -1193,15 +1263,14 @@
       "points": 30,
       "br": 0,
       "morale": "",
-      "notes": "",
+      "notes": "By F4 or F111 Aardvark",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
     {
-      "id": "usareur-centag-afs-counter-battery-air-strike-3+",
-      "name": "Counter Battery Air Strike (3+)", 
+      "id": "usareur-centag-afs-counter-battery-air-strike-2+",
+      "name": "Counter Battery Air Strike (2+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
@@ -1211,74 +1280,52 @@
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
     {
       "id": "usareur-centag-afs-off-table-sam-cover",
-      "equipmentId": "usareur-centag-rapier", 
       "name": "Off-table SAM Cover", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 3,
+      "maxQty": 2,
       "points": 15,
       "br": 0,
       "morale": "",
-      "notes": "A Rapier Battery deployed well behind the front lines of the battle area",
-      "unitComposition": [],
+      "notes": "1 Hawk AA missile battery deployed well behind the front lines of the battle area",
+      "unitComposition": [
+		  {"qty": 1, "name": "Hawk Missile Battery","equipmentId": "usareur-centag-i-hawk"}
+	  ],
       "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
-      
-      "options": []
+      "optionGroupLimits": [
+	{ "groupName": "Upgrade to Patriot AA Battery","options": ["usareur-centag-afs-off-table-sam-cover-1"], "min": 0, "max": 1 }
+	],
+      "options": [
+        {
+          "id": "usareur-centag-afs-off-table-sam-cover-1",
+          "name": "Patriot AA Battery",
+          "points": 5,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "Patriot AA Battery", "mode": "modify", "replaces": "Hawk Missile Battery","equipmentId": "usareur-centag-patriot" }  
+            ]
+		}
+          ]
     },
-
-    {
-      "id": "usareur-centag-afs-timed-175mm-artillery-strike",
-      "equipmentId": "usareur-centag-175mm", 
-      "name": "Timed 175mm Artillery Strike", 
+{
+      "id": "usareur-centag-afs-wild-weasel-counter-sam-air-strike",
+      "name": "Wild Weasel Counter SAM Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 24,
+      "points": 10,
       "br": 0,
       "morale": "",
-      "notes": "A single strike by a battery of 4 175mm M107 self-propelled guns.",
+      "notes": "Using anti-radiation missiles US aircraft have baited and targetted enemy SAM launchers. If the enemy has any Off-Table SAM COver, then the first time it fires, the US player may counter it. On a 3+ the SAM is knocked out and any off Table SAM Cover is lost for the rest of the game.",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
-    {
-      "id": "usareur-centag-afs-timed-203mm-artillery-strike",
-      "equipmentId": "usareur-centag-203mm",
-      "name": "Timed 203mm Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 30,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 4 203mm M110 self-propelled guns.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-afs-timed-dpicm-artillery-strike",
-      "name": "Timed DPICM Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 44,
-      "restricted": "yes",
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 4 105mm M109A2 self-propelled guns firing DPICM ammunitions.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
+   
      {
       "id": "usareur-centag-afs-cleared-for-chemical-attack",
       "name": "Cleared for Chemical Attack", 
@@ -1286,13 +1333,11 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 10,
-      
       "br": 0,
       "morale": "",
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
     {
@@ -1302,13 +1347,11 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 15,
-      
       "br": 0,
       "morale": "",
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
     {
@@ -1318,13 +1361,11 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 20,
-      
       "br": 0,
       "morale": "",
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
      {
@@ -1334,13 +1375,25 @@
       "minQty": 0,
       "maxQty": 1,
       "points": 25,
-      
       "br": 0,
       "morale": "",
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
+      "options": []
+    },
+	   {
+      "id": "usareur-centag-afs-reluctant-allies",
+      "name": "Reluctant Allies", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
       "options": []
     },
 {
@@ -1364,15 +1417,12 @@
       "name": "Additional Reinforcement Request", 
       "category": "(Optional) Reinforcement Requests",
       "minQty": 0,
-
       "points": 30,
-      
       "br": 0,
       "morale": "",
       "notes": "",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     }  
   ],
@@ -1659,6 +1709,13 @@
     "aircraftName": "F-16 Fighting Falcon", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Large Bombs"] 
+  },
+	{ 
+    "equipmentId": "usareur-centag-f-16-fighting-falcon-1a", 
+    "type": "aircraft", 
+    "aircraftName": "F-16 Fighting Falcon", 
+    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "weapons": ["4 Large Bombs (Paveway)"] 
   },
   { 
     "equipmentId": "usareur-centag-f-16-fighting-falcon-2", 
