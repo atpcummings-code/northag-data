@@ -1845,7 +1845,7 @@
     "type": "infantry", 
     "infantryName": "Mechanised Infantry Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30}] 
+    "weapons": [{"rof": "Medium", "range": 30}, {"weapon": "Dragon ATGM (2)", "equipmentId": "usareur-centag-dragon" },{"weapon": "M72A2 LAW (1)", "equipmentId": "usareur-centag-m72-law" }]  
   },
   { 
     "equipmentId": "usareur-centag-infantry-command-team", 
