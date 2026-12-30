@@ -215,8 +215,8 @@
           "br": 0,
          "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
 		 "specialRules": [{"name": "Dug-in"},{"name": "Advanced Sights"}]
-
-    },
+    }
+	  ],
 {
       "id": "usareur-centag-fsu-artillery-observation-officer",
       "name": "Artillery Observation Officer",
@@ -1881,6 +1881,11 @@
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "High", "range": 30}] 
   }
- 
-] 
-}]}
+    
+
+
+
+
+    
+  ]
+}
