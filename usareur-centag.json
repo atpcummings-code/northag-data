@@ -213,10 +213,9 @@
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 20,
           "br": 0,
-         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton"}],"compositionMode": "replace" },
+         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
 		 "specialRules": [{"name": "Dug-in"},{"name": "Advanced Sights"}]
-      ],
-	  ]
+
     },
 {
       "id": "usareur-centag-fsu-artillery-observation-officer",
