@@ -465,7 +465,55 @@
       
        "options": []
     },
+{
+      "id": "usareur-centag-vu-mechanised-infantry-platoon",
+      "name": "Mechanised Infantry Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 113,
+      "br": 11,
+      "morale": "P",      
+      "unitComposition": [
+        {"qty": 4, "name": "MG Fire Team","equipmentId": "usareur-centag-mg-fire-team" },
+		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "usareur-centag-anti-tank-fire-team-dragon" },
+         {"qty": 4, "name": "M113","equipmentId": "usareur-centag-m113" }
+      ],
+      "specialRules": [],
+	"optionGroupLimits": [
+{ "groupName": "May add 1 of teh fgollowing Infantry Weapons Teams","options": ["usareur-centag-vu-mechanised-infantry-platoon-1", "usareur-centag-vu-mechanised-infantry-platoon-2", "usareur-centag-vu-mechanised-infantry-platoon-2"], "min": 0, "max": 1 }
 
+],
+	"options": [
+        {
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-1",
+          "name": "Sniper Team",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team" }  
+            ]
+          },
+       {
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-2",
+          "name": "Redeye MANPAD Team",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Redeye MANPAD Team": "append","equipmentId": "usareur-centag-redeye"}
+          ]
+            },
+		{
+          "id": "usareur-centag-vu-mechanised-infantry-platoon-3",
+          "name": "Stinger MANPAD Team",
+          "points": 10,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Redeye MANPAD Team": "append","equipmentId": "usareur-centag-stinger"}
+          ]
+            }
+          ]
+    },
 
 
 
@@ -478,23 +526,7 @@
 
 	  
     
-    {
-      "id": "usareur-centag-mc-chieftain-troop",
-      "name": "Chieftain Troop",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 129,
-      "br": 9,
-      "morale": "P",
-      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain" }],
-      "specialRules": [{"name": "Advanced Gunnery"},{"name": "Advanced Sights"}],
-      
-      "options": [
-        { "id": "usareur-centag-mc-chieftain-troop-1", "name": "Upgrade all Chieftains to Stillbrew", "pointsPerQty": 4, "br": 0, "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour)", "mode": "modify", "replaces": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain-stillbrew" }] }, 
-        { "id": "usareur-centag-mc-chieftain-troop-2", "name": "Add 1 additional Mk9 Chieftain", "points": 43, "br": 3, "composition": [{"qtyChange": 1, "mode": "modify"}] }
-      ]
-    },
+    
     {
       "id": "usareur-centag-mc-battlegroup-commander",
       "name": "Battlegroup Commander",
