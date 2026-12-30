@@ -509,7 +509,7 @@
           "points": 10,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
+              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
           ]
             }
           ]
