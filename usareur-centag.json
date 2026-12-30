@@ -808,11 +808,11 @@
       "options": [
     {
           "id": "usareur-centag-mc-ambulance-1",
-          "name": "M113 Anmbulance",
+          "name": "M113 Ambulance",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M113 Anmbulance", "equipmentId": "usareur-centag-m113-ambulance"}  
+              {"qty": 1, "name": "M113 Ambulance", "equipmentId": "usareur-centag-m113-ambulance"}  
             ]
           },
        {
