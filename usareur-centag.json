@@ -433,7 +433,38 @@
     }
 	  ]
     },
-
+{
+      "id": "usareur-centag-vu-bradley-mechanised-infantry-platoon",
+      "name": "Bradley Mechanised Infantry Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 160,
+      "br": 15,
+      "morale": "P",
+	  "restricted": "yes",
+      
+      "unitComposition": [
+        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
+		  {"qty": 1, "name": "Stinger MANPAD Team","equipmentId": "usareur-centag-stinger" },
+         {"qty": 4, "name": "M2 Bradley IFV","equipmentId": "usareur-centag-m2-bradley-ifv" }
+      ],
+      "specialRules": []    
+    },	  
+{
+      "id": "usareur-centag-vu-m1-abrams-tank-platoon",
+      "name": "M60 Tank Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 192,
+      "br": 16,
+      "morale": "P",
+      "unitComposition": [{"qty": 4, "name": "M1 Abrams","equipmentId": "usareur-centag-m1-abrams"}],
+      "specialRules": ["Advanced Sights","Advanced Gunnery"],
+      
+       "options": []
+    },
 
 
 
@@ -446,69 +477,7 @@
 
 
 	  
-    {
-      "id": "usareur-centag-vu-mechanised-infantry-platoon",
-      "name": "Mechanised Infantry Platoon",
-      "category": "Vanguard Unit",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 69,
-      "br": 12,
-      "morale": "P",
-      "optionGroupLimits": [
-
-{ "groupName": "Add 1 of the following Infantry Weapons Teams:", "options": ["usareur-centag-vu-mechanised-infantry-platoon-1", "usareur-centag-vu-mechanised-infantry-platoon-2", "usareur-centag-vu-mechanised-infantry-platoon-3"], "min": 1, "max": 1 }, 
-{ "groupName": "May add 1 of the following Infantry Weapons Teams, mounted in FV103 Soaratn:","options": ["usareur-centag-vu-mechanised-infantry-platoon-4", "usareur-centag-vu-mechanised-infantry-platoon-5"], "min": 0, "max": 1 }
-
-],
-      "unitComposition": [
-        {"qty": 7, "name": "Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
-         {"qty": 4, "name": "FV432","equipmentId": "usareur-centag-fv432" }
-      ],
-      "specialRules": [
-        {"name": "Advanced Gunnery"},
-        {"name": "Advanced Sights"}
-      ],
-      
-       "upgrades": [
-       
-      ],
-      "options": [
-        {
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-1",
-          "name": "sGPMG Weapons Team",
-          "points": 4,
-          "br": 0,
-          
-          "composition": [ 
-          {"qty": 1, "name": "sGPMG Weapons Team)", "mode": "append","equipmentId": "usareur-centag-infantry-sgpmg-team"}
-          ]
-        },
-        {
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-2",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 0,
-          
-          "composition": [
-            {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team"}
-          ]
-        },
-        {
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-3",
-          "name": "Carl Gustav Weapons Team",
-          "points": 8,
-          "br": 0,
-          
-          "composition": [
-            {"qty": 1, "name": "Carl gustav Weapons Team", "mode": "append","equipmentId": "usareur-centag-carl-gustav"}
-          ]
-        },
-         { "id": "usareur-centag-vu-mechanised-infantry-platoon-4", "name": "MILAN ATGM Weapons Team", "composition": [{"qty": 1, "name": "MILAN ATGM Weapons Team", "mode": "append","equipmentId": "usareur-centag-milan"},  {"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan" }], "points": 16, "br": 2, "morale": "P"},
-        { "id": "usareur-centag-vu-mechanised-infantry-platoon-5", "name": "Blowpipe MANPAD Weapons Team", "composition": [{"qty": 1, "name": "Blowpipe MANPAD Weapons Team","mode": "append","equipmentId": "usareur-centag-blowpipe" },{"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan"}], "points": 11, "br": 2, "morale": "P" }
-        
-      ]
-    },
+    
     {
       "id": "usareur-centag-mc-chieftain-troop",
       "name": "Chieftain Troop",
