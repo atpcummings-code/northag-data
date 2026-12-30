@@ -445,7 +445,7 @@
 	  "restricted": "yes",
       
       "unitComposition": [
-        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
+        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "usareur-centag-mechanised-infantry-fire-team" },
 		  {"qty": 1, "name": "Stinger MANPAD Team","equipmentId": "usareur-centag-stinger" },
          {"qty": 4, "name": "M2 Bradley IFV","equipmentId": "usareur-centag-m2-bradley-ifv" }
       ],
