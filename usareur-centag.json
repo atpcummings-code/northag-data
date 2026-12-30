@@ -500,7 +500,7 @@
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team": "append","equipmentId": "usareur-centag-redeye"}
+              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "usareur-centag-redeye"}
           ]
             },
 		{
@@ -509,7 +509,7 @@
           "points": 10,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team": "append","equipmentId": "usareur-centag-stinger"}
+              {"qty": 1, "name": "Redeye MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
           ]
             }
           ]
