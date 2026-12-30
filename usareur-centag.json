@@ -213,7 +213,9 @@
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 20,
           "br": 0,
-         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton"}],"compositionMode": "replace" }
+         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton"}],"compositionMode": "replace" },
+		 "specialRules": [{"name": "Dug-in"},{"name": "Advanced Sights"}]
+      ],
 	  ]
     },
 {
@@ -418,151 +420,18 @@
     
     
     
-    {
-      "id": "usareur-centag-fsu-chieftain-tank-troop",
-      "name": "Chieftain Tank Troop",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 147,
-      "br": 9,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 3, "name": "Mk9 Chieftains in tank scrapes","equipmentId": "usareur-centag-mk9-chiftain" }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"},
-        {"name": "Advanced Gunnery"},
-        {"name": "Advanced Sights"},
-        {"name": "Unreliable"}
-      ],
-      
-      "options": [
-        {
-          "id": "usareur-centag-fsu-chieftain-tank-troop-1",
-          "name": "Upgrade all Chieftains to Stillbrew",
-          "points": 12,
-          "br": 0,
-         "composition": [{"qty": 3, "name": "Mk9 Chieftains (Stillbrew Armour) in tank scrapes","equipmentId": "usareur-centag-mk9-chiftain-stillbrew"}],"compositionMode": "replace" }
-      ]
-    },
-    
-    {
-      "id": "usareur-centag-fsu-recce-tank-patrol",
-      "name": "Recce Tank Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 34,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 2, "name": "Scorpion or Scimitar light tanks"}
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"}
-      ],
-      "optionGroupLimits": [{ "groupName": "Choose Light Tank:","options": ["usareur-centag-fsu-recce-tank-patrol-1", "usareur-centag-fsu-recce-tank-patrol-2"], "min": 1, "max": 1 }],
-      
-      "options": [
-{
-          "id": "usareur-centag-fsu-recce-tank-patrol-1",
-          "name": "FV101 Scorpion",
-          "points": 8,
-          "br": 1,
-          "composition": [
-              {"qty": 2, "name": "FV101 Scorpion","equipmentId": "usareur-centag-fv101-scorpion"  }  
-            ]
-          },
-       {
-          "id": "usareur-centag-fsu-recce-tank-patrol-2",
-          "name": "FV107 Scimitar",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 2, "name": "FV107 Scimitar","equipmentId": "usareur-centag-fv107-scimitar" }
-          ]
-            }
         
-      ]
-    },
-    {
-      "id": "usareur-centag-fsu-fv102-striker-section",
-      "name": "FV102 Striker Section",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 58,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 2, "name": "FV102 Striker","equipmentId": "usareur-centag-fv102-striker" }
-      ],
-      "specialRules": [
-        {"name": "Ambush"}
-      ],
-      
-      "options": []
-    },
-    {
-      "id": "usareur-centag-fsu-armoured-reconnaissance-patrol",
-      "name": "Armoured Reconnaissance Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 17,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Fire Team","equipmentId": "usareur-centag-infantry-fire-team" },
-         {"qty": 1, "name": "FV103 Spartan","equipmentId": "usareur-centag-fv103-spartan" }
-      ],
-      "specialRules": [
-        {"name": "Scout"}
-      ],
-      
-      "options": []
-    },
-    
-    
-    
-    
-    
-     
-    {
-      "id": "usareur-centag-fsu-sgpmg-dug-out",
-      "name": "sGPMG Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 9,
-      "morale": "P",
-      "br": 1,
-      "notes": "",
-      "unitComposition": [
-         {"qty": 1, "name": "Infantry Weapons Team with a sGPMG deployed in a dug-out. The cover is lost if the unit moves.","equipmentId": "usareur-centag-infantry-sgpmg-team"}
-        
-      ],
-      "specialRules": [
-        {"name": "Dug-in"},
-        {"name": "Ambush"}
-      ],
-      
-      "options": []
-    },
-    
     
     {
-      "id": "usareur-centag-vu-chieftain-troop",
-      "name": "Chieftain Troop",
+      "id": "usareur-centag-vu-m60-tank-platoon",
+      "name": "M60 Tank Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
-      "points": 129,
-      "br": 9,
+      "points": 150,
+      "br": 15,
       "morale": "P",
-      "unitComposition": [{"qty": 3, "name": "Mk9 Chieftains","equipmentId": "usareur-centag-mk9-chiftain"}],
+      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "usareur-centag-m60a1-rise-patton"}],
       "specialRules": [{"name": "Advanced Gunnery"},{"name": "Advanced Sights"},
         {"name": "Unreliable"}],
       
