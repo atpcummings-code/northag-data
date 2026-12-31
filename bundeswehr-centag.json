@@ -1740,8 +1740,8 @@
     "vehicleName": "MG-3 armed Iltis Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"] 
-    "weapons": [{"weapon": "MG-3", "mount": "Hull", "rof": "Medium", "range": 30}], 
+    "specialRules": ["Capacity 1"],
+    "weapons": [{"weapon": "MG-3", "mount": "Hull", "rof": "Medium", "range": 30}] 
   },
 			{ 
     "equipmentId": "bundeswehr-centag-iltis-jeep-m40", 
@@ -1749,8 +1749,8 @@
     "vehicleName": "M40 recoiless rifle armed Iltis Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"] 
-    "weapons": [{"weapon": "M40 recoiless Rifle", "mount": "Hull","equipmentId": "bundeswehr-centag-m40-105mm-recoiless-rifle"}], 
+    "specialRules": ["Capacity 1"], 
+    "weapons": [{"weapon": "M40 recoiless Rifle", "mount": "Hull","equipmentId": "bundeswehr-centag-m40-105mm-recoiless-rifle"}] 
   },
 	{ 
     "equipmentId": "bundeswehr-centag-supply-truck", 
