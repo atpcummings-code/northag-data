@@ -1752,6 +1752,15 @@
     "specialRules": ["Capacity 1"], 
     "weapons": [{"weapon": "M40 recoiless Rifle", "mount": "Hull","equipmentId": "bundeswehr-centag-m40-105mm-recoiless-rifle"}] 
   },
+		{ 
+    "equipmentId": "bundeswehr-centag-iltis-jeep-tow", 
+    "type": "vehicle", 
+    "vehicleName": "TOW (3) armed Iltis Jeep", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"], 
+    "weapons": [{"weapon": "TOW (3)", "mount": "Hull","equipmentId": "bundeswehr-centag-tow"}] 
+  },
 	{ 
     "equipmentId": "bundeswehr-centag-supply-truck", 
     "type": "vehicle", 
