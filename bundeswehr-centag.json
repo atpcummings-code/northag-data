@@ -1730,47 +1730,49 @@
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"] 
   },
-	
+	{ 
+    "equipmentId": "bundeswehr-centag-supply-truck", 
+    "type": "vehicle", 
+    "vehicleName": "Supply Truck", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 4"] 
+  },
+
 { 
-    "equipmentId": "bundeswehr-centag-20mm-gatling", 
+    "equipmentId": "bundeswehr-centag-20mm-ac", 
     "type": "weapon", 
-    "weaponName": "20mm Gatling", 
+    "weaponName": "20mm Autocannon", 
     "ammo": [{"AP": "2,2,1,-,-"}] 
   },
 { 
-    "equipmentId": "bundeswehr-centag-25mm-ac", 
+    "equipmentId": "bundeswehr-centag-35mm-ac", 
     "type": "weapon", 
-    "weaponName": "25mm Autocannon", 
-    "ammo": [{"AP": "2,2,1,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
-  },
-{ 
-    "equipmentId": "bundeswehr-centag-30mm-gatling", 
-    "type": "weapon", 
-    "weaponName": "30mm Gatling", 
+    "weaponName": "35mm Autocannon", 
     "ammo": [{"AP": "3,3,2,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
   },
  { 
-    "equipmentId": "bundeswehr-centag-105mml52", 
+    "equipmentId": "bundeswehr-centag-90mml40", 
     "type": "weapon", 
-    "weaponName": "105mmL52", 
-    "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Light, 3,3,3,3,3"}] 
+    "weaponName": "90mmL40", 
+    "ammo": [{"AP": "6,6,5,4,3"}, {"HE": "Light, 3,3,3,3,3"}] 
   },
  { 
     "equipmentId": "bundeswehr-centag-105mml60", 
     "type": "weapon", 
-    "weaponName": "105mmL60", 
-    "ammo": [{"AP": "8,8,7,6,5"}, {"HE": "Light, 3,3,3,3,3"}] 
+    "weaponName": "105mmL52", 
+    "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Light, 3,3,3,3,3"}] 
   },
 { 
     "equipmentId": "bundeswehr-centag-165mml9", 
     "type": "weapon", 
-    "weaponName": "165mmL9", 
-    "ammo": [{"HE": "Light, 5,5,5,5,5"}] 
+    "weaponName": "120mmL55", 
+    "ammo": [{"AP": "9,9,8,7,6"}, {"HE": "Light, 4,4,4,4,4"}] 
   },
 { 
-    "equipmentId": "bundeswehr-centag-m40-106mm-recoiless-rifle", 
+    "equipmentId": "bundeswehr-centag-m40-105mm-recoiless-rifle", 
     "type": "weapon", 
-    "weaponName": "M40 106mm Recoiless Rifle", 
+    "weaponName": "M40 105mm Recoiless Rifle", 
     "ammo": [{"AP": "3,3,3,3,-"}] 
   },
 { 
@@ -1786,33 +1788,46 @@
     "weaponName": "M72 LAW", 
     "ammo": [{"AP": "4,-,-,-,-"}] 
   },
-  { 
-    "equipmentId": "bundeswehr-centag-tow", 
+{ 
+    "equipmentId": "bundeswehr-centag-panzerfaust44", 
     "type": "weapon", 
-    "weaponName": "TOW", 
-    "ammo": [{"AP": "8,8,8,8,8"}], 
+    "weaponName": "Panzerfaust 44 (Lanze)", 
+    "ammo": [{"AP": "3,-,-,-,-"}] 
+  },
+{ 
+    "equipmentId": "bundeswehr-centag-ss-11", 
+    "type": "weapon", 
+    "weaponName": "SS-11", 
+    "ammo": [{"AP": "7,7,7,7,7"}], 
+    "notes": "Under 20\" the missile has no effect"
+  },
+  { 
+    "equipmentId": "bundeswehr-centag-milan", 
+    "type": "weapon", 
+    "weaponName": "Milan", 
+    "ammo": [{"AP": "7,7,7,7,7"}], 
     "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "bundeswehr-centag-itow", 
+    "equipmentId": "bundeswehr-centag-hot", 
     "type": "weapon", 
-    "weaponName": "iTOW", 
+    "weaponName": "HOT", 
     "ammo": [{"AP": "9,9,9,9,9"}], 
     "notes": "Under 10\" the missile has no effect"
   },
 { 
-    "equipmentId": "bundeswehr-centag-maverick", 
+    "equipmentId": "bundeswehr-centag-lars-2-110mm", 
     "type": "weapon", 
-    "weaponName": "Maverick", 
-    "ammo": [{"AP": "-,-,-,-,10"}], 
-    "notes": "Maverick attacks the target's rear (actually top) armour value"
+    "weaponName": "LARS-2 (110mm)", 
+    "ammo": [{"HE": "Heavy, 4,4,4,4,4"}], 
+    "notes": ""
   },
   { 
-    "equipmentId": "bundeswehr-centag-hydra70", 
+    "equipmentId": "bundeswehr-centag-matra", 
     "type": "weapon", 
-    "weaponName": "Hydra70", 
+    "weaponName": "Matra", 
     "ammo": [{"HE": "Various, 2,2,2,2,2"}], 
-    "notes": "Maverick attacks the target's rear (actually top) armour value"
+    "notes": ""
   },
  {
    "equipmentId": "bundeswehr-centag-redeye", 
@@ -1821,15 +1836,9 @@
     "ammo": [{"HE": "Light, -,-,-,-,-"}]
   },
    {
-   "equipmentId": "bundeswehr-centag-stinger", 
+   "equipmentId": "bundeswehr-centag-roland", 
     "type": "weapon", 
-    "weaponName": "Stinger", 
-    "ammo": [{"HE": "Medium, -,-,-,-,-"}]
-  },
-  {
-   "equipmentId": "bundeswehr-centag-chaparral", 
-    "type": "weapon", 
-    "weaponName": "Chaparral", 
+    "weaponName": "Roland", 
     "ammo": [{"HE": "Medium, -,-,-,-,-"}]
   },
    {
@@ -1838,41 +1847,18 @@
     "weaponName": "I Hawk", 
     "ammo": [{"HE": "Heavy, -,-,-,-,-"}]
   },
-{
-   "equipmentId": "bundeswehr-centag-patriot", 
-    "type": "weapon", 
-    "weaponName": "Patriot", 
-    "ammo": [{"HE": "Very Heavy, -,-,-,-,-"}]
-  },
+
    { 
-    "equipmentId": "bundeswehr-centag-107mm-mortar", 
+    "equipmentId": "bundeswehr-centag-120mm-mortar", 
     "type": "weapon", 
-    "weaponName": "107mm Mortar", 
-    "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
-  },
- { 
-    "equipmentId": "bundeswehr-centag-105mm", 
-    "type": "weapon", 
-    "weaponName": "105mm", 
-    "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
+    "weaponName": "120mm Mortar", 
+    "ammo": [{"HE": "Medium, 2,2,2,2,2"}] 
   },
 { 
     "equipmentId": "bundeswehr-centag-155mm", 
     "type": "weapon", 
     "weaponName": "155mm", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
-  },
-  { 
-    "equipmentId": "bundeswehr-centag-155mm-copperhead", 
-    "type": "weapon", 
-    "weaponName": "155mm Copperhead", 
-    "ammo": [{"HE": "Light, 6,6,6,6,6"}] 
-  },
-{ 
-    "equipmentId": "bundeswehr-centag-175mm", 
-    "type": "weapon", 
-    "weaponName": "175mm", 
-    "ammo": [{"HE": "Heavy, 6,6,6,6,6"}] 
   },
   { 
     "equipmentId": "bundeswehr-centag-203mm", 
@@ -1893,7 +1879,7 @@
     "type": "infantry", 
     "infantryName": "MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (2)", "equipmentId": "bundeswehr-centag-m72-law" }] 
+    "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (1)", "equipmentId": "bundeswehr-centag-m72-law" }] 
   },
 	
 { 
@@ -1901,22 +1887,10 @@
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20}] 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Panzerfaust 44 (Lanze)", "equipmentId": "bundeswehr-centag-panzerfaust44" }] 
   },
-{ 
-    "equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon", 
-    "type": "infantry", 
-    "infantryName": "Anti-tank Fire Team", 
-    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-	"weapons": [{"rof": "Low", "range": 20},{"weapon": "Dragon ATGM (3)", "equipmentId": "bundeswehr-centag-dragon" }]
-  },
-{ 
-    "equipmentId": "bundeswehr-centag-mechanised-infantry-fire-team", 
-    "type": "infantry", 
-    "infantryName": "Mechanised Infantry Fire Team", 
-    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30}, {"weapon": "Dragon ATGM (2)", "equipmentId": "bundeswehr-centag-dragon" },{"weapon": "M72A2 LAW (1)", "equipmentId": "bundeswehr-centag-m72-law" }]  
-  },
+
+
   { 
     "equipmentId": "bundeswehr-centag-infantry-command-team", 
     "type": "infantry", 
@@ -1925,11 +1899,25 @@
     "weapons": [{"rof": "Low", "range": 20}] 
   },
   { 
-    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-no-weapon", 
+    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan", 
     "type": "infantry", 
-    "infantryName": "Infantry Command Team (without weapon)", 
+    "infantryName": "Infantry Weapons Team - Milan (3)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20}] 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Milan (3)", "equipmentId": "bundeswehr-centag-milan" }] 
+  },
+{ 
+    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-redye", 
+    "type": "infantry", 
+    "infantryName": "Infantry Weapons Team - MANPAD Redye (3)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Redeye (3)", "equipmentId": "bundeswehr-centag-redeye" }] 
+  },
+{ 
+    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-smg3", 
+    "type": "infantry", 
+    "infantryName": "Infantry Weapons Team - sMG-3", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "sMG-3", "rof": "High", "range": 40}] 
   },
 { 
     "equipmentId": "bundeswehr-centag-infantry-sniper-team", 
