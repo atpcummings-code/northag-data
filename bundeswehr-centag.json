@@ -69,7 +69,7 @@
         {"name": "Ambush"}
       ],
       "optionGroupLimits": [
-{ "groupName": "May repalce both with:","options": ["bundeswehr-centag-fsu-panzerjaeger-section-1", "bundeswehr-centag-fsu-panzerjaeger-section-2"], "min": 0, "max": 1 }
+{ "groupName": "May replace both with:","options": ["bundeswehr-centag-fsu-panzerjaeger-section-1", "bundeswehr-centag-fsu-panzerjaeger-section-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
@@ -91,7 +91,33 @@
     }
 	  ]
 },
-
+{
+      "id": "bundeswehr-centag-fsu-dismounted-panzer-grenadier-platoon",
+      "name": "Dismounted Panzer Grenadier Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 35,
+      "br": 5,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "Machine Gun Fire Teams in foxholes",
+          "equipmentId": "bundeswehr-centag-mg-fire-team" 
+        },
+		  {
+          "qty": 2,
+          "name": "Anti-tank Fire Teams in foxholes",
+          "equipmentId": "bundeswehr-centag-anti-tank-fire-team"
+        }
+      ],
+      "specialRules": [
+        "Dug-in"
+      ],
+            
+      "options": []
+    },
 
 
 
@@ -137,33 +163,7 @@
 }
 	]
     },
-{
-      "id": "bundeswehr-centag-fsu-dismounted-infantry-platoon",
-      "name": "Dismounted Infantry Platoon",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 50,
-      "br": 7,
-      "morale": "C",
-      "unitComposition": [
-        {
-          "qty": 4,
-          "name": "Machine Gun Fire Teams in foxholes",
-          "equipmentId": "bundeswehr-centag-mg-fire-team" 
-        },
-		  {
-          "qty": 3,
-          "name": "Anti-tank Fire Teams in foxholes",
-          "equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"
-        }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"}
-      ],
-            
-      "options": []
-    },
+
 {
       "id": "bundeswehr-centag-fsu-armoured-cavalry-patrol",
       "name": "Armoured Cavalry Patrol",
