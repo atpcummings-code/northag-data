@@ -37,6 +37,70 @@
 		]
 
     },
+ {
+      "id": "bundeswehr-centag-fsu-iltis-jeep-tow-anti-tank-section",
+      "name": "Iltis Jeep Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 34,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+          {"qty": 2,"name": "TOW (3) armed Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep-tow"}
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ]
+    },
+{
+      "id": "bundeswehr-centag-fsu-panzerjaeger-section",
+      "name": "Panzerjaeger Section",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 48,
+      "br": 4,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "Kanonen Jagdpanzer","equipmentId": "bundeswehr-centag-kanonen-jagdpanzer" }
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ],
+      "optionGroupLimits": [
+{ "groupName": "May repalce both with:","options": ["bundeswehr-centag-fsu-panzerjaeger-section-1", "bundeswehr-centag-fsu-panzerjaeger-section-2"], "min": 0, "max": 1 }
+
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-fsu-panzerjaeger-section-1",
+          "name": "Raketen Jagdpanzer 2",
+          "points": 8,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","compositionMode": "replace" },
+			 {
+          "id": "bundeswehr-centag-fsu-panzerjaeger-section-2",
+          "name": "Jaguar 1",
+          "points": 16,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "jaguar 1","equipmentId": "bundeswehr-centag-jaguar-1","compositionMode": "replace" }
+		 ]
+
+    }
+	  ]
+},
+
+
+
+
+
+
+
+
+
+
+	  
     {
       "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter",
       "name": "OH-6 Cayuse Scout Helicopter",
@@ -45,7 +109,7 @@
       "maxQty": 1,
       "points": 20,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "bundeswehr-centag-oh-6-caysue"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
@@ -80,7 +144,7 @@
       "maxQty": 1,
       "points": 50,
       "br": 7,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {
           "qty": 4,
@@ -107,7 +171,7 @@
       "maxQty": 3,
       "points": 30,
       "br": 3,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "MG Fire Teams","equipmentId": "bundeswehr-centag-mg-fire-team" },
 		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"},
@@ -146,7 +210,7 @@
       "points": 48,
 	  "restricted": "yes",
       "br": 4,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 2, "name": "M3 CFV","equipmentId": "bundeswehr-centag-m3-bradley-cfv" }
       ],
@@ -164,7 +228,7 @@
       "maxQty": 1,
       "points": 56,
       "br": 4,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
       ],
@@ -182,7 +246,7 @@
       "maxQty": 1,
       "points": 36,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
           {
           "qty": 2,
@@ -203,7 +267,7 @@
       "maxQty": 1,
       "points": 150,
       "br": 12,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 4, "name": "M60A1 Rise Tanks","equipmentId": "bundeswehr-centag-m60a1-rise-patton" }
       ],
@@ -230,7 +294,7 @@
       "maxQty": 1,
       "points": 12,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
       ],
@@ -281,7 +345,7 @@
       "maxQty": 2,
       "points": 30,
       "br": 1,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Weapons Team with a TOW ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "bundeswehr-centag-tow"}
       ],
@@ -300,7 +364,7 @@
       "maxQty": 1,
       "points": 16,
       "br": 1,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "bundeswehr-centag-infantry-sniper-team"}
       ],
@@ -320,7 +384,7 @@
       "maxQty": 1,
       "points": 27,
       "br": 2,
-	  "morale": "P",
+	  "morale": "C",
       "notes": "" ,
       "unitComposition": [
          {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
@@ -402,7 +466,7 @@
       "maxQty": 1,
       "points": 10,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
       ],
@@ -422,7 +486,7 @@
       "maxQty": 1,
       "points": 150,
       "br": 15,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
       "specialRules": [],
       
@@ -445,7 +509,7 @@
       "maxQty": 1,
       "points": 160,
       "br": 15,
-      "morale": "P",
+      "morale": "C",
 	  "restricted": "yes",
       
       "unitComposition": [
@@ -463,7 +527,7 @@
       "maxQty": 1,
       "points": 192,
       "br": 16,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [{"qty": 4, "name": "M1 Abrams","equipmentId": "bundeswehr-centag-m1-abrams"}],
       "specialRules": ["Advanced Sights","Advanced Gunnery"],
       
@@ -477,7 +541,7 @@
       "maxQty": 1,
       "points": 113,
       "br": 11,
-      "morale": "P",      
+      "morale": "C",      
       "unitComposition": [
         {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
 		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
@@ -526,7 +590,7 @@
       "maxQty": 2,
       "points": 150,
       "br": 15,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
       "specialRules": [],
       
@@ -549,7 +613,7 @@
       "maxQty": 1,
       "points": 23,
       "br": 4,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
         {"qty": 1, "name": "m113","equipmentId": "bundeswehr-centag-m113" }
@@ -571,7 +635,7 @@
       "maxQty": 2,
       "points": 113,
       "br": 11,
-      "morale": "P",      
+      "morale": "C",      
       "unitComposition": [
         {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
 		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
@@ -620,7 +684,7 @@
       "maxQty": 1,
       "points": 17,
       "br": 3,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
 		  {"qty": 1, "name": "M577","equipmentId": "bundeswehr-centag-m577"}
@@ -647,7 +711,7 @@
       "maxQty": 1,
       "points": 13,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
         {"qty": 1, "name": "M38 Jeep","equipmentId": "bundeswehr-centag-m38-jeep"}
@@ -682,7 +746,7 @@
       "maxQty": 1,
       "points": 17,
       "br": 3,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"}
        ],
@@ -734,7 +798,7 @@
       "maxQty": 1,
       "points": 11,
       "br": 3,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team with ground surveillance radar ","equipmentId": "bundeswehr-centag-infantry-command-team"},
         {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep" }
@@ -767,7 +831,7 @@
       "maxQty": 1,
       "points": 13,
       "br": 0,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Truck", "equipmentId": "bundeswehr-centag-supply-truck"}
        ],
@@ -798,7 +862,7 @@
       "maxQty": 1,
       "points": 10,
       "br": 0,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
 		  {"qty": 1, "name": "M113 Ambulance", "equipmentId": "bundeswehr-centag-m113-ambulance"}
        ],
@@ -814,7 +878,7 @@
       "maxQty": 1,
       "points": 18,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
         {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
@@ -834,7 +898,7 @@
       "maxQty": 1,
       "points": 13,
       "br": 2,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
         {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
@@ -870,7 +934,7 @@
       "maxQty": 1,
       "points": 52,
       "br": 4,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
       ],
@@ -888,7 +952,7 @@
       "maxQty": 1,
       "points": 27,
       "br": 2,
-	  "morale": "P",
+	  "morale": "C",
       "notes": "" ,
       "unitComposition": [
          {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
@@ -908,7 +972,7 @@
       "maxQty": 1,
       "points": 18,
       "br": 4,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "M728 CEV","equipmentId": "bundeswehr-centag-m728-cev" }
       ],
@@ -1837,6 +1901,13 @@
     "type": "weapon", 
     "weaponName": "Milan", 
     "ammo": [{"AP": "7,7,7,7,7"}], 
+    "notes": "Under 10\" the missile has no effect"
+  },
+		{ 
+    "equipmentId": "bundeswehr-centag-tow", 
+    "type": "weapon", 
+    "weaponName": "TOW", 
+    "ammo": [{"AP": "8,8,8,8,8"}], 
     "notes": "Under 10\" the missile has no effect"
   },
   { 
