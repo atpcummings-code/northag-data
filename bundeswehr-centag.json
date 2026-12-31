@@ -113,31 +113,72 @@
         }
       ],
       "specialRules": [
-        "Dug-in"
+        {"name": "Dug-in"}
       ],
             
       "options": []
     },
+{
+      "id": "bundeswehr-centag-fsu-armoured-jaeger-reconnaissance-patrol",
+      "name": "Armoured Cavalry Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 3,
+      "points": 22,
+      "br": 3,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "MG Fire Teams","equipmentId": "bundeswehr-centag-mg-fire-team" },
+		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"},
+         {"qty": 1, "name": "Fuchs","equipmentId": "bundeswehr-centag-fuchs"}
+      ],
+      "specialRules": [
+        {"name": "Scout"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "bundeswehr-centag-fsu-armoured-car-patrol",
+      "name": "Armoured Car Patrol",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 18,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "Kurz Armoured Cars","equipmentId": "bundeswehr-centag-kurz" }
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+		{"name": "Mortar Spotter"}
+      ],
+      
+      "optionGroupLimits": [
+{ "groupName": "May replace both with:","options": ["bundeswehr-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 }
 
-
-
-
-
-
-
-
-
-	  
-    {
-      "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter",
-      "name": "OH-6 Cayuse Scout Helicopter",
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-fsu-armoured-car-patrol-1",
+          "name": "Luchs Armoured Car",
+          "points": 3,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "Luchs Armoured Car""equipmentId": "bundeswehr-centag-luchs"}]
+          }
+	  ]
+    },
+{
+      "id": "bundeswehr-centag-fsu-bo-105m-scout-helicopter",
+      "name": "Bo-105M Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
       "points": 20,
       "br": 2,
-      "morale": "C",
-      "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "bundeswehr-centag-oh-6-caysue"}],
+      "morale": "P",
+      "unitComposition": [{"qty": 1,"name": "Bo-105M Helicopter","equipmentId": "bundeswehr-centag-bo-105m"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
 "options": [
@@ -150,40 +191,190 @@
           [ 
           {"qty": 1, "name": "Timed 155mm Artillery Strike", "mode": "append"}
           ]
-},
-  {
-          "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter-2",
-          "name": "Replace OH-6 with OH-58 Kiowa",
-          "points": 10,
-          "br": 0,
-			"composition": 
-          [ 
-          {"qty": 1, "name": "OH-58 Kiowa", "mode": "modify", "replaces": "OH-6 Cayuse Helicopter", "equipmentId": "bundeswehr-centag-oh-58-kiowa"}
-          ]
 }
 	]
     },
-
 {
-      "id": "bundeswehr-centag-fsu-armoured-cavalry-patrol",
-      "name": "Armoured Cavalry Patrol",
+      "id": "bundeswehr-centag-fsu-mortar-observation-officer",
+      "name": "Mortar Observation Officer",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 3,
-      "points": 30,
-      "br": 3,
+      "maxQty": 1,
+      "points": 10,
+      "br": 2,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "MG Fire Teams","equipmentId": "bundeswehr-centag-mg-fire-team" },
-		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"},
-         {"qty": 1, "name": "M113","equipmentId": "bundeswehr-centag-m113"}
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
       ],
       "specialRules": [
-        {"name": "Scout"}
+        {"name": "Officer"},
+         {"name": "Mortar Spotter"},
+         {"name": "Dug-in"}
       ],
       
       "options": []
     },
+{
+      "id": "bundeswehr-centag-fsu-leopard-tank-platoon",
+      "name": "Leopard Tank Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 120,
+      "br": 12,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 4, "name": "Leopard 1A1A1","equipmentId": "bundeswehr-centag-leopard-1a1a1" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ],
+      "optionGroupLimits": [
+{ "groupName": "Replace all 1A1A1s with:","options": ["bundeswehr-centag-fsu-leopard-tank-platoon-1","bundeswehr-centag-fsu-leopard-tank-platoon-2","bundeswehr-centag-fsu-leopard-tank-platoon-3"], "min": 0, "max": 1 }
+
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-fsu-leopard-tank-platoon-1",
+          "name": "Leopard 1A3",
+          "points": 8,
+          "br": 0,
+         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","compositionMode": "replace" }]
+    },
+		  {
+          "id": "bundeswehr-centag-fsu-leopard-tank-platoon-2",
+          "name": "Leopard 1A4",
+          "points": 28,
+          "br": 0,
+         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","compositionMode": "replace" }],
+		 "addSpecialRules": ["Advanced Sights"]
+    },
+		   {
+          "id": "bundeswehr-centag-fsu-leopard-tank-platoon-3",
+          "name": "Leopard 1A4",
+          "points": 8,
+          "br": -2,
+         "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","compositionMode": "replace" }],
+		 "addSpecialRules": ["Advanced Sights"]
+    }
+	  ]
+},
+{
+      "id": "bundeswehr-centag-fsu-artillery-observation-officer",
+      "name": "Artillery Observation Officer",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 12,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Artillery Spotter"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "bundeswehr-centag-fsu-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "Flakpanzer Gepard","equipmentId": "bundeswehr-centag-gepard" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+      "optionGroupLimits": [
+{ "groupName": "Replace both with:","options": ["bundeswehr-centag-fsu-air-defence-battery-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-fsu-air-defence-battery-1",
+          "name": "Marder Roland",
+          "points": 8,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "bundeswehr-centag-roland","compositionMode": "replace" }]
+    }
+    	  ]
+},
+{
+      "id": "bundeswehr-centag-fsu-bridge-demolition",
+      "name": "Bridge Demolition",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 the demolition charge fails to go off.",
+      "unitComposition": [],
+      "specialRules": [],
+      
+      "options": []
+    },
+{
+      "id": "bundeswehr-centag-fsu-atgm-dug-out",
+      "name": "ATGM Dug-Out",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 28,
+      "br": 1,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team with a MILAN ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan"}
+      ],
+      "specialRules": [
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "bundeswehr-centag-fsu-sniper-hideout",
+      "name": "Sniper-Hideout",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 16,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "bundeswehr-centag-infantry-sniper-team"}
+      ],
+      "specialRules": [
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+         {"name": "Forward Deployed"},
+		  {"name": "Ambush"}
+      ],
+      
+      "options": []
+    },
+
+
+
+	  
+
+
+
+
+	  
+    
+
 
 {
       "id": "bundeswehr-centag-fsu-road-block",
@@ -260,53 +451,8 @@
       ]
 
     },
-{
-      "id": "bundeswehr-centag-fsu-armoured-cavalry-tank-platoon",
-      "name": "Armoured Cavalry Tank Platoon",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 150,
-      "br": 12,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 4, "name": "M60A1 Rise Tanks","equipmentId": "bundeswehr-centag-m60a1-rise-patton" }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"}
-      ],
-      
-      "options": [
-		  {
-          "id": "bundeswehr-centag-fsu-armoured-cavalry-tank-platoon-1",
-          "name": "Upgrade all M60A1 RISE to M60A3s",
-          "points": 20,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
-},
-{
-      "id": "bundeswehr-centag-fsu-artillery-observation-officer",
-      "name": "Artillery Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 12,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Artillery Spotter"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    },
+
+
 {
       "id": "bundeswehr-centag-fsu-anti-tank-ditch",
       "name": "Anti-tank Ditch",
@@ -323,60 +469,7 @@
       
       "options": []
     },
-{
-      "id": "bundeswehr-centag-fsu-bridge-demolition",
-      "name": "Bridge Demolition",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "A single bridge, anywhere on the table, has aleady been wired with a demolition charge. Before the start of the game write down which bridge has been wired. At teh start if any of his turns, the British player may detonate the bridge. Roll a dice. On a 2+ the bridge is destroyed. On a 1 teh demolition charge fails to go off.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-{
-      "id": "bundeswehr-centag-fsu-atgm-dug-out",
-      "name": "ATGM Dug-Out",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 30,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team with a TOW ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "bundeswehr-centag-tow"}
-      ],
-      "specialRules": [
-        {"name": "Ambush"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    },
-{
-      "id": "bundeswehr-centag-fsu-sniper-hideout",
-      "name": "Sniper-Hideout",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "bundeswehr-centag-infantry-sniper-team"}
-      ],
-      "specialRules": [
-        {"name": "Sniper"},
-         {"name": "Behind Enemy Lines"},
-         {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
+
 {
       "id": "bundeswehr-centag-fsu-air-defence-battery",
       "name": "Air Defence Battery",
@@ -1692,7 +1785,7 @@
 
 	
   { 
-    "equipmentId": "bundeswehr-centag-bo-195m", 
+    "equipmentId": "bundeswehr-centag-bo-105m", 
     "type": "helicopter", 
     "helicopterName": "Bo-105M", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
