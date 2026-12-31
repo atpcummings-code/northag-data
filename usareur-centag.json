@@ -1967,7 +1967,7 @@
     "type": "infantry", 
     "infantryName": "MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30}] 
+    "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (2)", "equipmentId": "usareur-centag-m72-law" }] 
   },
 	
 { 
