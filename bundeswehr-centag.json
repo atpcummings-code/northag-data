@@ -935,26 +935,7 @@
       
       "options": []
     },
-{
-      "id": "bundeswehr-centag-mc-air-defence-battery",
-      "name": "Air Defence Battery",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 27,
-      "br": 2,
-	  "morale": "C",
-      "notes": "" ,
-      "unitComposition": [
-         {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
-        {"qty": 1, "name": "M163 VAD","equipmentId": "bundeswehr-centag-m163-vads" }
-      ],
-      "specialRules": [
-        {"name": "AA"}
-      ],
-      
-      "options": []
-    },
+
 	 {
       "id": "bundeswehr-centag-mc-combat-engineering-vehicle",
       "name": "M728 CEV",
