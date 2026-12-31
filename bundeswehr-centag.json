@@ -364,18 +364,6 @@
       
       "options": []
     },
-
-
-
-	  
-
-
-
-
-	  
-    
-
-
 {
       "id": "bundeswehr-centag-fsu-road-block",
       "name": "Road Block",
@@ -394,66 +382,6 @@
       "options": []
     },
 {
-      "id": "bundeswehr-centag-fsu-m3-cfv-section",
-      "name": "M3 CFV Section",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 48,
-	  "restricted": "yes",
-      "br": 4,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "M3 CFV","equipmentId": "bundeswehr-centag-m3-bradley-cfv" }
-      ],
-      "specialRules": [
-        {"name": "Scout"},{"name": "Mortar Spotter"}
-      ],
-      
-      "options": []
-    },
-{
-      "id": "bundeswehr-centag-fsu-m901-itv-section",
-      "name": "M901 ITV Section",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 56,
-      "br": 4,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
-      ],
-      "specialRules": [
-        {"name": "Ambush"}
-      ],
-      
-      "options": []
-    },
-{
-      "id": "bundeswehr-centag-fsu-m151-jeep-tow-section",
-      "name": "M151 Jeep TOW Secion",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 36,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-          {
-          "qty": 2,
-          "name": "M151 A2 Jeeps with TOW (3)",
-          "equipmentId": "bundeswehr-centag-m151-jeep-tow"
-        }
-      ],
-      "specialRules": [
-        {"name": "Ambush"}
-      ]
-
-    },
-
-
-{
       "id": "bundeswehr-centag-fsu-anti-tank-ditch",
       "name": "Anti-tank Ditch",
       "category": "Forward Screen Units",
@@ -465,27 +393,6 @@
       "unitComposition": [],
       "specialRules": [
         {"name": "Forward Deployed"}
-      ],
-      
-      "options": []
-    },
-
-{
-      "id": "bundeswehr-centag-fsu-air-defence-battery",
-      "name": "Air Defence Battery",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 27,
-      "br": 2,
-	  "morale": "C",
-      "notes": "" ,
-      "unitComposition": [
-         {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
-        {"qty": 1, "name": "M163 VAD","equipmentId": "bundeswehr-centag-m163-vads" }
-      ],
-      "specialRules": [
-        {"name": "AA"}
       ],
       
       "options": []
@@ -522,7 +429,7 @@
       
       "options": []
     },
-     {
+	  {
       "id": "bundeswehr-centag-fsu-hidden-claymore-anti-personnel-minefield",
       "name": "Hidden Claymore Anti-personnel Minefield",
       "category": "Forward Screen Units",
@@ -538,7 +445,7 @@
       
       "options": []
     },
-	  {
+{
       "id": "bundeswehr-centag-fsu-fortified-building",
       "name": "Fortified Building",
       "category": "Forward Screen Units",
@@ -549,29 +456,19 @@
       "notes": "Place a single small building anywhere in your deployment. It has alredy been fortified for defence amd gives Infantry units inside a 3+ Cover Save",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
-	 {
-      "id": "bundeswehr-centag-fsu-mortar-observation-officer",
-      "name": "Mortar Observation Officer",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Mortar Spotter"},
-         {"name": "Dug-in"}
-      ],
-      
-      "options": []
-    }, 
+
+
+
+	  
+    
+
+
+
+
+	  
+	 
     {
       "id": "bundeswehr-centag-vu-m60-tank-platoon",
       "name": "M60 Tank Platoon",
