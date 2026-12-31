@@ -165,7 +165,7 @@
           "name": "Luchs Armoured Car",
           "points": 3,
           "br": 0,
-         "composition": [{"qty": 2, "name": "Luchs Armoured Car""equipmentId": "bundeswehr-centag-luchs"}]
+         "composition": [{"qty": 2, "name": "Luchs Armoured Car","equipmentId": "bundeswehr-centag-luchs"}]
           }
 	  ]
     },
