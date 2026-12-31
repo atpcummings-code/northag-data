@@ -7,30 +7,34 @@
   "colour": "#3F5C34",
   "units": [
     {
-      "id": "bundeswehr-centag-fsu-jeep-patrol",
-      "name": "Jeep Patrol",
+      "id": "bundeswehr-centag-fsu-iltis-jeep-patrol",
+      "name": "Iltis Jeep Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 3,
-      "points": 15,
+      "points": 12,
       "br": 1,
-      "morale": "P",
+      "morale": "C",
       "unitComposition": [
-          {
-          "qty": 1,
-          "name": "MG armed M825 (4)",
-          "equipmentId": "bundeswehr-centag-m825-mg"
-        },
-        {
-          "qty": 1,
-          "name": "M40 Recoiless rifle armed M825 (4)",
-          "equipmentId": "bundeswehr-centag-m825-m40"
-        }
+          {"qty": 2,"name": "MG-3 armed Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep-mg3"}
       ],
       "specialRules": [
         {"name": "Scout"},
         {"name": "Mortar Spotter"}
-      ]
+      ],
+		"options": [
+		{
+          "id": "bundeswehr-centag-fsu-iltis-jeep-patrol-1",
+          "name": "Upgrade 1 jeep to M40 recoiless Rifle",
+          "points": 3,
+          "br": 0,
+			"composition": 
+          [ 
+          {"qty": 1, "name": "M40 recoiless Rifle armed Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep-m40"},
+			  {"qty": 1,"name": "MG-3 armed Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep-mg3"}
+          ]
+}
+		]
 
     },
     {
@@ -1730,6 +1734,24 @@
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"] 
   },
+		{ 
+    "equipmentId": "bundeswehr-centag-iltis-jeep-mg3", 
+    "type": "vehicle", 
+    "vehicleName": "MG-3 armed Iltis Jeep", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+    "weapons": [{"weapon": "MG-3", "mount": "Hull", "rof": "Medium", "range": 30}], 
+  },
+			{ 
+    "equipmentId": "bundeswehr-centag-iltis-jeep-m40", 
+    "type": "vehicle", 
+    "vehicleName": "M40 recoiless rifle armed Iltis Jeep", 
+    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "armour": "Soft Skin", 
+    "specialRules": ["Capacity 1"] 
+    "weapons": [{"weapon": "M40 recoiless Rifle", "mount": "Hull","equipmentId": "bundeswehr-centag-m40-105mm-recoiless-rifle"}], 
+  },
 	{ 
     "equipmentId": "bundeswehr-centag-supply-truck", 
     "type": "vehicle", 
@@ -1913,11 +1935,11 @@
     "weapons": [{"rof": "Low", "range": 20},{"weapon": "Redeye (3)", "equipmentId": "bundeswehr-centag-redeye" }] 
   },
 { 
-    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-smg3", 
+    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg", 
     "type": "infantry", 
-    "infantryName": "Infantry Weapons Team - sMG-3", 
+    "infantryName": "Infantry Weapons Team - sGPMG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20},{"weapon": "sMG-3", "rof": "High", "range": 40}] 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "sGPMG", "rof": "High", "range": 40}] 
   },
 { 
     "equipmentId": "bundeswehr-centag-infantry-sniper-team", 
