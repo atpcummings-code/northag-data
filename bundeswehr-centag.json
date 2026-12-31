@@ -78,7 +78,8 @@
           "name": "Raketen Jagdpanzer 2",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","compositionMode": "replace" },
+         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","compositionMode": "replace" }]
+          },
 			 {
           "id": "bundeswehr-centag-fsu-panzerjaeger-section-2",
           "name": "Jaguar 1",
