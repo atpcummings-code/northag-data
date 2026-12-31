@@ -1,13 +1,13 @@
 {
   "id": "bundeswehr-centag",
-  "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/bundeswehr.gif",
-  "name": "USAREUR Armoured Battlegroup",
+  "factionLogo": "https://raw.githubusercontent.com/atpcummings-code/northag-data/refs/heads/main/bundeswehr.png",
+  "name": "Bundeswehr Panzer Battlegroup",
   "group": "CENTAG",
   "year": "1983",
   "colour": "#3F5C34",
   "units": [
     {
-      "id": "usareur-centag-fsu-jeep-patrol",
+      "id": "bundeswehr-centag-fsu-jeep-patrol",
       "name": "Jeep Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -19,12 +19,12 @@
           {
           "qty": 1,
           "name": "MG armed M825 (4)",
-          "equipmentId": "usareur-centag-m825-mg"
+          "equipmentId": "bundeswehr-centag-m825-mg"
         },
         {
           "qty": 1,
           "name": "M40 Recoiless rifle armed M825 (4)",
-          "equipmentId": "usareur-centag-m825-m40"
+          "equipmentId": "bundeswehr-centag-m825-m40"
         }
       ],
       "specialRules": [
@@ -34,7 +34,7 @@
 
     },
     {
-      "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter",
+      "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter",
       "name": "OH-6 Cayuse Scout Helicopter",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -42,12 +42,12 @@
       "points": 20,
       "br": 2,
       "morale": "P",
-      "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "usareur-centag-oh-6-caysue"}],
+      "unitComposition": [{"qty": 1,"name": "OH-6 Cayuse Helicopter","equipmentId": "bundeswehr-centag-oh-6-caysue"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
 "options": [
 		{
-          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-1",
+          "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter-1",
           "name": "Timed 155mm Artillery Strike",
           "points": 24,
           "br": 0,
@@ -57,19 +57,19 @@
           ]
 },
   {
-          "id": "usareur-centag-fsu-oh-6-cayuse-scout-helicopter-2",
+          "id": "bundeswehr-centag-fsu-oh-6-cayuse-scout-helicopter-2",
           "name": "Replace OH-6 with OH-58 Kiowa",
           "points": 10,
           "br": 0,
 			"composition": 
           [ 
-          {"qty": 1, "name": "OH-58 Kiowa", "mode": "modify", "replaces": "OH-6 Cayuse Helicopter", "equipmentId": "usareur-centag-oh-58-kiowa"}
+          {"qty": 1, "name": "OH-58 Kiowa", "mode": "modify", "replaces": "OH-6 Cayuse Helicopter", "equipmentId": "bundeswehr-centag-oh-58-kiowa"}
           ]
 }
 	]
     },
 {
-      "id": "usareur-centag-fsu-dismounted-infantry-platoon",
+      "id": "bundeswehr-centag-fsu-dismounted-infantry-platoon",
       "name": "Dismounted Infantry Platoon",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -81,12 +81,12 @@
         {
           "qty": 4,
           "name": "Machine Gun Fire Teams in foxholes",
-          "equipmentId": "usareur-centag-mg-fire-team" 
+          "equipmentId": "bundeswehr-centag-mg-fire-team" 
         },
 		  {
           "qty": 3,
           "name": "Anti-tank Fire Teams in foxholes",
-          "equipmentId": "usareur-centag-anti-tank-fire-team-dragon"
+          "equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"
         }
       ],
       "specialRules": [
@@ -96,7 +96,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-armoured-cavalry-patrol",
+      "id": "bundeswehr-centag-fsu-armoured-cavalry-patrol",
       "name": "Armoured Cavalry Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -105,9 +105,9 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "MG Fire Teams","equipmentId": "usareur-centag-mg-fire-team" },
-		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "usareur-centag-anti-tank-fire-team-dragon"},
-         {"qty": 1, "name": "M113","equipmentId": "usareur-centag-m113"}
+        {"qty": 1, "name": "MG Fire Teams","equipmentId": "bundeswehr-centag-mg-fire-team" },
+		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon"},
+         {"qty": 1, "name": "M113","equipmentId": "bundeswehr-centag-m113"}
       ],
       "specialRules": [
         {"name": "Scout"}
@@ -117,7 +117,7 @@
     },
 
 {
-      "id": "usareur-centag-fsu-road-block",
+      "id": "bundeswehr-centag-fsu-road-block",
       "name": "Road Block",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -134,7 +134,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-m3-cfv-section",
+      "id": "bundeswehr-centag-fsu-m3-cfv-section",
       "name": "M3 CFV Section",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -144,7 +144,7 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "M3 CFV","equipmentId": "usareur-centag-m3-bradley-cfv" }
+        {"qty": 2, "name": "M3 CFV","equipmentId": "bundeswehr-centag-m3-bradley-cfv" }
       ],
       "specialRules": [
         {"name": "Scout"},{"name": "Mortar Spotter"}
@@ -153,7 +153,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-m901-itv-section",
+      "id": "bundeswehr-centag-fsu-m901-itv-section",
       "name": "M901 ITV Section",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -162,7 +162,7 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "M901 ITV","equipmentId": "usareur-centag-m901-itv" }
+        {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
       ],
       "specialRules": [
         {"name": "Ambush"}
@@ -171,7 +171,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-m151-jeep-tow-section",
+      "id": "bundeswehr-centag-fsu-m151-jeep-tow-section",
       "name": "M151 Jeep TOW Secion",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -183,7 +183,7 @@
           {
           "qty": 2,
           "name": "M151 A2 Jeeps with TOW (3)",
-          "equipmentId": "usareur-centag-m151-jeep-tow"
+          "equipmentId": "bundeswehr-centag-m151-jeep-tow"
         }
       ],
       "specialRules": [
@@ -192,7 +192,7 @@
 
     },
 {
-      "id": "usareur-centag-fsu-armoured-cavalry-tank-platoon",
+      "id": "bundeswehr-centag-fsu-armoured-cavalry-tank-platoon",
       "name": "Armoured Cavalry Tank Platoon",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -201,7 +201,7 @@
       "br": 12,
       "morale": "P",
       "unitComposition": [
-        {"qty": 4, "name": "M60A1 Rise Tanks","equipmentId": "usareur-centag-m60a1-rise-patton" }
+        {"qty": 4, "name": "M60A1 Rise Tanks","equipmentId": "bundeswehr-centag-m60a1-rise-patton" }
       ],
       "specialRules": [
         {"name": "Dug-in"}
@@ -209,17 +209,17 @@
       
       "options": [
 		  {
-          "id": "usareur-centag-fsu-armoured-cavalry-tank-platoon-1",
+          "id": "bundeswehr-centag-fsu-armoured-cavalry-tank-platoon-1",
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 20,
           "br": 0,
-         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
+         "composition": [{"qty": 4, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
 },
 {
-      "id": "usareur-centag-fsu-artillery-observation-officer",
+      "id": "bundeswehr-centag-fsu-artillery-observation-officer",
       "name": "Artillery Observation Officer",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -228,7 +228,7 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -239,7 +239,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-anti-tank-ditch",
+      "id": "bundeswehr-centag-fsu-anti-tank-ditch",
       "name": "Anti-tank Ditch",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -255,7 +255,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-bridge-demolition",
+      "id": "bundeswehr-centag-fsu-bridge-demolition",
       "name": "Bridge Demolition",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -270,7 +270,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-atgm-dug-out",
+      "id": "bundeswehr-centag-fsu-atgm-dug-out",
       "name": "ATGM Dug-Out",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -279,7 +279,7 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team with a TOW ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "usareur-centag-tow"}
+        {"qty": 1, "name": "Infantry Weapons Team with a TOW ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "bundeswehr-centag-tow"}
       ],
       "specialRules": [
         {"name": "Ambush"},
@@ -289,7 +289,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-sniper-hideout",
+      "id": "bundeswehr-centag-fsu-sniper-hideout",
       "name": "Sniper-Hideout",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -298,7 +298,7 @@
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "usareur-centag-infantry-sniper-team"}
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "bundeswehr-centag-infantry-sniper-team"}
       ],
       "specialRules": [
         {"name": "Sniper"},
@@ -309,7 +309,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-air-defence-battery",
+      "id": "bundeswehr-centag-fsu-air-defence-battery",
       "name": "Air Defence Battery",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -319,8 +319,8 @@
 	  "morale": "P",
       "notes": "" ,
       "unitComposition": [
-         {"qty": 1, "name": "M48 Chaparral","equipmentId": "usareur-centag-m48-chaparral" },
-        {"qty": 1, "name": "M163 VAD","equipmentId": "usareur-centag-m163-vads" }
+         {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
+        {"qty": 1, "name": "M163 VAD","equipmentId": "bundeswehr-centag-m163-vads" }
       ],
       "specialRules": [
         {"name": "AA"}
@@ -329,7 +329,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-fsu-marked-minefield",
+      "id": "bundeswehr-centag-fsu-marked-minefield",
       "name": "Marked Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -345,7 +345,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-fsu-hidden-minefield",
+      "id": "bundeswehr-centag-fsu-hidden-minefield",
       "name": "Hidden Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -361,7 +361,7 @@
       "options": []
     },
      {
-      "id": "usareur-centag-fsu-hidden-claymore-anti-personnel-minefield",
+      "id": "bundeswehr-centag-fsu-hidden-claymore-anti-personnel-minefield",
       "name": "Hidden Claymore Anti-personnel Minefield",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -377,7 +377,7 @@
       "options": []
     },
 	  {
-      "id": "usareur-centag-fsu-fortified-building",
+      "id": "bundeswehr-centag-fsu-fortified-building",
       "name": "Fortified Building",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -391,7 +391,7 @@
       "options": []
     },
 	 {
-      "id": "usareur-centag-fsu-mortar-observation-officer",
+      "id": "bundeswehr-centag-fsu-mortar-observation-officer",
       "name": "Mortar Observation Officer",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -400,7 +400,7 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "usareur-centag-infantry-command-team" }
+        {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "bundeswehr-centag-infantry-command-team" }
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -411,7 +411,7 @@
       "options": []
     }, 
     {
-      "id": "usareur-centag-vu-m60-tank-platoon",
+      "id": "bundeswehr-centag-vu-m60-tank-platoon",
       "name": "M60 Tank Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -419,22 +419,22 @@
       "points": 150,
       "br": 15,
       "morale": "P",
-      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "usareur-centag-m60a1-rise-patton"}],
+      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
       "specialRules": [],
       
        "options": [
 		  {
-          "id": "usareur-centag-vu-m60-tank-platoon-1",
+          "id": "bundeswehr-centag-vu-m60-tank-platoon-1",
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 25,
           "br": 0,
-         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
+         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
     },
 {
-      "id": "usareur-centag-vu-bradley-mechanised-infantry-platoon",
+      "id": "bundeswehr-centag-vu-bradley-mechanised-infantry-platoon",
       "name": "Bradley Mechanised Infantry Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -445,14 +445,14 @@
 	  "restricted": "yes",
       
       "unitComposition": [
-        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "usareur-centag-mechanised-infantry-fire-team" },
-		  {"qty": 1, "name": "Stinger MANPAD Team","equipmentId": "usareur-centag-stinger" },
-         {"qty": 4, "name": "M2 Bradley IFV","equipmentId": "usareur-centag-m2-bradley-ifv" }
+        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "bundeswehr-centag-mechanised-infantry-fire-team" },
+		  {"qty": 1, "name": "Stinger MANPAD Team","equipmentId": "bundeswehr-centag-stinger" },
+         {"qty": 4, "name": "M2 Bradley IFV","equipmentId": "bundeswehr-centag-m2-bradley-ifv" }
       ],
       "specialRules": []    
     },	  
 {
-      "id": "usareur-centag-vu-m1-abrams-tank-platoon",
+      "id": "bundeswehr-centag-vu-m1-abrams-tank-platoon",
       "name": "M1 Abrams Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -460,13 +460,13 @@
       "points": 192,
       "br": 16,
       "morale": "P",
-      "unitComposition": [{"qty": 4, "name": "M1 Abrams","equipmentId": "usareur-centag-m1-abrams"}],
+      "unitComposition": [{"qty": 4, "name": "M1 Abrams","equipmentId": "bundeswehr-centag-m1-abrams"}],
       "specialRules": ["Advanced Sights","Advanced Gunnery"],
       
        "options": []
     },
 {
-      "id": "usareur-centag-vu-mechanised-infantry-platoon",
+      "id": "bundeswehr-centag-vu-mechanised-infantry-platoon",
       "name": "Mechanised Infantry Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
@@ -475,47 +475,47 @@
       "br": 11,
       "morale": "P",      
       "unitComposition": [
-        {"qty": 4, "name": "MG Fire Team","equipmentId": "usareur-centag-mg-fire-team" },
-		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "usareur-centag-anti-tank-fire-team-dragon" },
-         {"qty": 4, "name": "M113","equipmentId": "usareur-centag-m113" }
+        {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
+		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
+         {"qty": 4, "name": "M113","equipmentId": "bundeswehr-centag-m113" }
       ],
       "specialRules": [],
 	"optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["usareur-centag-vu-mechanised-infantry-platoon-1", "usareur-centag-vu-mechanised-infantry-platoon-2", "usareur-centag-vu-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
+{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["bundeswehr-centag-vu-mechanised-infantry-platoon-1", "bundeswehr-centag-vu-mechanised-infantry-platoon-2", "bundeswehr-centag-vu-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
 
 ],
 	"options": [
         {
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-1",
+          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-1",
           "name": "Sniper Team",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team" }  
+              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "bundeswehr-centag-infantry-sniper-team" }  
             ]
           },
        {
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-2",
+          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-2",
           "name": "Redeye MANPAD Team",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "usareur-centag-redeye"}
+              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "bundeswehr-centag-redeye"}
           ]
             },
 		{
-          "id": "usareur-centag-vu-mechanised-infantry-platoon-3",
+          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-3",
           "name": "Stinger MANPAD Team",
           "points": 10,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
+              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "bundeswehr-centag-stinger"}
           ]
             }
           ]
     },
 {
-      "id": "usareur-centag-mc-m60-tank-platoon",
+      "id": "bundeswehr-centag-mc-m60-tank-platoon",
       "name": "M60 Tank Platoon",
       "category": "Main Column",
       "minQty": 0,
@@ -523,22 +523,22 @@
       "points": 150,
       "br": 15,
       "morale": "P",
-      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "usareur-centag-m60a1-rise-patton"}],
+      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
       "specialRules": [],
       
        "options": [
 		  {
-          "id": "usareur-centag-mc-m60-tank-platoon-1",
+          "id": "bundeswehr-centag-mc-m60-tank-platoon-1",
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 25,
           "br": 0,
-         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "usareur-centag-m60a3-patton","compositionMode": "replace" }],
+         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
     },
 {
-      "id": "usareur-centag-mc-battlegroup-commander",
+      "id": "bundeswehr-centag-mc-battlegroup-commander",
       "name": "Battlegroup Commander",
       "category": "Main Column",
       "minQty": 0,
@@ -547,20 +547,20 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "m113","equipmentId": "usareur-centag-m113" }
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
+        {"qty": 1, "name": "m113","equipmentId": "bundeswehr-centag-m113" }
       ],
       "specialRules": [{"name": "Senior Officer"}],
      "options": [
-        { "id": "usareur-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "usareur-centag-m60a3-patton"}] }
+        { "id": "bundeswehr-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "bundeswehr-centag-m60a3-patton"}] }
       ],
 "optionGroupLimits": [
-{ "groupName": "Replace Infantry Command Team and M113 with M60A3 Patton","options": ["usareur-centag-mc-battlegroup-commander-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace Infantry Command Team and M113 with M60A3 Patton","options": ["bundeswehr-centag-mc-battlegroup-commander-1"], "min": 0, "max": 1 }
 
 ]
     },
 	  {
-      "id": "usareur-centag-mc-mechanised-infantry-platoon",
+      "id": "bundeswehr-centag-mc-mechanised-infantry-platoon",
       "name": "Mechanised Infantry Platoon",
       "category": "Main Column",
       "minQty": 0,
@@ -569,47 +569,47 @@
       "br": 11,
       "morale": "P",      
       "unitComposition": [
-        {"qty": 4, "name": "MG Fire Team","equipmentId": "usareur-centag-mg-fire-team" },
-		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "usareur-centag-anti-tank-fire-team-dragon" },
-         {"qty": 4, "name": "M113","equipmentId": "usareur-centag-m113" }
+        {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
+		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
+         {"qty": 4, "name": "M113","equipmentId": "bundeswehr-centag-m113" }
       ],
       "specialRules": [],
 	"optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["usareur-centag-mc-mechanised-infantry-platoon-1", "usareur-centag-mc-mechanised-infantry-platoon-2", "usareur-centag-mc-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
+{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["bundeswehr-centag-mc-mechanised-infantry-platoon-1", "bundeswehr-centag-mc-mechanised-infantry-platoon-2", "bundeswehr-centag-mc-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
 
 ],
 	"options": [
         {
-          "id": "usareur-centag-mc-mechanised-infantry-platoon-1",
+          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-1",
           "name": "Sniper Team",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "usareur-centag-infantry-sniper-team" }  
+              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "bundeswehr-centag-infantry-sniper-team" }  
             ]
           },
        {
-          "id": "usareur-centag-mc-mechanised-infantry-platoon-2",
+          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-2",
           "name": "Redeye MANPAD Team",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "usareur-centag-redeye"}
+              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "bundeswehr-centag-redeye"}
           ]
             },
 		{
-          "id": "usareur-centag-mc-mechanised-infantry-platoon-3",
+          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-3",
           "name": "Stinger MANPAD Team",
           "points": 10,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "usareur-centag-stinger"}
+              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "bundeswehr-centag-stinger"}
           ]
             }
           ]
     },
 {
-      "id": "usareur-centag-mc-tactical-operations-centre",
+      "id": "bundeswehr-centag-mc-tactical-operations-centre",
       "name": "Tactical Operations Centre",
       "category": "Main Column",
       "minQty": 0,
@@ -618,24 +618,24 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"},
-		  {"qty": 1, "name": "M577","equipmentId": "usareur-centag-m577"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
+		  {"qty": 1, "name": "M577","equipmentId": "bundeswehr-centag-m577"}
       ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Communications"}
       ],
-      "unlocks": ["usareur-centag-mc-ambulance",
-"usareur-centag-mc-supply-truck",
-"usareur-centag-mc-ground-surveillance-radar-team",
-"usareur-centag-mc-electronic-warfare-team",
-"usareur-centag-mc-forward-air-controller"
+      "unlocks": ["bundeswehr-centag-mc-ambulance",
+"bundeswehr-centag-mc-supply-truck",
+"bundeswehr-centag-mc-ground-surveillance-radar-team",
+"bundeswehr-centag-mc-electronic-warfare-team",
+"bundeswehr-centag-mc-forward-air-controller"
       ],
       
       "options": []
         },
 {
-      "id": "usareur-centag-mc-forward-air-controller",
+      "id": "bundeswehr-centag-mc-forward-air-controller",
       "name": "Forward Air Controller",
       "category": "Main Column",
     "hiddenUntilUnlocked": true,
@@ -645,8 +645,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"},
-        {"qty": 1, "name": "M38 Jeep","equipmentId": "usareur-centag-m38-jeep"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
+        {"qty": 1, "name": "M38 Jeep","equipmentId": "bundeswehr-centag-m38-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -654,23 +654,23 @@
       ],
       "optionGroupLimits": [
 
-{ "options": ["usareur-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
+{ "options": ["bundeswehr-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "usareur-centag-mc-forward-air-controller-1",
+          "id": "bundeswehr-centag-mc-forward-air-controller-1",
           "name": "Replace M38 Jeep with M113",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M38 Jeep",  "equipmentId": "usareur-centag-m113" }  
+              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M38 Jeep",  "equipmentId": "bundeswehr-centag-m113" }  
             ]
           }
           ]
   },
 {
-      "id": "usareur-centag-mc-electronic-warfare-team",
+      "id": "bundeswehr-centag-mc-electronic-warfare-team",
       "name": "Electronic Warfare Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -680,7 +680,7 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"}
        ],
       "specialRules": [
         {"name": "Officer"},
@@ -688,41 +688,41 @@
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Choose vehicle","options": ["usareur-centag-mc-electronic-warfare-team-1", "usareur-centag-mc-electronic-warfare-team-2", "usareur-centag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
+{ "groupName": "Choose vehicle","options": ["bundeswehr-centag-mc-electronic-warfare-team-1", "bundeswehr-centag-mc-electronic-warfare-team-2", "bundeswehr-centag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
 
 ],
       "options": [
     {
-          "id": "usareur-centag-mc-electronic-warfare-team-1",
+          "id": "bundeswehr-centag-mc-electronic-warfare-team-1",
           "name": "Infantry Command Team rides in M577",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M577", "mode": "append","equipmentId": "usareur-centag-m577" }  
+              {"qty": 1, "name": "M577", "mode": "append","equipmentId": "bundeswehr-centag-m577" }  
             ]
           },
        {
-          "id": "usareur-centag-mc-electronic-warfare-team-2",
+          "id": "bundeswehr-centag-mc-electronic-warfare-team-2",
           "name": "Infantry Command Team rides in M113",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M113","mode": "append","equipmentId": "usareur-centag-m113" }
+              {"qty": 1, "name": "M113","mode": "append","equipmentId": "bundeswehr-centag-m113" }
           ]
             },
        {
-          "id": "usareur-centag-mc-electronic-warfare-team-3",
+          "id": "bundeswehr-centag-mc-electronic-warfare-team-3",
           "name": "Infantry Command Team rides in M1015",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M1015","mode": "append","equipmentId": "usareur-centag-m1015" }
+              {"qty": 1, "name": "M1015","mode": "append","equipmentId": "bundeswehr-centag-m1015" }
           ]
             }
           ]
 },
 {
-      "id": "usareur-centag-mc-ground-surveillance-radar-team",
+      "id": "bundeswehr-centag-mc-ground-surveillance-radar-team",
       "name": "Ground Surveillance Radar Team",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -732,30 +732,30 @@
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team with ground surveillance radar ","equipmentId": "usareur-centag-infantry-command-team"},
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "usareur-centag-m151-jeep" }
+        {"qty": 1, "name": "Infantry Command Team with ground surveillance radar ","equipmentId": "bundeswehr-centag-infantry-command-team"},
+        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep" }
        ],
       "specialRules": [
         {"name": "Officer"},{"name": "Ground Radar"}
       ],
 	"optionGroupLimits": [
-	{ "groupName": "Replace M151 Jeep with M113","options": ["usareur-centag-mc-ground-surveillance-radar-team-1"], "min": 0, "max": 1 }
+	{ "groupName": "Replace M151 Jeep with M113","options": ["bundeswehr-centag-mc-ground-surveillance-radar-team-1"], "min": 0, "max": 1 }
 	],
 	"options": [
 		{
-          "id": "usareur-centag-mc-ground-surveillance-radar-team-1",
+          "id": "bundeswehr-centag-mc-ground-surveillance-radar-team-1",
           "name": "M113",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "M113","mode": "modify", "replaces": "M151 Jeep", "equipmentId": "usareur-centag-m113" }
+              {"qty": 1, "name": "M113","mode": "modify", "replaces": "M151 Jeep", "equipmentId": "bundeswehr-centag-m113" }
           ]
             }
 	]
 	
 },
 {
-      "id": "usareur-centag-mc-supply-truck",
+      "id": "bundeswehr-centag-mc-supply-truck",
       "name": "Supply Truck",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -765,28 +765,28 @@
       "br": 0,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Truck", "equipmentId": "usareur-centag-supply-truck"}
+        {"qty": 1, "name": "Truck", "equipmentId": "bundeswehr-centag-supply-truck"}
        ],
       "specialRules": [
         {"name": "Resupply"}
       ],
 	"optionGroupLimits": [
-	{ "groupName": "Replace Truck with M548 Cargo Carrier","options": ["usareur-centag-mc-supply-truck-1"], "min": 0, "max": 1 }
+	{ "groupName": "Replace Truck with M548 Cargo Carrier","options": ["bundeswehr-centag-mc-supply-truck-1"], "min": 0, "max": 1 }
 	],
 	"options": [
 		{
-          "id": "usareur-centag-mc-ground-surveillance-radar-team-1",
+          "id": "bundeswehr-centag-mc-ground-surveillance-radar-team-1",
           "name": "M548 Cargo Carrier",
           "points": 4,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M548 Cargo Carrier","mode": "modify", "replaces": "Truck", "equipmentId": "usareur-centag-m548-cargo-carrier" }
+              {"qty": 1, "name": "M548 Cargo Carrier","mode": "modify", "replaces": "Truck", "equipmentId": "bundeswehr-centag-m548-cargo-carrier" }
           ]
             }
 	]
 },
 {
-      "id": "usareur-centag-mc-ambulance",
+      "id": "bundeswehr-centag-mc-ambulance",
       "name": "Ambulance",
       "category": "Main Column",
       "hiddenUntilUnlocked": true,
@@ -796,14 +796,14 @@
       "br": 0,
       "morale": "P",
       "unitComposition": [
-		  {"qty": 1, "name": "M113 Ambulance", "equipmentId": "usareur-centag-m113-ambulance"}
+		  {"qty": 1, "name": "M113 Ambulance", "equipmentId": "bundeswehr-centag-m113-ambulance"}
        ],
       "specialRules": [
         {"name": "Ambulance"}
       ]    
 },
 {
-      "id": "usareur-centag-mc-military-police-team",
+      "id": "bundeswehr-centag-mc-military-police-team",
       "name": "Military Police Team",
       "category": "Main Column",
       "minQty": 0,
@@ -812,8 +812,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "usareur-centag-m151-jeep"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
+        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -823,7 +823,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-mc-forward-observation-officer",
+      "id": "bundeswehr-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
       "category": "Main Column",
       "minQty": 0,
@@ -832,8 +832,8 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "usareur-centag-infantry-command-team" },
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "usareur-centag-m151-jeep"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
+        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -842,24 +842,24 @@
       
       "optionGroupLimits": [
 
-{ "options": ["usareur-centag-mc-forward-observation-officer-1"], "min": 0, "max": 1 }
+{ "options": ["bundeswehr-centag-mc-forward-observation-officer-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
-          "id": "usareur-centag-mc-forward-observation-officer-1",
+          "id": "bundeswehr-centag-mc-forward-observation-officer-1",
           "name": "Replace M151 Jeep with M113",
           "points": 6,
           "br": 1,
           
           "composition": [
-              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M151 Jeep","equipmentId": "usareur-centag-m113" }  
+              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M151 Jeep","equipmentId": "bundeswehr-centag-m113" }  
             ]
 		}
           ]
         },
 {
-      "id": "usareur-centag-mc-m901-itv-section",
+      "id": "bundeswehr-centag-mc-m901-itv-section",
       "name": "M901 ITV Section",
       "category": "Main Column",
       "minQty": 0,
@@ -868,7 +868,7 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "M901 ITV","equipmentId": "usareur-centag-m901-itv" }
+        {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
       ],
       "specialRules": [
         {"name": "Ambush"}
@@ -877,7 +877,7 @@
       "options": []
     },
 {
-      "id": "usareur-centag-mc-air-defence-battery",
+      "id": "bundeswehr-centag-mc-air-defence-battery",
       "name": "Air Defence Battery",
       "category": "Forward Screen Units",
       "minQty": 0,
@@ -887,8 +887,8 @@
 	  "morale": "P",
       "notes": "" ,
       "unitComposition": [
-         {"qty": 1, "name": "M48 Chaparral","equipmentId": "usareur-centag-m48-chaparral" },
-        {"qty": 1, "name": "M163 VAD","equipmentId": "usareur-centag-m163-vads" }
+         {"qty": 1, "name": "M48 Chaparral","equipmentId": "bundeswehr-centag-m48-chaparral" },
+        {"qty": 1, "name": "M163 VAD","equipmentId": "bundeswehr-centag-m163-vads" }
       ],
       "specialRules": [
         {"name": "AA"}
@@ -897,7 +897,7 @@
       "options": []
     },
 	 {
-      "id": "usareur-centag-mc-combat-engineering-vehicle",
+      "id": "bundeswehr-centag-mc-combat-engineering-vehicle",
       "name": "M728 CEV",
       "category": "Main Column",
       "minQty": 0,
@@ -906,7 +906,7 @@
       "br": 4,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "M728 CEV","equipmentId": "usareur-centag-m728-cev" }
+        {"qty": 1, "name": "M728 CEV","equipmentId": "bundeswehr-centag-m728-cev" }
       ],
       "specialRules": [
         {"name": "Engineer"}
@@ -915,7 +915,7 @@
       "options": []
     }, 
    {
-      "id": "usareur-centag-mc-107mm-mortar-battery",
+      "id": "bundeswehr-centag-mc-107mm-mortar-battery",
       "name": "107mm Mortar Battery", 
       "category": "Main Column",
       "minQty": 0,
@@ -925,7 +925,7 @@
       "morale": "",
       "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
       "unitComposition": [
-        {"qty": 4, "name": "107mm Mortar","equipmentId": "usareur-centag-107mm-mortar" }
+        {"qty": 4, "name": "107mm Mortar","equipmentId": "bundeswehr-centag-107mm-mortar" }
       ],
       "specialRules": [
         {"name": "Off-table"}
@@ -934,7 +934,7 @@
       "options": []
     }, 
     {
-      "id": "usareur-centag-mc-155mm-artillery-battery",
+      "id": "bundeswehr-centag-mc-155mm-artillery-battery",
       "name": "155mm Artillery Battery", 
       "category": "Main Column",
       "minQty": 0,
@@ -944,7 +944,7 @@
       "morale": "",
       "notes": "Requires a unit with the Artillery Spotter rule to use.",
       "unitComposition": [
-        {"qty": 6, "name": "155mm guns","equipmentId": "usareur-centag-155mm" }
+        {"qty": 6, "name": "155mm guns","equipmentId": "bundeswehr-centag-155mm" }
       ],
       "specialRules": [
         {"name": "Off-table"}
@@ -953,7 +953,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-counter-battery-fire-mission",
+      "id": "bundeswehr-centag-afs-counter-battery-fire-mission",
       "name": "Counter Battery Fire Mission (3+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -966,8 +966,8 @@
       "options": []
     },
 	  {
-      "id": "usareur-centag-afs-timed-155mm-artillery-strike",
-      "equipmentId": "usareur-centag-155mm", 
+      "id": "bundeswehr-centag-afs-timed-155mm-artillery-strike",
+      "equipmentId": "bundeswehr-centag-155mm", 
       "name": "Timed 155mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -982,8 +982,8 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-timed-155mm-copperhead-artillery-strike",
-      "equipmentId": "usareur-centag-155mm-copperhead", 
+      "id": "bundeswehr-centag-afs-timed-155mm-copperhead-artillery-strike",
+      "equipmentId": "bundeswehr-centag-155mm-copperhead", 
       "name": "Timed 155mm Copperhead Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -998,8 +998,8 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-timed-155mm-fascam-artillery-strike",
-      "equipmentId": "usareur-centag-155mm-fascam", 
+      "id": "bundeswehr-centag-afs-timed-155mm-fascam-artillery-strike",
+      "equipmentId": "bundeswehr-centag-155mm-fascam", 
       "name": "Timed 155mm FASCAM Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1014,8 +1014,8 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-timed-203mm-artillery-strike",
-      "equipmentId": "usareur-centag-203mm", 
+      "id": "bundeswehr-centag-afs-timed-203mm-artillery-strike",
+      "equipmentId": "bundeswehr-centag-203mm", 
       "name": "Timed 203mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1030,8 +1030,8 @@
       "options": []
     },
 	  {
-      "id": "usareur-centag-afs-timed-dpicm-rocket-strike",
-      "equipmentId": "usareur-centag-dpicm", 
+      "id": "bundeswehr-centag-afs-timed-dpicm-rocket-strike",
+      "equipmentId": "bundeswehr-centag-dpicm", 
       "name": "Timed DPICM Rocket Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1046,7 +1046,7 @@
       "options": []
     },
  {
-      "id": "usareur-centag-afs-timed-thunderbolt-ii-avenger-strafing-run",
+      "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-avenger-strafing-run",
       "name": "Timed Thunderbolt II Avenger Strafing Run", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1055,12 +1055,12 @@
       "morale": "",
       "notes": "A single strafing run (See A-10 special rules) with 30mm Gatling canon.",
       "unitComposition": [
-		  {"qty": 1, "name": "Thunderbolt II","equipmentId": " usareur-centag-a-10-thunderbolt-ii-gatling"}],
+		  {"qty": 1, "name": "Thunderbolt II","equipmentId": " bundeswehr-centag-a-10-thunderbolt-ii-gatling"}],
       "specialRules": [],
       "options": []
     },
     {
-      "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike",
+      "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike",
       "name": "Timed Thunderbolt II Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1069,43 +1069,43 @@
       "morale": "",
       "notes": "A single air strike by an A-10 Thunderbolt II armed with eight medium bombs or four Hydra70 multiple rocket pods (players choice).",
 		"optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-thunderbolt-ii-air-strike-1", "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2","usareur-centag-afs-timed-thunderbolt-ii-air-strike-3"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-1", "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2","bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-3"], "min": 0, "max": 1 }
       ],
       "unitComposition": [ ],
       "specialRules": [],
       
       "options": [
 		  {
-          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-1",
+          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-1",
           "name": "4 Hydra70 Rocket Pods",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-1" }
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-1" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2",
+          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2",
           "name": "8 Medium Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-2" }
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-thunderbolt-ii-air-strike-2",
+          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2",
           "name": "8 Medium Bombs (Paveway)",
           "points": 5,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "usareur-centag-a-10-thunderbolt-ii-2a" }
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2a" }
           ]
         }
 	  ]
     },
     {
-	"id": "usareur-centag-afs-timed-f4-phantom-air-strike",
+	"id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike",
       "name": "Timed F-4 Phantom Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1116,61 +1116,61 @@
       "unitComposition": [],
       "specialRules": [],
       "optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-f4-phantom-air-strike-1", "usareur-centag-afs-timed-f4-phantom-air-strike-1a", "usareur-centag-afs-timed-f4-phantom-air-strike-2", "usareur-centag-afs-timed-f4-phantom-air-strike-2a", "usareur-centag-afs-timed-f4-phantom-air-strike-3"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-f4-phantom-air-strike-1", "bundeswehr-centag-afs-timed-f4-phantom-air-strike-1a", "bundeswehr-centag-afs-timed-f4-phantom-air-strike-2", "bundeswehr-centag-afs-timed-f4-phantom-air-strike-2a", "bundeswehr-centag-afs-timed-f4-phantom-air-strike-3"], "min": 0, "max": 1 }
       ],
       "options": [
         {
-          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-1",
+          "id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike-1",
           "name": "4 Very Large Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" }
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-4-phantom-1" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-1a",
+          "id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike-1a",
           "name": "4 Very Large Bombs (Paveway)",
           "points": 5,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" }
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-4-phantom-1a" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-2",
+          "id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike-2",
           "name": "9 Large Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1" }
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-4-phantom-1" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-2a",
+          "id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike-2a",
           "name": "9 Large Bombs (Paveway)",
           "points": 5,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-1a" }
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-4-phantom-1a" }
           ]
         },
         {
-          "id": "usareur-centag-afs-timed-f4-phantom-air-strike-3",
+          "id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike-3",
           "name": "4 Cluster Bombs",
           "points": 0,
           "br": 0,
           
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-4-phantom-3"}
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-4-phantom-3"}
           ]
         }
       ]
     },
 	  {
-      "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike",
+      "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike",
       "name": "Timed F-15 Fighting Falcon Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1181,50 +1181,50 @@
       "unitComposition": [],
       "specialRules": [],
       "optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1a", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-2", "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-3"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1a", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-2", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-3"], "min": 0, "max": 1 }
       ],
       "options": [
         {
-          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1",
+          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1",
           "name": "4 Large Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-1" }
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1" }
           ]
         },
 		  {
-          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-1a",
+          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1a",
           "name": "4 Large Bombs (Paveway)",
           "points": 5,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "usareur-centag-f-16-fighting-falcon-1a" }
+              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1a" }
           ]
         },
 		   {
-          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-2",
+          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-2",
           "name": "4 Cluster Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-2" }
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-2" }
           ]
         },
 		   {
-          "id": "usareur-centag-afs-timed-f16-fighting-falcon-air-strike-3",
+          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-3",
           "name": "4 Hydra70 Rocket Pods",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "usareur-centag-f-16-fighting-falcon-3" }
+              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-3" }
           ]
         }
       ]
     },
 {
-      "id": "usareur-centag-afs-timed-maverick-air-to-surface-guided-missile-strike",
-      "equipmentId": "usareur-centag-maverick", 
+      "id": "bundeswehr-centag-afs-timed-maverick-air-to-surface-guided-missile-strike",
+      "equipmentId": "bundeswehr-centag-maverick", 
       "name": "Timed Maverick Air-to-Surface Guided Missile Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1241,7 +1241,7 @@
 
 	  
     {
-      "id": "usareur-centag-afs-combat-air-patrol",
+      "id": "bundeswehr-centag-afs-combat-air-patrol",
       "name": "Combat Air Patrol", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1255,7 +1255,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-interdiction-air-strike",
+      "id": "bundeswehr-centag-afs-interdiction-air-strike",
       "name": "Interdiction Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1269,7 +1269,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-counter-battery-air-strike-2+",
+      "id": "bundeswehr-centag-afs-counter-battery-air-strike-2+",
       "name": "Counter Battery Air Strike (2+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1283,7 +1283,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-off-table-sam-cover",
+      "id": "bundeswehr-centag-afs-off-table-sam-cover",
       "name": "Off-table SAM Cover", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1293,26 +1293,26 @@
       "morale": "",
       "notes": "1 Hawk AA missile battery deployed well behind the front lines of the battle area",
       "unitComposition": [
-		  {"qty": 1, "name": "Hawk Missile Battery","equipmentId": "usareur-centag-i-hawk"}
+		  {"qty": 1, "name": "Hawk Missile Battery","equipmentId": "bundeswehr-centag-i-hawk"}
 	  ],
       "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
       "optionGroupLimits": [
-	{ "groupName": "Upgrade to Patriot AA Battery","options": ["usareur-centag-afs-off-table-sam-cover-1"], "min": 0, "max": 1 }
+	{ "groupName": "Upgrade to Patriot AA Battery","options": ["bundeswehr-centag-afs-off-table-sam-cover-1"], "min": 0, "max": 1 }
 	],
       "options": [
         {
-          "id": "usareur-centag-afs-off-table-sam-cover-1",
+          "id": "bundeswehr-centag-afs-off-table-sam-cover-1",
           "name": "Patriot AA Battery",
           "points": 5,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Patriot AA Battery", "mode": "modify", "replaces": "Hawk Missile Battery","equipmentId": "usareur-centag-patriot" }  
+              {"qty": 1, "name": "Patriot AA Battery", "mode": "modify", "replaces": "Hawk Missile Battery","equipmentId": "bundeswehr-centag-patriot" }  
             ]
 		}
           ]
     },
 {
-      "id": "usareur-centag-afs-wild-weasel-counter-sam-air-strike",
+      "id": "bundeswehr-centag-afs-wild-weasel-counter-sam-air-strike",
       "name": "Wild Weasel Counter SAM Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1327,7 +1327,7 @@
     },
    
      {
-      "id": "usareur-centag-afs-cleared-for-chemical-attack",
+      "id": "bundeswehr-centag-afs-cleared-for-chemical-attack",
       "name": "Cleared for Chemical Attack", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1341,7 +1341,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-critical-battlefield",
+      "id": "bundeswehr-centag-afs-critical-battlefield",
       "name": "Critical Battlefield", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1355,7 +1355,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-afs-deployed-smoke-screen",
+      "id": "bundeswehr-centag-afs-deployed-smoke-screen",
       "name": "Deployed Smoke Screen", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1369,7 +1369,7 @@
       "options": []
     },
      {
-      "id": "usareur-centag-afs-vital-objective",
+      "id": "bundeswehr-centag-afs-vital-objective",
       "name": "Vital Objective", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1383,7 +1383,7 @@
       "options": []
     },
 	   {
-      "id": "usareur-centag-afs-reluctant-allies",
+      "id": "bundeswehr-centag-afs-reluctant-allies",
       "name": "Reluctant Allies", 
       "category": "Additional Fire Support",
       "minQty": 0,
@@ -1413,7 +1413,7 @@
       "options": []
     },
     {
-      "id": "usareur-centag-orr-additional-reinforcement-request",
+      "id": "bundeswehr-centag-orr-additional-reinforcement-request",
       "name": "Additional Reinforcement Request", 
       "category": "(Optional) Reinforcement Requests",
       "minQty": 0,
@@ -1428,43 +1428,43 @@
   ],
 "equipment": [ 
 { 
-    "equipmentId": "usareur-centag-m3-bradley-cfv", 
+    "equipmentId": "bundeswehr-centag-m3-bradley-cfv", 
     "type": "vehicle", 
     "vehicleName": "M3 Bradley CFV", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
-    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "usareur-centag-25mm-ac" },{"weapon": "TOW (6)", "mount": "Turret", "equipmentId": "usareur-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-25mm-ac" },{"weapon": "TOW (6)", "mount": "Turret", "equipmentId": "bundeswehr-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": [] 
   },
 { 
-    "equipmentId": "usareur-centag-m60a1-rise-patton", 
+    "equipmentId": "bundeswehr-centag-m60a1-rise-patton", 
     "type": "vehicle", 
     "vehicleName": "M60A1 RISE Patton", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "bundeswehr-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
     "specialRules": [] 
   },
 { 
-    "equipmentId": "usareur-centag-m60a3-patton", 
+    "equipmentId": "bundeswehr-centag-m60a3-patton", 
     "type": "vehicle", 
     "vehicleName": "M60A3 Patton", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "bundeswehr-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Sights"] 
   },
 { 
-    "equipmentId": "usareur-centag-m1-abrams", 
+    "equipmentId": "bundeswehr-centag-m1-abrams", 
     "type": "vehicle", 
     "vehicleName": "M1 Abrams", 
      "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 9, "Side": 6, "Rear": 4}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "usareur-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "bundeswehr-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Gunnery","Advanced Sights"] 
   },
 { 
-    "equipmentId": "usareur-centag-m113", 
+    "equipmentId": "bundeswehr-centag-m113", 
     "type": "vehicle", 
     "vehicleName": "M113", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1473,7 +1473,7 @@
     "specialRules": ["Capacity 2"] 
   },
 { 
-    "equipmentId": "usareur-centag-m577", 
+    "equipmentId": "bundeswehr-centag-m577", 
     "type": "vehicle", 
     "vehicleName": "M577", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1482,7 +1482,7 @@
     "specialRules": ["Capacity 1","Communications"] 
   },
 { 
-    "equipmentId": "usareur-centag-m113-ambulance", 
+    "equipmentId": "bundeswehr-centag-m113-ambulance", 
     "type": "vehicle", 
     "vehicleName": "M113 Ambulance", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1491,16 +1491,16 @@
     "specialRules": ["Ambulance"] 
   },
 { 
-    "equipmentId": "usareur-centag-m901-itv", 
+    "equipmentId": "bundeswehr-centag-m901-itv", 
     "type": "vehicle", 
     "vehicleName": "M901 ITV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "iTOW (6)", "mount": "Turret", "equipmentId": "usareur-centag-itow"}],
+    "weapons": [{"weapon": "iTOW (6)", "mount": "Turret", "equipmentId": "bundeswehr-centag-itow"}],
     "specialRules": ["Ambush","ATGM"] 
   },
 	{ 
-    "equipmentId": "usareur-centag-supply-truck", 
+    "equipmentId": "bundeswehr-centag-supply-truck", 
     "type": "vehicle", 
     "vehicleName": "Supply Truck", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1508,7 +1508,7 @@
     "specialRules": ["Capacity 4"] 
   },
 { 
-    "equipmentId": "usareur-centag-m548-cargo-carrier", 
+    "equipmentId": "bundeswehr-centag-m548-cargo-carrier", 
     "type": "vehicle", 
     "vehicleName": "M548 Cargo Carrier", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1517,7 +1517,7 @@
     "specialRules": ["Resupply"] 
   },
 { 
-    "equipmentId": "usareur-centag-m1015", 
+    "equipmentId": "bundeswehr-centag-m1015", 
     "type": "vehicle", 
     "vehicleName": "M1015 with AN/MLQ-34 TACJAM", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1526,16 +1526,16 @@
     "specialRules": ["Electronic Warfare"] 
   },
 { 
-    "equipmentId": "usareur-centag-m2-bradley-ifv", 
+    "equipmentId": "bundeswehr-centag-m2-bradley-ifv", 
     "type": "vehicle", 
     "vehicleName": "M2 Bradley IFV", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
-    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "usareur-centag-25mm-ac" },{"weapon": "TOW (2)", "mount": "Turret", "equipmentId": "usareur-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-25mm-ac" },{"weapon": "TOW (2)", "mount": "Turret", "equipmentId": "bundeswehr-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
     "specialRules": ["Capacity 1"] 
   },
 { 
-    "equipmentId": "usareur-centag-m60-avlb", 
+    "equipmentId": "bundeswehr-centag-m60-avlb", 
     "type": "vehicle", 
     "vehicleName": "M60 AVLB", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1544,7 +1544,7 @@
     "specialRules": ["Bridging"] 
   },
 { 
-    "equipmentId": "usareur-centag-m570-arv", 
+    "equipmentId": "bundeswehr-centag-m570-arv", 
     "type": "vehicle", 
     "vehicleName": "M578 ARV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1553,7 +1553,7 @@
     "specialRules": ["Repair","Recovery"] 
   },
   { 
-    "equipmentId": "usareur-centag-m88a1-arv", 
+    "equipmentId": "bundeswehr-centag-m88a1-arv", 
     "type": "vehicle", 
     "vehicleName": "M88A1 ARV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1562,16 +1562,16 @@
     "specialRules": ["Repair","Recovery"] 
   },
    { 
-    "equipmentId": "usareur-centag-m728-cev", 
+    "equipmentId": "bundeswehr-centag-m728-cev", 
     "type": "vehicle", 
     "vehicleName": "M728 CEV", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
-    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "usareur-centag-165mml9"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
+    "weapons": [{"weapon": "165mmL9", "mount": "Turret","equipmentId": "bundeswehr-centag-165mml9"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Turret", "rof": "Medium", "range": 30}],
     "specialRules": ["Engineer"] 
   },
   { 
-    "equipmentId": "usareur-centag-m163-vads", 
+    "equipmentId": "bundeswehr-centag-m163-vads", 
     "type": "vehicle", 
     "vehicleName": "M163 VADS", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
@@ -1580,25 +1580,25 @@
     "specialRules": ["AA"] 
   },
   { 
-    "equipmentId": "usareur-centag-m48-chaparral", 
+    "equipmentId": "bundeswehr-centag-m48-chaparral", 
     "type": "vehicle", 
     "vehicleName": "M48 Chaparral", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 0, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "Chaparral (4)", "mount": "Turrent", "equipmentId": "usareur-centag-chaparral"}],
+    "weapons": [{"weapon": "Chaparral (4)", "mount": "Turrent", "equipmentId": "bundeswehr-centag-chaparral"}],
     "specialRules": ["AA"] 
   },
   { 
-    "equipmentId": "usareur-centag-oh-58-kiowa", 
+    "equipmentId": "bundeswehr-centag-oh-58-kiowa", 
     "type": "helicopter", 
     "helicopterName": "OH-58 Kiowa", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
-    "weapons": [{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "usareur-centag-hydra70" }], 
+    "weapons": [{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "bundeswehr-centag-hydra70" }], 
     "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
   },
 { 
-    "equipmentId": "usareur-centag-oh-6-cayuse", 
+    "equipmentId": "bundeswehr-centag-oh-6-cayuse", 
     "type": "helicopter", 
     "helicopterName": "OH-68 Cayuse", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1607,7 +1607,7 @@
     "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
   },
 { 
-    "equipmentId": "usareur-centag-uh-1-huey", 
+    "equipmentId": "bundeswehr-centag-uh-1-huey", 
     "type": "helicopter", 
     "helicopterName": "UH-1 Huey", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1616,16 +1616,16 @@
     "specialRules": ["Capacity 2", "Helicopter"] 
   },
 { 
-    "equipmentId": "usareur-centag-ah-1s-cobra", 
+    "equipmentId": "bundeswehr-centag-ah-1s-cobra", 
     "type": "helicopter", 
     "helicopterName": "AH-1S Cobra", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
-    "weapons": [{"weapon": "20mm Gatling", "mount": "Hull", "rof": "High*", "range": 30},{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "usareur-centag-hydra70" },{"weapon": "iTOW (2)", "mount": "Turret", "equipmentId": "usareur-centag-itow"}], 
+    "weapons": [{"weapon": "20mm Gatling", "mount": "Hull", "rof": "High*", "range": 30},{"weapon": "2 Hydra70 Rocket Pods (4)", "mount": "Hull","equipmentId": "bundeswehr-centag-hydra70" },{"weapon": "iTOW (2)", "mount": "Turret", "equipmentId": "bundeswehr-centag-itow"}], 
     "specialRules": ["ATGM", "Helicopter"] 
   },
 { 
-    "equipmentId": "usareur-centag-ch-47-chinook", 
+    "equipmentId": "bundeswehr-centag-ch-47-chinook", 
     "type": "helicopter", 
     "helicopterName": "CH-47 Chinook", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
@@ -1634,112 +1634,112 @@
     "specialRules": ["Capacity 8","Helicopter"] 
   },
 	{ 
-    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-gatling", 
+    "equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-gatling", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["30mm Avenger Cannon"] 
   },
 { 
-    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-1", 
+    "equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-1", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Hydra70 Multiple Rocket Pods"] 
   },
   { 
-    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-2", 
+    "equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["8 Medium Bombs"] 
   },
 	 { 
-    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-2a", 
+    "equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2a", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["8 Medium Bombs (Paveway)"] 
   },
 { 
-    "equipmentId": "usareur-centag-a-10-thunderbolt-ii-3", 
+    "equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-3", 
     "type": "aircraft", 
     "aircraftName": "A10 Thunderbolt II (Warthog)", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Maverick guided Missiles (Off Table)"] 
   },
 { 
-    "equipmentId": "usareur-centag-f-4-phantom-1", 
+    "equipmentId": "bundeswehr-centag-f-4-phantom-1", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Very Large Bombs"] 
   },
 	{ 
-    "equipmentId": "usareur-centag-f-4-phantom-1a", 
+    "equipmentId": "bundeswehr-centag-f-4-phantom-1a", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Very Large Bombs"] 
   },
   { 
-    "equipmentId": "usareur-centag-f-4-phantom-2", 
+    "equipmentId": "bundeswehr-centag-f-4-phantom-2", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["9 Large Bombs"] 
   },
 	  { 
-    "equipmentId": "usareur-centag-f-4-phantom-2a", 
+    "equipmentId": "bundeswehr-centag-f-4-phantom-2a", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["9 Large Bombs"] 
   },
 { 
-    "equipmentId": "usareur-centag-f-4-phantom-3", 
+    "equipmentId": "bundeswehr-centag-f-4-phantom-3", 
     "type": "aircraft", 
     "aircraftName": "F-4 Phantom", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Cluster Bombs"] 
   },
 { 
-    "equipmentId": "usareur-centag-f-16-fighting-falcon-1", 
+    "equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1", 
     "type": "aircraft", 
     "aircraftName": "F-16 Fighting Falcon", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Large Bombs"] 
   },
 	{ 
-    "equipmentId": "usareur-centag-f-16-fighting-falcon-1a", 
+    "equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1a", 
     "type": "aircraft", 
     "aircraftName": "F-16 Fighting Falcon", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Large Bombs (Paveway)"] 
   },
   { 
-    "equipmentId": "usareur-centag-f-16-fighting-falcon-2", 
+    "equipmentId": "bundeswehr-centag-f-16-fighting-falcon-2", 
     "type": "aircraft", 
     "aircraftName": "F-16 Fighting Falcon", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Hydra70 Multiple Rocket Pods"] 
   },
 { 
-    "equipmentId": "usareur-centag-f-16-fighting-falcon-3", 
+    "equipmentId": "bundeswehr-centag-f-16-fighting-falcon-3", 
     "type": "aircraft", 
     "aircraftName": "F-16 Fighting Falcon", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Maverick guided Missiles (Off Table)"] 
   },
 { 
-    "equipmentId": "usareur-centag-f-15-eagle-3", 
+    "equipmentId": "bundeswehr-centag-f-15-eagle-3", 
     "type": "aircraft", 
     "aircraftName": "F-15 Eagle", 
     "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
     "weapons": ["4 Maverick guided Missiles (Off Table)"] 
   },
 	 { 
-    "equipmentId": "usareur-centag-m38-jeep", 
+    "equipmentId": "bundeswehr-centag-m38-jeep", 
     "type": "vehicle", 
     "vehicleName": "M38 Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1747,7 +1747,7 @@
     "specialRules": ["Capacity 1"] 
   },
    { 
-    "equipmentId": "usareur-centag-m151-jeep", 
+    "equipmentId": "bundeswehr-centag-m151-jeep", 
     "type": "vehicle", 
     "vehicleName": "M151 Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1755,7 +1755,7 @@
     "specialRules": ["Capacity 1"] 
   },
 	{ 
-    "equipmentId": "usareur-centag-m718-jeep-ambulance", 
+    "equipmentId": "bundeswehr-centag-m718-jeep-ambulance", 
     "type": "vehicle", 
     "vehicleName": "M718 Jeep Ambulance", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1763,25 +1763,25 @@
     "specialRules": ["Ambulance"] 
   },
 	 { 
-    "equipmentId": "usareur-centag-m151-jeep-tow", 
+    "equipmentId": "bundeswehr-centag-m151-jeep-tow", 
     "type": "vehicle", 
     "vehicleName": "M151 Jeep TOW (3)", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"], 
-    "weapons": [{"weapon": "TOW", "mount": "Hull","equipmentId": "usareur-centag-tow" }]
+    "weapons": [{"weapon": "TOW", "mount": "Hull","equipmentId": "bundeswehr-centag-tow" }]
   },
     { 
-    "equipmentId": "usareur-centag-m825-mg", 
+    "equipmentId": "bundeswehr-centag-m825-mg", 
     "type": "vehicle", 
     "vehicleName": "M825 Jeep with MG", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
-      "weapons": [{"weapon": "M40 Recoiless Rifle", "mount": "Hull", "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle"}],
+      "weapons": [{"weapon": "M40 Recoiless Rifle", "mount": "Hull", "equipmentId": "bundeswehr-centag-m40-106mm-recoiless-rifle"}],
     "specialRules": ["Capacity 1"] 
   },
      { 
-    "equipmentId": "usareur-centag-m825-m40", 
+    "equipmentId": "bundeswehr-centag-m825-m40", 
     "type": "vehicle", 
     "vehicleName": "M825 Jeep with MG", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1790,7 +1790,7 @@
     "specialRules": ["Capacity 1"] 
   },
  { 
-    "equipmentId": "usareur-centag-m809-heavy-truck", 
+    "equipmentId": "bundeswehr-centag-m809-heavy-truck", 
     "type": "vehicle", 
     "vehicleName": "M809 Heavy Truck", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1798,7 +1798,7 @@
     "specialRules": ["Capacity 4"] 
   },
   { 
-    "equipmentId": "usareur-centag-m809-heavy-truck-pontoon", 
+    "equipmentId": "bundeswehr-centag-m809-heavy-truck-pontoon", 
     "type": "vehicle", 
     "vehicleName": "M809 Heavy Truck (Pontoon Bridge)", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
@@ -1806,156 +1806,156 @@
     "specialRules": ["1 Pontoon Bridge Section"] 
   },
 { 
-    "equipmentId": "usareur-centag-20mm-gatling", 
+    "equipmentId": "bundeswehr-centag-20mm-gatling", 
     "type": "weapon", 
     "weaponName": "20mm Gatling", 
     "ammo": [{"AP": "2,2,1,-,-"}] 
   },
 { 
-    "equipmentId": "usareur-centag-25mm-ac", 
+    "equipmentId": "bundeswehr-centag-25mm-ac", 
     "type": "weapon", 
     "weaponName": "25mm Autocannon", 
     "ammo": [{"AP": "2,2,1,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
   },
 { 
-    "equipmentId": "usareur-centag-30mm-gatling", 
+    "equipmentId": "bundeswehr-centag-30mm-gatling", 
     "type": "weapon", 
     "weaponName": "30mm Gatling", 
     "ammo": [{"AP": "3,3,2,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
   },
  { 
-    "equipmentId": "usareur-centag-105mml52", 
+    "equipmentId": "bundeswehr-centag-105mml52", 
     "type": "weapon", 
     "weaponName": "105mmL52", 
     "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Light, 3,3,3,3,3"}] 
   },
  { 
-    "equipmentId": "usareur-centag-105mml60", 
+    "equipmentId": "bundeswehr-centag-105mml60", 
     "type": "weapon", 
     "weaponName": "105mmL60", 
     "ammo": [{"AP": "8,8,7,6,5"}, {"HE": "Light, 3,3,3,3,3"}] 
   },
 { 
-    "equipmentId": "usareur-centag-165mml9", 
+    "equipmentId": "bundeswehr-centag-165mml9", 
     "type": "weapon", 
     "weaponName": "165mmL9", 
     "ammo": [{"HE": "Light, 5,5,5,5,5"}] 
   },
 { 
-    "equipmentId": "usareur-centag-m40-106mm-recoiless-rifle", 
+    "equipmentId": "bundeswehr-centag-m40-106mm-recoiless-rifle", 
     "type": "weapon", 
     "weaponName": "M40 106mm Recoiless Rifle", 
     "ammo": [{"AP": "3,3,3,3,-"}] 
   },
 { 
-    "equipmentId": "usareur-centag-dragon", 
+    "equipmentId": "bundeswehr-centag-dragon", 
     "type": "weapon", 
     "weaponName": "Dragon", 
     "ammo": [{"AP": "6,6,6,-,-"}], 
     "notes": "Under 10\" the missile has no effect"
   },
 { 
-    "equipmentId": "usareur-centag-m72-law", 
+    "equipmentId": "bundeswehr-centag-m72-law", 
     "type": "weapon", 
     "weaponName": "M72 LAW", 
     "ammo": [{"AP": "4,-,-,-,-"}] 
   },
   { 
-    "equipmentId": "usareur-centag-tow", 
+    "equipmentId": "bundeswehr-centag-tow", 
     "type": "weapon", 
     "weaponName": "TOW", 
     "ammo": [{"AP": "8,8,8,8,8"}], 
     "notes": "Under 10\" the missile has no effect"
   },
   { 
-    "equipmentId": "usareur-centag-itow", 
+    "equipmentId": "bundeswehr-centag-itow", 
     "type": "weapon", 
     "weaponName": "iTOW", 
     "ammo": [{"AP": "9,9,9,9,9"}], 
     "notes": "Under 10\" the missile has no effect"
   },
 { 
-    "equipmentId": "usareur-centag-maverick", 
+    "equipmentId": "bundeswehr-centag-maverick", 
     "type": "weapon", 
     "weaponName": "Maverick", 
     "ammo": [{"AP": "-,-,-,-,10"}], 
     "notes": "Maverick attacks the target's rear (actually top) armour value"
   },
   { 
-    "equipmentId": "usareur-centag-hydra70", 
+    "equipmentId": "bundeswehr-centag-hydra70", 
     "type": "weapon", 
     "weaponName": "Hydra70", 
     "ammo": [{"HE": "Various, 2,2,2,2,2"}], 
     "notes": "Maverick attacks the target's rear (actually top) armour value"
   },
  {
-   "equipmentId": "usareur-centag-redeye", 
+   "equipmentId": "bundeswehr-centag-redeye", 
     "type": "weapon", 
     "weaponName": "Redeye", 
     "ammo": [{"HE": "Light, -,-,-,-,-"}]
   },
    {
-   "equipmentId": "usareur-centag-stinger", 
+   "equipmentId": "bundeswehr-centag-stinger", 
     "type": "weapon", 
     "weaponName": "Stinger", 
     "ammo": [{"HE": "Medium, -,-,-,-,-"}]
   },
   {
-   "equipmentId": "usareur-centag-chaparral", 
+   "equipmentId": "bundeswehr-centag-chaparral", 
     "type": "weapon", 
     "weaponName": "Chaparral", 
     "ammo": [{"HE": "Medium, -,-,-,-,-"}]
   },
    {
-   "equipmentId": "usareur-centag-i-hawk", 
+   "equipmentId": "bundeswehr-centag-i-hawk", 
     "type": "weapon", 
     "weaponName": "I Hawk", 
     "ammo": [{"HE": "Heavy, -,-,-,-,-"}]
   },
 {
-   "equipmentId": "usareur-centag-patriot", 
+   "equipmentId": "bundeswehr-centag-patriot", 
     "type": "weapon", 
     "weaponName": "Patriot", 
     "ammo": [{"HE": "Very Heavy, -,-,-,-,-"}]
   },
    { 
-    "equipmentId": "usareur-centag-107mm-mortar", 
+    "equipmentId": "bundeswehr-centag-107mm-mortar", 
     "type": "weapon", 
     "weaponName": "107mm Mortar", 
     "ammo": [{"HE": "Light, 2,2,2,2,2"}] 
   },
  { 
-    "equipmentId": "usareur-centag-105mm", 
+    "equipmentId": "bundeswehr-centag-105mm", 
     "type": "weapon", 
     "weaponName": "105mm", 
     "ammo": [{"HE": "Medium, 3,3,3,3,3"}] 
   },
 { 
-    "equipmentId": "usareur-centag-155mm", 
+    "equipmentId": "bundeswehr-centag-155mm", 
     "type": "weapon", 
     "weaponName": "155mm", 
     "ammo": [{"HE": "Heavy, 5,5,5,5,5"}] 
   },
   { 
-    "equipmentId": "usareur-centag-155mm-copperhead", 
+    "equipmentId": "bundeswehr-centag-155mm-copperhead", 
     "type": "weapon", 
     "weaponName": "155mm Copperhead", 
     "ammo": [{"HE": "Light, 6,6,6,6,6"}] 
   },
 { 
-    "equipmentId": "usareur-centag-175mm", 
+    "equipmentId": "bundeswehr-centag-175mm", 
     "type": "weapon", 
     "weaponName": "175mm", 
     "ammo": [{"HE": "Heavy, 6,6,6,6,6"}] 
   },
   { 
-    "equipmentId": "usareur-centag-203mm", 
+    "equipmentId": "bundeswehr-centag-203mm", 
     "type": "weapon", 
     "weaponName": "203mm", 
     "ammo": [{"HE": "Very Heavy, 7,7,7,7,7"}] 
   },
    { 
-    "equipmentId": "usareur-centag-dpicm", 
+    "equipmentId": "bundeswehr-centag-dpicm", 
     "type": "weapon", 
     "weaponName": "DPICM", 
     "ammo": [{"HE": "Heavy, 2,2,2,2,2"}],
@@ -1963,71 +1963,71 @@
   },
 
 { 
-    "equipmentId": "usareur-centag-mg-fire-team", 
+    "equipmentId": "bundeswehr-centag-mg-fire-team", 
     "type": "infantry", 
     "infantryName": "MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (2)", "equipmentId": "usareur-centag-m72-law" }] 
+    "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (2)", "equipmentId": "bundeswehr-centag-m72-law" }] 
   },
 	
 { 
-    "equipmentId": "usareur-centag-anti-tank-fire-team", 
+    "equipmentId": "bundeswehr-centag-anti-tank-fire-team", 
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
 { 
-    "equipmentId": "usareur-centag-anti-tank-fire-team-dragon", 
+    "equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon", 
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-	"weapons": [{"rof": "Low", "range": 20},{"weapon": "Dragon ATGM (3)", "equipmentId": "usareur-centag-dragon" }]
+	"weapons": [{"rof": "Low", "range": 20},{"weapon": "Dragon ATGM (3)", "equipmentId": "bundeswehr-centag-dragon" }]
   },
 { 
-    "equipmentId": "usareur-centag-mechanised-infantry-fire-team", 
+    "equipmentId": "bundeswehr-centag-mechanised-infantry-fire-team", 
     "type": "infantry", 
     "infantryName": "Mechanised Infantry Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Medium", "range": 30}, {"weapon": "Dragon ATGM (2)", "equipmentId": "usareur-centag-dragon" },{"weapon": "M72A2 LAW (1)", "equipmentId": "usareur-centag-m72-law" }]  
+    "weapons": [{"rof": "Medium", "range": 30}, {"weapon": "Dragon ATGM (2)", "equipmentId": "bundeswehr-centag-dragon" },{"weapon": "M72A2 LAW (1)", "equipmentId": "bundeswehr-centag-m72-law" }]  
   },
   { 
-    "equipmentId": "usareur-centag-infantry-command-team", 
+    "equipmentId": "bundeswehr-centag-infantry-command-team", 
     "type": "infantry", 
     "infantryName": "Infantry Command Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
   { 
-    "equipmentId": "usareur-centag-infantry-Weapons-team-no-weapon", 
+    "equipmentId": "bundeswehr-centag-infantry-Weapons-team-no-weapon", 
     "type": "infantry", 
     "infantryName": "Infantry Command Team (without weapon)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 20}] 
   },
 { 
-    "equipmentId": "usareur-centag-infantry-sniper-team", 
+    "equipmentId": "bundeswehr-centag-infantry-sniper-team", 
     "type": "infantry", 
     "infantryName": "Infantry Sniper Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
 { 
-    "equipmentId": "usareur-centag-vehicle-mg-ch", 
+    "equipmentId": "bundeswehr-centag-vehicle-mg-ch", 
     "type": "infantry", 
     "infantryName": "Vehicle MG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Low", "range": 30}] 
   },
   { 
-    "equipmentId": "usareur-centag-vehicle-mg-ptd", 
+    "equipmentId": "bundeswehr-centag-vehicle-mg-ptd", 
     "type": "infantry", 
     "infantryName": "Vehicle MG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 40}] 
   },
   { 
-    "equipmentId": "usareur-centag-vehicle-multiple-mg", 
+    "equipmentId": "bundeswehr-centag-vehicle-multiple-mg", 
     "type": "infantry", 
     "infantryName": "Multiple MG", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
