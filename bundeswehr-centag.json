@@ -1528,7 +1528,7 @@
     "vehicleName": "Marder 1A1", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
     "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-20mm-ac" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],{"weapon": "MILAN (2)", "mount": "Turret","equipmentId": "bundeswehr-centag-milan" },
+    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-20mm-ac" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MILAN (2)", "mount": "Turret","equipmentId": "bundeswehr-centag-milan" }],
     "specialRules": ["Advanced Gunnery"] 
   },
 { 
@@ -1652,7 +1652,7 @@
 { 
     "equipmentId": "bundeswehr-centag-ch-53g", 
     "type": "helicopter", 
-    "helicopterName": "CH 53G, 
+    "helicopterName": "CH 53G", 
     "movement": [{"cat": "Helo", "move": "60\"/60\""}],
     "armour": "Soft Skin", 
     "weapons": [{"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}], 
