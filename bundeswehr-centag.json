@@ -1426,15 +1426,29 @@
       "options": []
     }  
   ],
-"equipment": [ 
+
+	
+	
+	
+	
+	"equipment": [ 
 { 
-    "equipmentId": "bundeswehr-centag-m3-bradley-cfv", 
+    "equipmentId": "bundeswehr-centag-kurz", 
     "type": "vehicle", 
-    "vehicleName": "M3 Bradley CFV", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 2, "Side": 1, "Rear": 1}], 
-    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-25mm-ac" },{"weapon": "TOW (6)", "mount": "Turret", "equipmentId": "bundeswehr-centag-tow"},{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
-    "specialRules": [] 
+    "vehicleName": "Kurz", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-25mm-ac" }],
+    "specialRules": ["Scout","Capacity 1"] 
+  },
+{ 
+    "equipmentId": "bundeswehr-centag-luchs", 
+    "type": "vehicle", 
+    "vehicleName": "luchs", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "bundeswehr-centag-25mm-ac" }],
+    "specialRules": ["Scout","Capacity 1"] 
   },
 { 
     "equipmentId": "bundeswehr-centag-m60a1-rise-patton", 
