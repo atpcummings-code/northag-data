@@ -303,7 +303,8 @@
       "specialRules": [
         {"name": "Sniper"},
          {"name": "Behind Enemy Lines"},
-         {"name": "Forward Deployed"}
+         {"name": "Forward Deployed"},
+		  {"name": "Ambush"}
       ],
       
       "options": []
