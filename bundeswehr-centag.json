@@ -78,14 +78,14 @@
           "name": "Raketen Jagdpanzer 2",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","compositionMode": "replace" }]
+         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","mode": "replace" }]
           },
 			 {
           "id": "bundeswehr-centag-fsu-panzerjaeger-section-2",
           "name": "Jaguar 1",
           "points": 16,
           "br": 0,
-         "composition": [{"qty": 2, "name": "jaguar 1","equipmentId": "bundeswehr-centag-jaguar-1","compositionMode": "replace" }
+         "composition": [{"qty": 2, "name": "jaguar 1","equipmentId": "bundeswehr-centag-jaguar-1","mode": "replace" }
 		 ]
 
     }
@@ -240,14 +240,14 @@
           "name": "Leopard 1A3",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","compositionMode": "replace" }]
+         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","mode": "replace" }]
     },
 		  {
           "id": "bundeswehr-centag-fsu-leopard-tank-platoon-2",
           "name": "Leopard 1A4",
           "points": 28,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","compositionMode": "replace" }],
+         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     },
 		   {
@@ -255,7 +255,7 @@
           "name": "Leopard 2",
           "points": 8,
           "br": -2,
-         "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","compositionMode": "replace" }],
+         "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
@@ -305,7 +305,7 @@
           "name": "Marder Roland",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "bundeswehr-centag-roland","compositionMode": "replace" }]
+         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "bundeswehr-centag-roland","mode": "replace" }]
     }
     	  ]
 },
@@ -483,14 +483,14 @@
           "name": "Leopard 1A3",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","compositionMode": "replace" }]
+         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","mode": "replace" }]
     },
 		  {
           "id": "bundeswehr-centag-vu-leopard-tank-platoon-2",
           "name": "Leopard 1A4",
           "points": 28,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","compositionMode": "replace" }],
+         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     },
 		   {
@@ -498,7 +498,7 @@
           "name": "Leopard 2",
           "points": 80,
           "br": 4,
-         "composition": [{"qty": 4, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","compositionMode": "replace" }],
+         "composition": [{"qty": 4, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
@@ -544,7 +544,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","compositionMode": "append" }
+			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","mode": "append" }
 						]
     },
 		  {
@@ -554,7 +554,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","compositionMode": "append" }
+			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","mode": "append" }
 						]
     },
 		  {
@@ -564,7 +564,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","compositionMode": "append" }
+			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","mode": "append" }
 						]
     },
 		  {
@@ -574,7 +574,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","compositionMode": "append" }
+			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "append" }
 						]
     }
 	  ]
@@ -604,14 +604,14 @@
           "name": "Leopard 1A3",
           "points": 8,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","compositionMode": "replace" }]
+         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","mode": "replace" }]
     },
 		  {
           "id": "bundeswehr-centag-mc-leopard-tank-platoon-2",
           "name": "Leopard 1A4",
           "points": 28,
           "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","compositionMode": "replace" }],
+         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
@@ -658,7 +658,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","compositionMode": "append" }
+			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","mode": "append" }
 						]
     },
 		  {
@@ -668,7 +668,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","compositionMode": "append" }
+			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","mode": "append" }
 						]
     },
 		  {
@@ -678,7 +678,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","compositionMode": "append" }
+			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","mode": "append" }
 						]
     },
 		  {
@@ -688,7 +688,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","compositionMode": "append" }
+			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "append" }
 						]
     },
 		  {
@@ -740,7 +740,7 @@
           "name": "Upgrade all M60A1 RISE to M60A3s",
           "points": 25,
           "br": 0,
-         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
+         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","mode": "replace" }],
 		 "addSpecialRules": ["Advanced Sights"]
     }
 	  ]
