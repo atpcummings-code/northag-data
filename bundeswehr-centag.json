@@ -252,7 +252,7 @@
     },
 		   {
           "id": "bundeswehr-centag-fsu-leopard-tank-platoon-3",
-          "name": "Leopard 1A4",
+          "name": "Leopard 2",
           "points": 8,
           "br": -2,
          "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","compositionMode": "replace" }],
@@ -448,7 +448,7 @@
 {
       "id": "bundeswehr-centag-fsu-fortified-building",
       "name": "Fortified Building",
-      "category": "Forward Screen Units",
+      "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 4,
       "points": 20,
@@ -458,7 +458,106 @@
       "specialRules": [],
       "options": []
     },
+{
+      "id": "bundeswehr-centag-vu-leopard-tank-platoon",
+      "name": "Leopard Tank Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 120,
+      "br": 12,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 4, "name": "Leopard 1A1A1","equipmentId": "bundeswehr-centag-leopard-1a1a1" }
+      ],
+      "specialRules": [
+		  {"name": "Advanced Sights"}
+      ],
+      "optionGroupLimits": [
+{ "groupName": "Replace all 1A1A1s with:","options": ["bundeswehr-centag-vu-leopard-tank-platoon-1","bundeswehr-centag-vu-leopard-tank-platoon-2","bundeswehr-centag-vu-leopard-tank-platoon-3"], "min": 0, "max": 1 }
 
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-vu-leopard-tank-platoon-1",
+          "name": "Leopard 1A3",
+          "points": 8,
+          "br": 0,
+         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "bundeswehr-centag-leopard-1a3","compositionMode": "replace" }]
+    },
+		  {
+          "id": "bundeswehr-centag-vu-leopard-tank-platoon-2",
+          "name": "Leopard 1A4",
+          "points": 28,
+          "br": 0,
+         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "bundeswehr-centag-leopard-1a4","compositionMode": "replace" }],
+		 "addSpecialRules": ["Advanced Sights"]
+    },
+		   {
+          "id": "bundeswehr-centag-vu-leopard-tank-platoon-3",
+          "name": "Leopard 2",
+          "points": 80,
+          "br": 4,
+         "composition": [{"qty": 4, "name": "Leopard 2","equipmentId": "bundeswehr-centag-leopard-2","compositionMode": "replace" }],
+		 "addSpecialRules": ["Advanced Sights"]
+    }
+	  ]
+},
+{
+      "id": "bundeswehr-centag-vu-panzer-grenadier-platoon",
+      "name": "Dismounted Panzer Grenadier Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 49,
+      "br": 8,
+      "morale": "C",
+      "unitComposition": [
+        {
+          "qty": 3,
+          "name": "Machine Gun Fire Teams",
+          "equipmentId": "bundeswehr-centag-mg-fire-team" 
+        },
+		  {
+          "qty": 2,
+          "name": "Anti-tank Fire Teams",
+          "equipmentId": "bundeswehr-centag-anti-tank-fire-team"
+        },
+		  {
+          "qty": 3,
+          "name": "M113A1G APC",
+          "equipmentId": "bundeswehr-centag-m113a1g" 
+        },
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+       "optionGroupLimits": [
+{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-1","bundeswehr-centag-vu-panzer-grenadier-platoon-2","bundeswehr-centag-vu-panzer-grenadier-platoon-3","bundeswehr-centag-vu-panzer-grenadier-platoon-4","bundeswehr-centag-vu-panzer-grenadier-platoon-5"], "min": 0, "max": 1 }
+
+],     
+      "options": [
+		  {
+          "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-1",
+          "name": "Sniper Team",
+          "points": 1,
+          "br": 1,
+		"morale": "C",
+         "composition": [
+			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","compositionMode": "append" }
+]
+    },
+	  ]
+    },
+
+
+
+
+
+
+
+
+	  
 
 
 	  
