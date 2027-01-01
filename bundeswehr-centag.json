@@ -1304,7 +1304,7 @@
       "name": "Timed Alpha Jet A Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "points": 0,
+      "points": 35,
       "br": 0,
       "morale": "",
       "notes": "A single air strike by an  Alpha Jet A armed with five large bombs or Matra multiple rocket pods (players choice).",
@@ -1399,100 +1399,44 @@
           ]
         }
       ]
-    },  
-	 
-    
-
-
-	  
-
-
-
-
-
-	 
-   
-    
-    
-	  
-    
-   
-	  
-
-    
-    
+    }, 
 	  {
-      "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike",
-      "name": "Timed F-15 Fighting Falcon Air Strike", 
+      "id": "bundeswehr-centag-afs-timed-tornado-1ds-air-strike",
+      "name": "Timed Tornado 1DS Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "points": 30,
+      "points": 45,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by an F-16 Fihghting Flacon armed with four large bombs or four cluster bombs or four Hydra70 multiple rocket pods (players choice).",
-      "unitComposition": [],
-      "specialRules": [],
-      "optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1a", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-2", "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-3"], "min": 0, "max": 1 }
+      "notes": "A single air strike by an Tornado 1DS armed with four very large bombs or four cluster bombs (players choice).",
+		"optionGroupLimits": [
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-tornado-1ds-air-strike-1", "bundeswehr-centag-afs-timed-tornado-1ds-air-strike-2""], "min": 0, "max": 1 }
       ],
+      "unitComposition": [ ],
+      "specialRules": [],
+      
       "options": [
-        {
-          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1",
-          "name": "4 Large Bombs",
+		  {
+          "id": "bundeswehr-centag-afs-timed-tornado-1ds-air-strike-1",
+          "name": "Four Very Large Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1" }
+              {"qty": 1, "name": "Tornado 1DS","equipmentId": "bundeswehr-centag-tornado-1ds-1" }
           ]
         },
 		  {
-          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-1a",
-          "name": "4 Large Bombs (Paveway)",
-          "points": 5,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "F-4 Phantom","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-1a" }
-          ]
-        },
-		   {
-          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-2",
-          "name": "4 Cluster Bombs",
+          "id": "bundeswehr-centag-afs-timed-tornado-1ds-air-strike-2",
+          "name": "Four Cluster Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-2" }
-          ]
-        },
-		   {
-          "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike-3",
-          "name": "4 Hydra70 Rocket Pods",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "F-16 Fightinhg Falcon","equipmentId": "bundeswehr-centag-f-16-fighting-falcon-3" }
+              {"qty": 1, "name": "Tornado 1DS","equipmentId": "bundeswehr-centag-tornado-1ds-2" }
           ]
         }
-      ]
+	  ]
     },
-{
-      "id": "bundeswehr-centag-afs-timed-maverick-air-to-surface-guided-missile-strike",
-      "equipmentId": "bundeswehr-centag-maverick", 
-      "name": "Timed Maverick Air-to-Surface Guided Missile Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 20,
-      "br": 0,
-      "morale": "",
-      "notes": "See Maverick Missiles Special Rules",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-
-
-	  
-    {
+	 {
       "id": "bundeswehr-centag-afs-combat-air-patrol",
       "name": "Combat Air Patrol", 
       "category": "Additional Fire Support",
@@ -1501,11 +1445,11 @@
       "points": 30,
       "br": 0,
       "morale": "",
-      "notes": "F15 or F16 on CAP",
+      "notes": "F-104G Starfighter or Tornado on CAP",
       "unitComposition": [],
       "specialRules": [],
       "options": []
-    },
+    }, 
     {
       "id": "bundeswehr-centag-afs-interdiction-air-strike",
       "name": "Interdiction Air Strike", 
@@ -1515,7 +1459,7 @@
       "points": 30,
       "br": 0,
       "morale": "",
-      "notes": "By F4 or F111 Aardvark",
+      "notes": "By Tornado Gr.1 or F4 Phantom",
       "unitComposition": [],
       "specialRules": [],
       "options": []
@@ -1548,35 +1492,30 @@
 		  {"qty": 1, "name": "Hawk Missile Battery","equipmentId": "bundeswehr-centag-i-hawk"}
 	  ],
       "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
-      "optionGroupLimits": [
-	{ "groupName": "Upgrade to Patriot AA Battery","options": ["bundeswehr-centag-afs-off-table-sam-cover-1"], "min": 0, "max": 1 }
-	],
-      "options": [
-        {
-          "id": "bundeswehr-centag-afs-off-table-sam-cover-1",
-          "name": "Patriot AA Battery",
-          "points": 5,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "Patriot AA Battery", "mode": "modify", "replaces": "Hawk Missile Battery","equipmentId": "bundeswehr-centag-patriot" }  
-            ]
-		}
-          ]
-    },
-{
-      "id": "bundeswehr-centag-afs-wild-weasel-counter-sam-air-strike",
-      "name": "Wild Weasel Counter SAM Air Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "",
-      "notes": "Using anti-radiation missiles US aircraft have baited and targetted enemy SAM launchers. If the enemy has any Off-Table SAM COver, then the first time it fires, the US player may counter it. On a 3+ the SAM is knocked out and any off Table SAM Cover is lost for the rest of the game.",
-      "unitComposition": [],
-      "specialRules": [],
+      
       "options": []
     },
+
+
+	  
+
+
+
+
+
+	 
+   
+    
+    
+	  
+    
+   
+	  
+
+    
+    
+	  
+
    
      
 {
