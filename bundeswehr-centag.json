@@ -698,7 +698,7 @@
           "br": 3,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "modify", "replaces": "M113A1G APC", }
+			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "modify", "replaces": "M113A1G APC" }
 						]
     }
 	  ]
