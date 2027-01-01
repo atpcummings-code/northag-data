@@ -1309,7 +1309,7 @@
       "morale": "",
       "notes": "A single air strike by an  Alpha Jet A armed with five large bombs or Matra multiple rocket pods (players choice).",
 		"optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-1", "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-2""], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-1", "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-2"], "min": 0, "max": 1 }
       ],
       "unitComposition": [ ],
       "specialRules": [],
@@ -1410,7 +1410,7 @@
       "morale": "",
       "notes": "A single air strike by an Tornado 1DS armed with four very large bombs or four cluster bombs (players choice).",
 		"optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-tornado-1ds-air-strike-1", "bundeswehr-centag-afs-timed-tornado-1ds-air-strike-2""], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-tornado-1ds-air-strike-1", "bundeswehr-centag-afs-timed-tornado-1ds-air-strike-2"], "min": 0, "max": 1 }
       ],
       "unitComposition": [ ],
       "specialRules": [],
