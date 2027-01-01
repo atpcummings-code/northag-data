@@ -578,7 +578,7 @@
 			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "append" }
 						]
     },
-		  ,
+
 		  {
           "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-5",
           "name": "Marder 1A1",
@@ -934,9 +934,7 @@
         {"qty": 1, "name": "M113A1G","equipmentId": "bundeswehr-centag-m113a1g" }
       ],
       "specialRules": [{"name": "Senior Officer"}],
-     "options": [
-        { "id": "bundeswehr-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "bundeswehr-centag-m60a3-patton"}] }
-      ],
+    
 "optionGroupLimits": [
 { "groupName": "Replace M113A1G with:","options": ["bundeswehr-centag-mc-battlegroup-commander-1","bundeswehr-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 },
 { "groupName": "Replace Infantry Command Team and M113A1G with:","options": ["bundeswehr-centag-mc-battlegroup-commander-3"], "min": 0, "max": 1 }
