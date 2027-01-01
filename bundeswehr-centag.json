@@ -973,28 +973,6 @@
           }
 	]
     },
-
-
-
-
-
-	  
-
-
-	  
-    
-
-
-
-
-	  
-	 
-    
-
-
-	  
-
-
 {
       "id": "bundeswehr-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
@@ -1006,7 +984,7 @@
       "morale": "C",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
+        {"qty": 1, "name": "Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -1015,52 +993,108 @@
       
       "optionGroupLimits": [
 
-{ "options": ["bundeswehr-centag-mc-forward-observation-officer-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace Iltis Jeep with:","options": ["bundeswehr-centag-mc-forward-observation-officer-1","bundeswehr-centag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
           "id": "bundeswehr-centag-mc-forward-observation-officer-1",
-          "name": "Replace M151 Jeep with M113",
+          "name": "Fuchs",
+          "points": 4,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Fuchs", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "bundeswehr-centag-Fuchs" }  
+            ]
+		},
+		  {
+          "id": "bundeswehr-centag-mc-forward-observation-officer-1",
+          "name": "M113A1G",
           "points": 6,
           "br": 1,
-          
           "composition": [
-              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M151 Jeep","equipmentId": "bundeswehr-centag-m113" }  
+              {"qty": 1, "name": "M113A1G", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "bundeswehr-centag-m113a1g" }  
             ]
 		}
           ]
         },
 {
-      "id": "bundeswehr-centag-mc-m901-itv-section",
-      "name": "M901 ITV Section",
+      "id": "bundeswehr-centag-mc-panzerjaeger-section",
+      "name": "Panzerjaeger Section",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 52,
+      "points": 48,
       "br": 4,
       "morale": "C",
       "unitComposition": [
-        {"qty": 2, "name": "M901 ITV","equipmentId": "bundeswehr-centag-m901-itv" }
+        {"qty": 2, "name": "Kanonen Jagdpanzer","equipmentId": "bundeswehr-centag-kanonen-jagdpanzer" }
       ],
       "specialRules": [
         {"name": "Ambush"}
       ],
-      
-      "options": []
-    },
+      "optionGroupLimits": [
+{ "groupName": "May replace both with:","options": ["bundeswehr-centag-mc-panzerjaeger-section-1", "bundeswehr-centag-mc-panzerjaeger-section-2"], "min": 0, "max": 1 }
 
-	 {
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-mc-panzerjaeger-section-1",
+          "name": "Raketen Jagdpanzer 2",
+          "points": 8,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "bundeswehr-centag-raketen-jagdpanzer","mode": "replace" }]
+          },
+			 {
+          "id": "bundeswehr-centag-mc-panzerjaeger-section-2",
+          "name": "Jaguar 1",
+          "points": 16,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "jaguar 1","equipmentId": "bundeswehr-centag-jaguar-1","mode": "replace" }
+		 ]
+
+    }
+	  ]
+},
+{
+      "id": "bundeswehr-centag-mc-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 30,
+      "br": 2,
+      "morale": "C",
+      "unitComposition": [
+        {"qty": 2, "name": "Flakpanzer Gepard","equipmentId": "bundeswehr-centag-gepard" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+      "optionGroupLimits": [
+{ "groupName": "May replace both with:","options": ["bundeswehr-centag-mc-air-defence-battery-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+		  {
+          "id": "bundeswehr-centag-mc-air-defence-battery-1",
+          "name": "Marder Roland",
+          "points": 4,
+          "br": 0,
+         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "bundeswehr-centag-marder-roland","mode": "replace" }]
+          }
+	  ]
+},
+{
       "id": "bundeswehr-centag-mc-combat-engineering-vehicle",
       "name": "M728 CEV",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 18,
-      "br": 4,
+      "points": 15,
+      "br": 1,
       "morale": "C",
       "unitComposition": [
-        {"qty": 1, "name": "M728 CEV","equipmentId": "bundeswehr-centag-m728-cev" }
+        {"qty": 1, "name": "Pioneerpanzer 1","equipmentId": "bundeswehr-centag-pioneerpanzer-1" }
       ],
       "specialRules": [
         {"name": "Engineer"}
@@ -1068,26 +1102,7 @@
       
       "options": []
     }, 
-   {
-      "id": "bundeswehr-centag-mc-107mm-mortar-battery",
-      "name": "107mm Mortar Battery", 
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 44,
-      "br": 0,
-      "morale": "",
-      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
-      "unitComposition": [
-        {"qty": 4, "name": "107mm Mortar","equipmentId": "bundeswehr-centag-107mm-mortar" }
-      ],
-      "specialRules": [
-        {"name": "Off-table"}
-      ],
-      
-      "options": []
-    }, 
-    {
+{
       "id": "bundeswehr-centag-mc-155mm-artillery-battery",
       "name": "155mm Artillery Battery", 
       "category": "Main Column",
@@ -1106,9 +1121,98 @@
       
       "options": []
     },
+	 {
+      "id": "bundeswehr-centag-mc-120mm-mortar-battery",
+      "name": "120mm Mortar Battery", 
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 66,
+      "br": 0,
+      "morale": "",
+      "notes": "Requires a unit with the Mortar Spotter (or Artillery Spotter) rule to use.",
+      "unitComposition": [
+        {"qty": 6, "name": "120mm Mortar","equipmentId": "bundeswehr-centag-120mm-mortar" }
+      ],
+      "specialRules": [
+        {"name": "Off-table"}
+      ],
+      
+      "options": []
+    },  
+{
+      "id": "bundeswehr-centag-afs-cleared-for-chemical-attack",
+      "name": "Cleared for Chemical Attack", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
     {
+      "id": "bundeswehr-centag-afs-homeland-defence",
+      "name": "Homeland Defence", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": " BR =D6.  The Bundeswehr are fighting hard for their own homes, families and future.  Befor eteh start opf the battle, add a D6 to the Battlegroups total BR.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    {
+      "id": "bundeswehr-centag-afs-deployed-smoke-screen",
+      "name": "Deployed Smoke Screen", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 20,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+     {
+      "id": "bundeswehr-centag-afs-vital-objective",
+      "name": "Vital Objective", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 25,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+	   {
+      "id": "bundeswehr-centag-afs-reluctant-allies",
+      "name": "Reluctant Allies", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "br": 0,
+      "morale": "",
+      "notes": "",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+{
       "id": "bundeswehr-centag-afs-counter-battery-fire-mission",
-      "name": "Counter Battery Fire Mission (3+)", 
+      "name": "Counter Battery Fire Mission (4+)", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "points": 5,
@@ -1120,85 +1224,87 @@
       "options": []
     },
 	  {
+      "id": "bundeswehr-centag-afs-timed-120mm-mortar-strike",
+      "equipmentId": "bundeswehr-centag-120mm-mortar", 
+      "name": "Timed 120mm Mortar Strike", 
+      "category": "Additional Fire Support",
+      "minQty": 0,
+      "maxQty": 6,
+      "points": 18,
+      "br": 0,
+      "morale": "",
+      "notes": "A single strike by a battery of 6 120mm mortars.",
+      "unitComposition": [],
+      "specialRules": [],
+      "options": []
+    },
+    {
       "id": "bundeswehr-centag-afs-timed-155mm-artillery-strike",
       "equipmentId": "bundeswehr-centag-155mm", 
       "name": "Timed 155mm Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 4,
+      "maxQty": 3,
       "points": 24,
       "br": 0,
       "morale": "",
-      "notes": "A single strike by a battery of 6 155mm M109A2 self-propelled guns.",
+      "notes": "A single strike by a battery of 6 155mm M109G self-propelled guns.",
       "unitComposition": [],
       "specialRules": [],
-      
       "options": []
     },
-    {
-      "id": "bundeswehr-centag-afs-timed-155mm-copperhead-artillery-strike",
-      "equipmentId": "bundeswehr-centag-155mm-copperhead", 
-      "name": "Timed 155mm Copperhead Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 6,
-      "points": 5,
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by 1 155mm M109A2 self-propelled gun firing M712 Copperhead ammunition.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    {
-      "id": "bundeswehr-centag-afs-timed-155mm-fascam-artillery-strike",
-      "equipmentId": "bundeswehr-centag-155mm-fascam", 
-      "name": "Timed 155mm FASCAM Artillery Strike", 
+{
+      "id": "bundeswehr-centag-afs-timed-lars2-rocket-strike",
+      "equipmentId": "bundeswehr-centag-lars-2-110mm", 
+      "name": "Timed LARS-2 Rocket Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "maxQty": 1,
-      "points": 15,
+      "points": 16,
       "br": 0,
       "morale": "",
-      "notes": "A single strike by 1 155mm M109A2 self-propelled gun firing FASCAM ammunition.",
-      "unitComposition": [],
-      "specialRules": [],
-      
-      "options": []
-    },
-    {
-      "id": "bundeswehr-centag-afs-timed-203mm-artillery-strike",
-      "equipmentId": "bundeswehr-centag-203mm", 
-      "name": "Timed 203mm Artillery Strike", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 40,
-		"restricted": "yes",
-      "br": 0,
-      "morale": "",
-      "notes": "A single strike by a battery of 6 203mm M110 self-propelled gun.",
+      "notes": "A single strike by a battery of 2 LARS-2 rocket launchers.",
       "unitComposition": [],
       "specialRules": [],
       "options": []
     },
-	  {
-      "id": "bundeswehr-centag-afs-timed-dpicm-rocket-strike",
+{
+      "id": "bundeswehr-centag-afs-timed-dpicm-artillery-strike",
       "equipmentId": "bundeswehr-centag-dpicm", 
-      "name": "Timed DPICM Rocket Strike", 
+      "name": "Timed DPICM Artillery Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "maxQty": 2,
-      "points": 60,
+      "maxQty": 1,
+      "points": 44,
 		"restricted": "yes",
       "br": 0,
       "morale": "",
-      "notes": "A single strike by a battery of 4 M270s firing DPICM armed rockets.",
+      "notes": "A single strike by a battery of 4 FH70 guns firing DPICM shells.",
       "unitComposition": [],
       "specialRules": [],
       "options": []
     },
+
+
+	  
+	 
+    
+
+
+	  
+
+
+
+
+
+	 
+   
+    
+    
+	  
+    
+   
+	  
  {
       "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-avenger-strafing-run",
       "name": "Timed Thunderbolt II Avenger Strafing Run", 
@@ -1480,76 +1586,7 @@
       "options": []
     },
    
-     {
-      "id": "bundeswehr-centag-afs-cleared-for-chemical-attack",
-      "name": "Cleared for Chemical Attack", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-    {
-      "id": "bundeswehr-centag-afs-critical-battlefield",
-      "name": "Critical Battlefield", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-    {
-      "id": "bundeswehr-centag-afs-deployed-smoke-screen",
-      "name": "Deployed Smoke Screen", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 20,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-     {
-      "id": "bundeswehr-centag-afs-vital-objective",
-      "name": "Vital Objective", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 25,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
-	   {
-      "id": "bundeswehr-centag-afs-reluctant-allies",
-      "name": "Reluctant Allies", 
-      "category": "Additional Fire Support",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 10,
-      "br": 0,
-      "morale": "",
-      "notes": "",
-      "unitComposition": [],
-      "specialRules": [],
-      "options": []
-    },
+     
 {
       "id": "reinforcement-request",
       "name": "Reinforcement Request", 
@@ -1712,9 +1749,9 @@
     "specialRules": ["Bridging"] 
   },
 { 
-    "equipmentId": "bundeswehr-centag-pioneer-panzer-1", 
+    "equipmentId": "bundeswehr-centag-pioneerpanzer-1", 
     "type": "vehicle", 
-    "vehicleName": "Pioneer Panzer 1", 
+    "vehicleName": "Pioneerpanzer 1", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
