@@ -533,19 +533,49 @@
         {"name": "Dug-in"}
       ],
        "optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-1","bundeswehr-centag-vu-panzer-grenadier-platoon-2","bundeswehr-centag-vu-panzer-grenadier-platoon-3","bundeswehr-centag-vu-panzer-grenadier-platoon-4","bundeswehr-centag-vu-panzer-grenadier-platoon-5"], "min": 0, "max": 1 }
+{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-1","bundeswehr-centag-vu-panzer-grenadier-platoon-2","bundeswehr-centag-vu-panzer-grenadier-platoon-3","bundeswehr-centag-vu-panzer-grenadier-platoon-4"], "min": 0, "max": 1 }
 
 ],     
       "options": [
 		  {
           "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-1",
           "name": "Sniper Team",
-          "points": 1,
+          "points": 6,
           "br": 1,
 		"morale": "C",
          "composition": [
 			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","compositionMode": "append" }
-]
+						]
+    },
+		  {
+          "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-2",
+          "name": "MILAN ATGM Team",
+          "points": 18,
+          "br": 1,
+		"morale": "C",
+         "composition": [
+			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","compositionMode": "append" }
+						]
+    },
+		  {
+          "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-3",
+          "name": "Redeye Manpad Team",
+          "points": 6,
+          "br": 1,
+		"morale": "C",
+         "composition": [
+			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","compositionMode": "append" }
+						]
+    },
+		  {
+          "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-4",
+          "name": "sMG-3 Team",
+          "points": 6,
+          "br": 1,
+		"morale": "C",
+         "composition": [
+			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","compositionMode": "append" }
+						]
     }
 	  ]
     },
