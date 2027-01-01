@@ -533,7 +533,8 @@
         {"name": "Dug-in"}
       ],
        "optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-1","bundeswehr-centag-vu-panzer-grenadier-platoon-2","bundeswehr-centag-vu-panzer-grenadier-platoon-3","bundeswehr-centag-vu-panzer-grenadier-platoon-4"], "min": 0, "max": 1 }
+{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-1","bundeswehr-centag-vu-panzer-grenadier-platoon-2","bundeswehr-centag-vu-panzer-grenadier-platoon-3","bundeswehr-centag-vu-panzer-grenadier-platoon-4"], "min": 0, "max": 1 },
+		   { "groupName": "Replace all M113A1Gs with:","options": ["bundeswehr-centag-vu-panzer-grenadier-platoon-5"], "min": 0, "max": 1 }
 
 ],     
       "options": [
@@ -575,6 +576,17 @@
 		"morale": "C",
          "composition": [
 			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "append" }
+						]
+    },
+		  ,
+		  {
+          "id": "bundeswehr-centag-vu-panzer-grenadier-platoon-5",
+          "name": "Marder 1A1",
+          "points": 45,
+          "br": 3,
+		"morale": "C",
+         "composition": [
+			 {"qty": 1, "name": "Marder 1A1","equipmentId": "bundeswehr-centag-marder-1a1","mode": "modify", "replaces": "M113A1G APC" }
 						]
     }
 	  ]
@@ -698,7 +710,7 @@
           "br": 3,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-sgpmg","mode": "modify", "replaces": "M113A1G APC" }
+			 {"qty": 1, "name": "Marder 1A1","equipmentId": "bundeswehr-centag-marder-1a1","mode": "modify", "replaces": "M113A1G APC" }
 						]
     }
 	  ]
