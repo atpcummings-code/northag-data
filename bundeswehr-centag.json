@@ -946,6 +946,7 @@
           "name": "Fuchs",
           "points": 0,
           "br": 0,
+			"excludes": ["bundeswehr-centag-mc-battlegroup-commander-3"],
           "composition": [
               {"qty": 1, "name": "Fuchs", "equipmentId": "bundeswehr-centag-fuchs", "mode": "modify", "replaces": "M113A1G"}  
             ]
@@ -955,6 +956,7 @@
           "name": "Marder 1A1",
           "points": 15,
           "br": 1,
+			"excludes": ["bundeswehr-centag-mc-battlegroup-commander-3"],
           "composition": [
               {"qty": 1, "name": "Marder 1A1", "equipmentId": "bundeswehr-centag-marder-1a1", "mode": "modify", "replaces": "M113A1G"}  
             ]
@@ -964,6 +966,7 @@
           "name": "Leopard 1A4",
           "points": 29,
           "br": 1,
+			"excludes": ["bundeswehr-centag-mc-battlegroup-commander-1","bundeswehr-centag-mc-battlegroup-commander-2"],
           "composition": [
               {"qty": 1, "name": "Leopard 1A4", "equipmentId": "bundeswehr-centag-leopard-1a4"}  
             ]
