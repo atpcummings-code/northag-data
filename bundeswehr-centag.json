@@ -544,7 +544,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","mode": "append" }
+			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team", "mode": "append" }
 						]
     },
 		  {
@@ -554,7 +554,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan","mode": "append" }
+			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-milan", "mode": "append" }
 						]
     },
 		  {
@@ -564,7 +564,7 @@
           "br": 1,
 		"morale": "C",
          "composition": [
-			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye","mode": "append" }
+			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "bundeswehr-centag-infantry-Weapons-team-redeye", "mode": "append" }
 						]
     },
 		  {
