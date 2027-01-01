@@ -448,7 +448,7 @@
 {
       "id": "bundeswehr-centag-fsu-fortified-building",
       "name": "Fortified Building",
-      "category": "Vanguard Unit",
+      "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 4,
       "points": 20,
@@ -461,7 +461,7 @@
 {
       "id": "bundeswehr-centag-vu-leopard-tank-platoon",
       "name": "Leopard Tank Platoon",
-      "category": "Forward Screen Units",
+      "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
       "points": 120,
@@ -505,7 +505,7 @@
 },
 {
       "id": "bundeswehr-centag-vu-panzer-grenadier-platoon",
-      "name": "Dismounted Panzer Grenadier Platoon",
+      "name": "Panzer Grenadier Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
@@ -598,110 +598,7 @@
 
 	  
 	 
-    {
-      "id": "bundeswehr-centag-vu-m60-tank-platoon",
-      "name": "M60 Tank Platoon",
-      "category": "Vanguard Unit",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 150,
-      "br": 15,
-      "morale": "C",
-      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
-      "specialRules": [],
-      
-       "options": [
-		  {
-          "id": "bundeswehr-centag-vu-m60-tank-platoon-1",
-          "name": "Upgrade all M60A1 RISE to M60A3s",
-          "points": 25,
-          "br": 0,
-         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","compositionMode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
-    },
-{
-      "id": "bundeswehr-centag-vu-bradley-mechanised-infantry-platoon",
-      "name": "Bradley Mechanised Infantry Platoon",
-      "category": "Vanguard Unit",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 160,
-      "br": 15,
-      "morale": "C",
-	  "restricted": "yes",
-      
-      "unitComposition": [
-        {"qty": 3, "name": "Mechanised Infantry Fire Team","equipmentId": "bundeswehr-centag-mechanised-infantry-fire-team" },
-		  {"qty": 1, "name": "Stinger MANPAD Team","equipmentId": "bundeswehr-centag-stinger" },
-         {"qty": 4, "name": "M2 Bradley IFV","equipmentId": "bundeswehr-centag-m2-bradley-ifv" }
-      ],
-      "specialRules": []    
-    },	  
-{
-      "id": "bundeswehr-centag-vu-m1-abrams-tank-platoon",
-      "name": "M1 Abrams Platoon",
-      "category": "Vanguard Unit",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 192,
-      "br": 16,
-      "morale": "C",
-      "unitComposition": [{"qty": 4, "name": "M1 Abrams","equipmentId": "bundeswehr-centag-m1-abrams"}],
-      "specialRules": ["Advanced Sights","Advanced Gunnery"],
-      
-       "options": []
-    },
-{
-      "id": "bundeswehr-centag-vu-mechanised-infantry-platoon",
-      "name": "Mechanised Infantry Platoon",
-      "category": "Vanguard Unit",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 113,
-      "br": 11,
-      "morale": "C",      
-      "unitComposition": [
-        {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
-		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
-         {"qty": 4, "name": "M113","equipmentId": "bundeswehr-centag-m113" }
-      ],
-      "specialRules": [],
-	"optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["bundeswehr-centag-vu-mechanised-infantry-platoon-1", "bundeswehr-centag-vu-mechanised-infantry-platoon-2", "bundeswehr-centag-vu-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
-
-],
-	"options": [
-        {
-          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-1",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "bundeswehr-centag-infantry-sniper-team" }  
-            ]
-          },
-       {
-          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-2",
-          "name": "Redeye MANPAD Team",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "bundeswehr-centag-redeye"}
-          ]
-            },
-		{
-          "id": "bundeswehr-centag-vu-mechanised-infantry-platoon-3",
-          "name": "Stinger MANPAD Team",
-          "points": 10,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "bundeswehr-centag-stinger"}
-          ]
-            }
-          ]
-    },
+    
 {
       "id": "bundeswehr-centag-mc-m60-tank-platoon",
       "name": "M60 Tank Platoon",
