@@ -628,6 +628,26 @@
     }
 	  ]
 },
+	  {
+      "id": "bundeswehr-centag-mc-military-police-team",
+      "name": "Military Police Team",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 18,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
+        {"qty": 1, "name": "Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Traffic Control"}
+      ],
+      
+      "options": []
+    },
 {
       "id": "bundeswehr-centag-mc-panzer-grenadier-platoon",
       "name": "Panzer Grenadier Platoon",
@@ -715,119 +735,6 @@
     }
 	  ]
     },
-
-
-
-
-
-
-
-	  
-
-
-	  
-    
-
-
-
-
-	  
-	 
-    
-{
-      "id": "bundeswehr-centag-mc-m60-tank-platoon",
-      "name": "M60 Tank Platoon",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 150,
-      "br": 15,
-      "morale": "C",
-      "unitComposition": [{"qty": 5, "name": "M60A1 RISE","equipmentId": "bundeswehr-centag-m60a1-rise-patton"}],
-      "specialRules": [],
-      
-       "options": [
-		  {
-          "id": "bundeswehr-centag-mc-m60-tank-platoon-1",
-          "name": "Upgrade all M60A1 RISE to M60A3s",
-          "points": 25,
-          "br": 0,
-         "composition": [{"qty": 5, "name": "M60A3 Patton","equipmentId": "bundeswehr-centag-m60a3-patton","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
-    },
-{
-      "id": "bundeswehr-centag-mc-battlegroup-commander",
-      "name": "Battlegroup Commander",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 23,
-      "br": 4,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
-        {"qty": 1, "name": "m113","equipmentId": "bundeswehr-centag-m113" }
-      ],
-      "specialRules": [{"name": "Senior Officer"}],
-     "options": [
-        { "id": "bundeswehr-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "bundeswehr-centag-m60a3-patton"}] }
-      ],
-"optionGroupLimits": [
-{ "groupName": "Replace Infantry Command Team and M113 with M60A3 Patton","options": ["bundeswehr-centag-mc-battlegroup-commander-1"], "min": 0, "max": 1 }
-
-]
-    },
-	  {
-      "id": "bundeswehr-centag-mc-mechanised-infantry-platoon",
-      "name": "Mechanised Infantry Platoon",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 113,
-      "br": 11,
-      "morale": "C",      
-      "unitComposition": [
-        {"qty": 4, "name": "MG Fire Team","equipmentId": "bundeswehr-centag-mg-fire-team" },
-		  {"qty": 3, "name": "Anti-tank Fire Team","equipmentId": "bundeswehr-centag-anti-tank-fire-team-dragon" },
-         {"qty": 4, "name": "M113","equipmentId": "bundeswehr-centag-m113" }
-      ],
-      "specialRules": [],
-	"optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams","options": ["bundeswehr-centag-mc-mechanised-infantry-platoon-1", "bundeswehr-centag-mc-mechanised-infantry-platoon-2", "bundeswehr-centag-mc-mechanised-infantry-platoon-3"], "min": 0, "max": 1 }
-
-],
-	"options": [
-        {
-          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-1",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Sniper Team", "mode": "append","equipmentId": "bundeswehr-centag-infantry-sniper-team" }  
-            ]
-          },
-       {
-          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-2",
-          "name": "Redeye MANPAD Team",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Redeye MANPAD Team", "mode": "append","equipmentId": "bundeswehr-centag-redeye"}
-          ]
-            },
-		{
-          "id": "bundeswehr-centag-mc-mechanised-infantry-platoon-3",
-          "name": "Stinger MANPAD Team",
-          "points": 10,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Stinger MANPAD Team","mode": "append","equipmentId": "bundeswehr-centag-stinger"}
-          ]
-            }
-          ]
-    },
 {
       "id": "bundeswehr-centag-mc-tactical-operations-centre",
       "name": "Tactical Operations Centre",
@@ -836,7 +743,7 @@
       "maxQty": 1,
       "points": 17,
       "br": 3,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
 		  {"qty": 1, "name": "M577","equipmentId": "bundeswehr-centag-m577"}
@@ -863,10 +770,10 @@
       "maxQty": 1,
       "points": 13,
       "br": 2,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team"},
-        {"qty": 1, "name": "M38 Jeep","equipmentId": "bundeswehr-centag-m38-jeep"}
+        {"qty": 1, "name": "Iltis Jeep","equipmentId": "bundeswehr-centag-iltis-jeep"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -874,17 +781,17 @@
       ],
       "optionGroupLimits": [
 
-{ "options": ["bundeswehr-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace Iltis Jeep with M113A1G:","options": ["bundeswehr-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
           "id": "bundeswehr-centag-mc-forward-air-controller-1",
-          "name": "Replace M38 Jeep with M113",
+          "name": "M113A1G",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "M113", "mode": "modify", "replaces": "M38 Jeep",  "equipmentId": "bundeswehr-centag-m113" }  
+              {"qty": 1, "name": "M113A1G", "mode": "modify", "replaces": "M38 Jeep",  "equipmentId": "bundeswehr-centag-m113a1g" }  
             ]
           }
           ]
@@ -908,35 +815,26 @@
       ],
       "optionGroupLimits": [
 
-{ "groupName": "Choose vehicle","options": ["bundeswehr-centag-mc-electronic-warfare-team-1", "bundeswehr-centag-mc-electronic-warfare-team-2", "bundeswehr-centag-mc-electronic-warfare-team-3"], "min": 0, "max": 1 }
+{ "groupName": "Choose vehicle","options": ["bundeswehr-centag-mc-electronic-warfare-team-1", "bundeswehr-centag-mc-electronic-warfare-team-2"], "min": 0, "max": 1 }
 
 ],
       "options": [
     {
           "id": "bundeswehr-centag-mc-electronic-warfare-team-1",
-          "name": "Infantry Command Team rides in M577",
+          "name": "Infantry Command Team rides in Fuchs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M577", "mode": "append","equipmentId": "bundeswehr-centag-m577" }  
+              {"qty": 1, "name": "Fuchs", "mode": "append","equipmentId": "bundeswehr-centag-fuchs" }  
             ]
           },
        {
           "id": "bundeswehr-centag-mc-electronic-warfare-team-2",
-          "name": "Infantry Command Team rides in M113",
+          "name": "Infantry Command Team rides in M113A1G",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "M113","mode": "append","equipmentId": "bundeswehr-centag-m113" }
-          ]
-            },
-       {
-          "id": "bundeswehr-centag-mc-electronic-warfare-team-3",
-          "name": "Infantry Command Team rides in M1015",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "M1015","mode": "append","equipmentId": "bundeswehr-centag-m1015" }
+              {"qty": 1, "name": "M113A1G","mode": "append","equipmentId": "bundeswehr-centag-m113a1g" }
           ]
             }
           ]
@@ -948,30 +846,18 @@
       "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
-      "points": 11,
+      "points": 17,
       "br": 3,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team with ground surveillance radar ","equipmentId": "bundeswehr-centag-infantry-command-team"},
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep" }
+        {"qty": 1, "name": "Fuchs RASIT","equipmentId": "bundeswehr-centag-fuchs" }
        ],
       "specialRules": [
         {"name": "Officer"},{"name": "Ground Radar"}
       ],
-	"optionGroupLimits": [
-	{ "groupName": "Replace M151 Jeep with M113","options": ["bundeswehr-centag-mc-ground-surveillance-radar-team-1"], "min": 0, "max": 1 }
-	],
-	"options": [
-		{
-          "id": "bundeswehr-centag-mc-ground-surveillance-radar-team-1",
-          "name": "M113",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "M113","mode": "modify", "replaces": "M151 Jeep", "equipmentId": "bundeswehr-centag-m113" }
-          ]
-            }
-	]
+	
+	"options": []
 	
 },
 {
@@ -981,29 +867,16 @@
       "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
-      "points": 13,
+      "points": 9,
       "br": 0,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Truck", "equipmentId": "bundeswehr-centag-supply-truck"}
+        {"qty": 1, "name": "Truck", "equipmentId": "bundeswehr-centag-man-kat-1"}
        ],
       "specialRules": [
         {"name": "Resupply"}
       ],
-	"optionGroupLimits": [
-	{ "groupName": "Replace Truck with M548 Cargo Carrier","options": ["bundeswehr-centag-mc-supply-truck-1"], "min": 0, "max": 1 }
-	],
-	"options": [
-		{
-          "id": "bundeswehr-centag-mc-ground-surveillance-radar-team-1",
-          "name": "M548 Cargo Carrier",
-          "points": 4,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "M548 Cargo Carrier","mode": "modify", "replaces": "Truck", "equipmentId": "bundeswehr-centag-m548-cargo-carrier" }
-          ]
-            }
-	]
+	"options": []
 },
 {
       "id": "bundeswehr-centag-mc-ambulance",
@@ -1016,32 +889,111 @@
       "br": 0,
       "morale": "C",
       "unitComposition": [
-		  {"qty": 1, "name": "M113 Ambulance", "equipmentId": "bundeswehr-centag-m113-ambulance"}
+		  
        ],
       "specialRules": [
         {"name": "Ambulance"}
-      ]    
+      ],
+	"optionGroupLimits": [
+
+{ "groupName": "Choose Ambulance type:","options": ["bundeswehr-centag-mc-ambulance-1","bundeswehr-centag-mc-ambulance-2"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "bundeswehr-centag-mc-ambulance-1",
+          "name": "M113 Ambulance",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "M113 Ambulance", "equipmentId": "bundeswehr-centag-m113-ambulance"}  
+            ]
+          },
+		  {
+          "id": "bundeswehr-centag-mc-ambulance-2",
+          "name": "Fuchs Ambulance",
+          "points": 6,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Fuchs Ambulance", "equipmentId": "bundeswehr-centag-fuchs-ambulance"}  
+            ]
+          }
+          ]
 },
 {
-      "id": "bundeswehr-centag-mc-military-police-team",
-      "name": "Military Police Team",
+      "id": "bundeswehr-centag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 18,
-      "br": 2,
-      "morale": "C",
+      "points": 23,
+      "br": 4,
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "bundeswehr-centag-infantry-command-team" },
-        {"qty": 1, "name": "M151 Jeep","equipmentId": "bundeswehr-centag-m151-jeep"}
+        {"qty": 1, "name": "M113A1G","equipmentId": "bundeswehr-centag-m113a1g" }
       ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Traffic Control"}
+      "specialRules": [{"name": "Senior Officer"}],
+     "options": [
+        { "id": "bundeswehr-centag-mc-battlegroup-commander-1", "name": "M60A3 Patton", "points": 22, "br": 1, "composition": [{"qty": 1, "name": "M60A3 Patton", "equipmentId": "bundeswehr-centag-m60a3-patton"}] }
       ],
-      
-      "options": []
+"optionGroupLimits": [
+{ "groupName": "Replace M113A1G with:","options": ["bundeswehr-centag-mc-battlegroup-commander-1","bundeswehr-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 },
+{ "groupName": "Replace Infantry Command Team and M113A1G with:","options": ["bundeswehr-centag-mc-battlegroup-commander-3"], "min": 0, "max": 1 }
+
+],
+	"options": [
+        {
+          "id": "bundeswehr-centag-mc-battlegroup-commander-1",
+          "name": "Fuchs",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "Fuchs", "equipmentId": "bundeswehr-centag-fuchs", "mode": "modify", "replaces": "M113A1G"}  
+            ]
+          },
+		{
+          "id": "bundeswehr-centag-mc-battlegroup-commander-2",
+          "name": "Marder 1A1",
+          "points": 15,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Marder 1A1", "equipmentId": "bundeswehr-centag-marder-1a1", "mode": "modify", "replaces": "M113A1G"}  
+            ]
+          },
+		{
+          "id": "bundeswehr-centag-mc-battlegroup-commander-3",
+          "name": "Leopard 1A4",
+          "points": 29,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "Leopard 1A4", "equipmentId": "bundeswehr-centag-leopard-1a4"}  
+            ]
+          }
+	]
     },
+
+
+
+
+
+	  
+
+
+	  
+    
+
+
+
+
+	  
+	 
+    
+
+
+	  
+
+
 {
       "id": "bundeswehr-centag-mc-forward-observation-officer",
       "name": "Forward Observation Officer",
@@ -1739,7 +1691,16 @@
     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Capacity 2"] 
+    "specialRules": ["Capacity 2","Amphibious"] 
+  },
+		{ 
+    "equipmentId": "bundeswehr-centag-fuchs-ambulance", 
+    "type": "vehicle", 
+    "vehicleName": "Fuchs", 
+    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [],
+    "specialRules": ["Ambulance","Amphibious"] 
   },
  {
     "equipmentId": "bundeswehr-centag-m2-alligator", 
@@ -1959,9 +1920,9 @@
     "weapons": [{"weapon": "TOW (3)", "mount": "Hull","equipmentId": "bundeswehr-centag-tow"}] 
   },
 	{ 
-    "equipmentId": "bundeswehr-centag-supply-truck", 
+    "equipmentId": "bundeswehr-centag-man-kat-1", 
     "type": "vehicle", 
-    "vehicleName": "Supply Truck", 
+    "vehicleName": "MAN KAT 1 Truck", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 4"] 
