@@ -1284,87 +1284,58 @@
       "specialRules": [],
       "options": []
     },
-
-
-	  
-	 
-    
-
-
-	  
-
-
-
-
-
-	 
-   
-    
-    
-	  
-    
-   
-	  
- {
-      "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-avenger-strafing-run",
-      "name": "Timed Thunderbolt II Avenger Strafing Run", 
+{
+      "id": "bundeswehr-centag-afs-timed-f-104g-starfighter-air-strike",
+      "name": "Timed F-104G Starfighter Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
-      "points": 10,
+      "points": 25,
       "br": 0,
       "morale": "",
-      "notes": "A single strafing run (See A-10 special rules) with 30mm Gatling canon.",
+      "notes": "A single air strike by an F-104G Starfighter armed with seven medium bombs.",
       "unitComposition": [
-		  {"qty": 1, "name": "Thunderbolt II","equipmentId": " bundeswehr-centag-a-10-thunderbolt-ii-gatling"}],
-      "specialRules": [],
-      "options": []
+
+		  {"qty": 1, "name": "F-104G Starfighter","equipmentId": "bundeswehr-centag-f-104g-starfighter" }
+	  ],
+      "specialRules": []
     },
-    {
-      "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike",
-      "name": "Timed Thunderbolt II Air Strike", 
+{
+      "id": "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike",
+      "name": "Timed Alpha Jet A Air Strike", 
       "category": "Additional Fire Support",
       "minQty": 0,
       "points": 0,
       "br": 0,
       "morale": "",
-      "notes": "A single air strike by an A-10 Thunderbolt II armed with eight medium bombs or four Hydra70 multiple rocket pods (players choice).",
+      "notes": "A single air strike by an  Alpha Jet A armed with five large bombs or Matra multiple rocket pods (players choice).",
 		"optionGroupLimits": [
-         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-1", "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2","bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-3"], "min": 0, "max": 1 }
+         { "groupName": "Choose payload:","options": ["bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-1", "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-2""], "min": 0, "max": 1 }
       ],
       "unitComposition": [ ],
       "specialRules": [],
       
       "options": [
 		  {
-          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-1",
-          "name": "4 Hydra70 Rocket Pods",
+          "id": "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-1",
+          "name": "Five Large Bombs",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-1" }
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-alpha-jet-a-1" }
           ]
         },
 		  {
-          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2",
-          "name": "8 Medium Bombs",
+          "id": "bundeswehr-centag-afs-timed-alpha-jet-a-air-strike-2",
+          "name": "2 Matra Rocket Pods",
           "points": 0,
           "br": 0,
           "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2" }
-          ]
-        },
-		  {
-          "id": "bundeswehr-centag-afs-timed-thunderbolt-ii-air-strike-2",
-          "name": "8 Medium Bombs (Paveway)",
-          "points": 5,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-a-10-thunderbolt-ii-2a" }
+              {"qty": 1, "name": "Thunderbolt II","equipmentId": "bundeswehr-centag-alpha-jet-a-2" }
           ]
         }
 	  ]
     },
-    {
+	{
 	"id": "bundeswehr-centag-afs-timed-f4-phantom-air-strike",
       "name": "Timed F-4 Phantom Air Strike", 
       "category": "Additional Fire Support",
@@ -1428,7 +1399,28 @@
           ]
         }
       ]
-    },
+    },  
+	 
+    
+
+
+	  
+
+
+
+
+
+	 
+   
+    
+    
+	  
+    
+   
+	  
+
+    
+    
 	  {
       "id": "bundeswehr-centag-afs-timed-f16-fighting-falcon-air-strike",
       "name": "Timed F-15 Fighting Falcon Air Strike", 
@@ -1882,14 +1874,14 @@
 { 
     "equipmentId": "bundeswehr-centag-alpha-jet-a-1", 
     "type": "aircraft", 
-    "aircraftName": "Tornado 1DS", 
+    "aircraftName": "Alhpa Jet A", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["5 Large Bombs"] 
   },
 { 
     "equipmentId": "bundeswehr-centag-alpha-jet-a-2", 
     "type": "aircraft", 
-    "aircraftName": "Tornado 1DS", 
+    "aircraftName": "Alhpa Jet A", 
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["2 Matra Rocket Pods"] 
   },
