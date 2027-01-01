@@ -527,7 +527,7 @@
           "qty": 3,
           "name": "M113A1G APC",
           "equipmentId": "bundeswehr-centag-m113a1g" 
-        },
+        }
       ],
       "specialRules": [
         {"name": "Dug-in"}
@@ -546,7 +546,7 @@
          "composition": [
 			 {"qty": 1, "name": "Sniper Team","equipmentId": "bundeswehr-centag-infantry-sniper-team","compositionMode": "append" }
 ]
-    },
+    }
 	  ]
     },
 
