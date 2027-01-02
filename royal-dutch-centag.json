@@ -1494,30 +1494,7 @@
       "specialRules": [{"name": "Off-table"},{"name": "AA (High)"}],
       
       "options": []
-    },
-
-
-	  
-
-
-
-
-
-	 
-   
-    
-    
-	  
-    
-   
-	  
-
-    
-    
-	  
-
-   
-     
+    },  
 {
       "id": "reinforcement-request",
       "name": "Reinforcement Request", 
@@ -1555,49 +1532,31 @@
 	
 	"equipment": [ 
 { 
-    "equipmentId": "royal-dutch-centag-kurz", 
+    "equipmentId": "royal-dutch-centag-m113-candv", 
     "type": "vehicle", 
-    "vehicleName": "Kurz", 
+    "vehicleName": "M113 C&V", 
     "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-20mm-ac" }],
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-25mm-ac" }],
     "specialRules": ["Scout","Capacity 1"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-luchs", 
+    "equipmentId": "royal-dutch-centag-centurion-5-2", 
     "type": "vehicle", 
-    "vehicleName": "Luchs", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-20mm-ac" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
-    "specialRules": ["Scout","Capacity 1"] 
+    "vehicleName": "Centurion 5/2", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 4, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "royal-dutch-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30}],
+    "specialRules": ["Advanced Sights"] 
   },
-{ 
+		{ 
     "equipmentId": "royal-dutch-centag-leopard-1a1a1", 
     "type": "vehicle", 
     "vehicleName": "Leopard 1A1A1", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
+    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}],  
     "armour": [{"Front": 5, "Side": 3, "Rear": 2}], 
     "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "royal-dutch-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Advanced Sights"] 
-  },
-		{ 
-    "equipmentId": "royal-dutch-centag-leopard-1a3", 
-    "type": "vehicle", 
-    "vehicleName": "Leopard 1A3", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}],  
-    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "royal-dutch-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Sights"] 
-  },
-		{ 
-    "equipmentId": "royal-dutch-centag-leopard-1a4", 
-    "type": "vehicle", 
-    "vehicleName": "Leopard 1A4", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 6, "Side": 4, "Rear": 2}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "royal-dutch-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Sights","Advanced Gunnery"] 
   },
 		{ 
     "equipmentId": "royal-dutch-centag-leopard-2", 
@@ -1609,75 +1568,112 @@
     "specialRules": ["Advanced Sights","Advanced Gunnery"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-m48a2ga2-patton", 
+    "equipmentId": "royal-dutch-centag-yp-408", 
     "type": "vehicle", 
-    "vehicleName": "M48A2GA2-patton", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
-    "armour": [{"Front": 5, "Side": 3, "Rear": 1}], 
-    "weapons": [{"weapon": "105mmL52", "mount": "Turret","equipmentId": "royal-dutch-centag-105mml52"  },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Advanced Gunnery"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-m113a1g", 
-    "type": "vehicle", 
-    "vehicleName": "M113A1G", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "vehicleName": "YP-408", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Capacity 2"] 
   },
-{ 
-    "equipmentId": "royal-dutch-centag-m577", 
+		{ 
+    "equipmentId": "royal-dutch-centag-yp-408-pwco", 
     "type": "vehicle", 
-    "vehicleName": "M577", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "vehicleName": "YP-408 PWCO", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [],
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Capacity 2","Communications"] 
+  },
+		{ 
+    "equipmentId": "royal-dutch-centag-yp-408-pwrdr", 
+    "type": "vehicle", 
+    "vehicleName": "YP-408 PWRDR", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Capacity 1","Ground Surveillance Radar"] 
+  },
+		{ 
+    "equipmentId": "royal-dutch-centag-yp-408-pwv", 
+    "type": "vehicle", 
+    "vehicleName": "YP-408 PWV", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Resupply"] 
+  },
+		{ 
+    "equipmentId": "royal-dutch-centag-yp-408-pwgwt", 
+    "type": "vehicle", 
+    "vehicleName": "YP-408 PWGWT", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Ambulance"] 
+  },
+{ 
+    "equipmentId": "royal-dutch-centag-ypr-765", 
+    "type": "vehicle", 
+    "vehicleName": "YPR-765", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-25mm-ac" }],
+    "specialRules": ["Capacity 2"] 
+  },
+{ 
+    "equipmentId": "royal-dutch-centag-ypr-765-prat", 
+    "type": "vehicle", 
+    "vehicleName": "YPR-765 PRAT", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "TOW (6)", "mount": "Hull","equipmentId": "royal-dutch-centag-tow" }],
+    "specialRules": ["ATGM","Ambush"] 
+  },
+{ 
+    "equipmentId": "royal-dutch-centag-ypr-765-prco-c", 
+    "type": "vehicle", 
+    "vehicleName": "YPR-765 PRCO-C", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
     "specialRules": ["Capacity 1","Communications"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-m113-ambulance", 
+    "equipmentId": "royal-dutch-centag-ypr-765-prrdr", 
     "type": "vehicle", 
-    "vehicleName": "M113 Ambulance", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
+    "vehicleName": "YPR-765 PRRDR", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-25mm-ac" }],
+    "specialRules": ["Capacity 1","Ground Surveillance Radar"] 
+  },
+{ 
+    "equipmentId": "royal-dutch-centag-ypr-765-prv", 
+    "type": "vehicle", 
+    "vehicleName": "YPR-765 PRV", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
+    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
+    "weapons": [{"weapon": "25mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-25mm-ac" }],
+    "specialRules": ["Resupply"] 
+  },
+{ 
+    "equipmentId": "royal-dutch-centag-ypr-765-prgwt", 
+    "type": "vehicle", 
+    "vehicleName": "YPR-765 PRGWT", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [],
     "specialRules": ["Ambulance"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-marder-1a1", 
+    "equipmentId": "royal-dutch-centag-m113", 
     "type": "vehicle", 
-    "vehicleName": "Marder 1A1", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}],
-    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "20mm AC", "mount": "Turret","equipmentId": "royal-dutch-centag-20mm-ac" },{"weapon": "MG", "mount": "Co-axial", "rof": "Low", "range": 30},{"weapon": "MILAN (2)", "mount": "Turret","equipmentId": "royal-dutch-centag-milan" }],
-    "specialRules": ["Advanced Gunnery"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-fuchs", 
-    "type": "vehicle", 
-    "vehicleName": "Fuchs", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
+    "vehicleName": "M113", 
+    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
     "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
     "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Capacity 2","Amphibious"] 
-  },
-		{ 
-    "equipmentId": "royal-dutch-centag-fuchs-ambulance", 
-    "type": "vehicle", 
-    "vehicleName": "Fuchs", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": [{"Front": 1, "Side": 0, "Rear": 0}], 
-    "weapons": [],
-    "specialRules": ["Ambulance","Amphibious"] 
-  },
- {
-    "equipmentId": "royal-dutch-centag-m2-alligator", 
-    "type": "vehicle", 
-    "vehicleName": "M2 Alligator", 
-    "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Bridging"] 
+    "specialRules": ["Capacity 2"] 
   },
 { 
     "equipmentId": "royal-dutch-centag-pioneerpanzer-1", 
@@ -1697,7 +1693,16 @@
     "weapons": [],
     "specialRules": ["Bridging"] 
   },
-		{ 
+{ 
+    "equipmentId": "royal-dutch-centag-centurion-avlb", 
+    "type": "vehicle", 
+    "vehicleName": "Centurion AVLB", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 2, "Side": 2, "Rear": 1}], 
+    "weapons": [],
+    "specialRules": ["Bridging"] 
+  },
+{ 
     "equipmentId": "royal-dutch-centag-bergpanzer2", 
     "type": "vehicle", 
     "vehicleName": "Bergpanzer 2", 
@@ -1707,53 +1712,24 @@
     "specialRules": ["Repair","Recovery"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-raketen-jagdpanzer", 
+    "equipmentId": "royal-dutch-centag-centurion-arv", 
     "type": "vehicle", 
-    "vehicleName": "Raketen Jagdpanzer", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "SS-11 (5)", "mount": "Hull","equipmentId": "royal-dutch-centag-ss-11" },{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["ATGM","Ambush"] 
+    "vehicleName": "Centurion ARV", 
+    "movement": [{"cat": "Slow Track", "move": "6\"/10\""}], 
+    "armour": [{"Front": 2, "Side": 2, "Rear": 1}], 
+    "weapons": [{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
+    "specialRules": ["Repair","Recovery"] 
   },
 	{ 
-    "equipmentId": "royal-dutch-centag-kanonen-jagdpanzer", 
+    "equipmentId": "royal-dutch-centag-prtl-pruttel", 
     "type": "vehicle", 
-    "vehicleName": "Kanonen Jagdpanzer", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 1, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "90mmL40", "mount": "Hull","equipmentId": "royal-dutch-centag-90mml40" },{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30}],
-    "specialRules": ["Ambush"] 
-  },	
-{ 
-    "equipmentId": "royal-dutch-centag-jaguar-1", 
-    "type": "vehicle", 
-    "vehicleName": "Jaguar 1", 
-    "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
-    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "HOT (5)", "mount": "Hull","equipmentId": "royal-dutch-centag-hot" },{"weapon": "MG", "mount": "Pintle", "rof": "Medium", "range": 30},{"weapon": "MG", "mount": "Hull", "rof": "Low", "range": 30}],
-    "specialRules": ["ATGM","Ambush"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-gepard", 
-    "type": "vehicle", 
-    "vehicleName": "Gepard", 
+    "vehicleName": "PRTL Pruttel", 
     "movement": [{"cat": "Fast Track", "move": "10\"/14\""}], 
     "armour": [{"Front": 3, "Side": 2, "Rear": 1}], 
-    "weapons": [{"weapon": "Twin 35mm", "mount": "Turret","equipmentId": "royal-dutch-centag-35mm-ac" }],
+    "weapons": [{"weapon": "Twin 35mm", "mount": "Turret", "rof": "High", "range": 50}],
     "specialRules": ["AA"] 
-  },
+  },	
 { 
-    "equipmentId": "royal-dutch-centag-marder-roland", 
-    "type": "vehicle", 
-    "vehicleName": "Marder Roland", 
-    "movement": [{"cat": "Med Track", "move": "8\"/12\""}], 
-    "armour": [{"Front": 2, "Side": 1, "Rear": 0}], 
-    "weapons": [{"weapon": "Roland (4)", "mount": "Turret","equipmentId": "royal-dutch-centag-roland" }],
-    "specialRules": ["AA"] 
-  },
-
-	
-  { 
     "equipmentId": "royal-dutch-centag-bo-105m", 
     "type": "helicopter", 
     "helicopterName": "Bo-105M", 
@@ -1763,151 +1739,55 @@
     "specialRules": ["Scout 3", "Artillery Spotter", "Helicopter"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-pah-1", 
-    "type": "helicopter", 
-    "helicopterName": "PAH-1", 
-    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
-    "armour": "Soft Skin", 
-    "weapons": [{"weapon": "HOT (3)", "mount": "Hull","equipmentId": "royal-dutch-centag-hot" }], 
-    "specialRules": ["ATGM", "Artillery Spotter", "Helicopter"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-uh-1-huey", 
-    "type": "helicopter", 
-    "helicopterName": "UH-1 Huey", 
-    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
-    "armour": "Soft Skin", 
-    "weapons": [{"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}], 
-    "specialRules": ["Capacity 2", "Helicopter"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-ch-53g", 
-    "type": "helicopter", 
-    "helicopterName": "CH 53G", 
-    "movement": [{"cat": "Helo", "move": "60\"/60\""}],
-    "armour": "Soft Skin", 
-    "weapons": [{"weapon": "MG", "mount": "Door", "rof": "Medium", "range": 30}], 
-    "specialRules": ["Capacity 3", "Helicopter"] 
-  },
-		{ 
-    "equipmentId": "royal-dutch-centag-f-104g-starfighter", 
+    "equipmentId": "royal-dutch-centag-nf-5-1", 
     "type": "aircraft", 
-    "aircraftName": "F-104G Starfighter", 
-    "movement": [{"cat": "Fighter", "move": "Unlimited"}], 
+    "aircraftName": "NF-5", 
+    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["7 Medium Bombs"] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-tornado-1ds-1", 
+    "equipmentId": "royal-dutch-centag-nf-5-2", 
     "type": "aircraft", 
-    "aircraftName": "Tornado 1DS", 
+    "aircraftName": "NF-5",  
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["4 Very Large Bombs"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-tornado-1ds-2", 
-    "type": "aircraft", 
-    "aircraftName": "Tornado 1DS", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["4 Cluster Bombs"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-alpha-jet-a-1", 
-    "type": "aircraft", 
-    "aircraftName": "Alhpa Jet A", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["5 Large Bombs"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-alpha-jet-a-2", 
-    "type": "aircraft", 
-    "aircraftName": "Alhpa Jet A", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["2 Matra Rocket Pods"] 
-  },
-{ 
-    "equipmentId": "royal-dutch-centag-f-4-phantom-1", 
-    "type": "aircraft", 
-    "aircraftName": "F-4 Phantom", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["4 Very Large Bombs"] 
+    "weapons": ["4 CRV Rocket Pods"] 
   },
 	{ 
-    "equipmentId": "royal-dutch-centag-f-4f-phantom-1", 
+    "equipmentId": "royal-dutch-centag-nf-5-3", 
     "type": "aircraft", 
-    "aircraftName": "F-4F Phantom", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["4 Very Large Bombs"] 
-  },
-  { 
-    "equipmentId": "royal-dutch-centag-f-4f-phantom-2", 
-    "type": "aircraft", 
-    "aircraftName": "F-4F Phantom", 
-    "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
-    "weapons": ["9 Large Bombs"] 
-  },
-	 
-{ 
-    "equipmentId": "royal-dutch-centag-f-4f-phantom-3", 
-    "type": "aircraft", 
-    "aircraftName": "F-4F Phantom", 
+    "aircraftName": "NF-5",  
     "movement": [{"cat": "Fighter-bomber", "move": "Unlimited"}], 
     "weapons": ["4 Cluster Bombs"] 
-  },
-   { 
-    "equipmentId": "royal-dutch-centag-iltis-jeep", 
+  },	
+{ 
+    "equipmentId": "royal-dutch-centag-m38-jeep", 
     "type": "vehicle", 
-    "vehicleName": "Iltis Jeep", 
-    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"] 
-  },
-		{ 
-    "equipmentId": "royal-dutch-centag-iltis-jeep-mg3", 
-    "type": "vehicle", 
-    "vehicleName": "MG-3 armed Iltis Jeep", 
+    "vehicleName": "M38 Jeep", 
     "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
     "armour": "Soft Skin", 
     "specialRules": ["Capacity 1"],
-    "weapons": [{"weapon": "MG-3", "mount": "Hull", "rof": "Medium", "range": 30}] 
-  },
-			{ 
-    "equipmentId": "royal-dutch-centag-iltis-jeep-m40", 
-    "type": "vehicle", 
-    "vehicleName": "M40 recoiless rifle armed Iltis Jeep", 
-    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"], 
-    "weapons": [{"weapon": "M40 recoiless Rifle", "mount": "Hull","equipmentId": "royal-dutch-centag-m40-105mm-recoiless-rifle"}] 
+    "weapons": [] 
   },
 		{ 
-    "equipmentId": "royal-dutch-centag-iltis-jeep-tow", 
+    "equipmentId": "royal-dutch-centag-land-rover", 
     "type": "vehicle", 
-    "vehicleName": "TOW (3) armed Iltis Jeep", 
-    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
+    "vehicleName": "Land Rover", 
+     "movement": [{"cat": "Wheel AT", "move": "8\"/16\""}], 
     "armour": "Soft Skin", 
-    "specialRules": ["Capacity 1"], 
-    "weapons": [{"weapon": "TOW (3)", "mount": "Hull","equipmentId": "royal-dutch-centag-tow"}] 
+    "specialRules": ["Capacity 1"],
+    "weapons": [] 
   },
-	{ 
-    "equipmentId": "royal-dutch-centag-man-kat-1", 
-    "type": "vehicle", 
-    "vehicleName": "MAN KAT 1 Truck", 
-    "movement": [{"cat": "Wheel Roadster", "move": "4\"/20\""}], 
-    "armour": "Soft Skin", 
-    "specialRules": ["Capacity 4"] 
-  },
-
 { 
-    "equipmentId": "royal-dutch-centag-20mm-ac", 
+    "equipmentId": "royal-dutch-centag-25mm-ac", 
     "type": "weapon", 
-    "weaponName": "20mm Autocannon", 
-    "ammo": [{"AP": "2,2,1,-,-"}] 
+    "weaponName": "25mm Autocannon", 
+    "ammo": [{"AP": "2,2,1,1,-"},{"HE": "Light, 1,1,1,1,-"}] 
   },
 { 
     "equipmentId": "royal-dutch-centag-35mm-ac", 
     "type": "weapon", 
     "weaponName": "35mm Autocannon", 
-    "ammo": [{"AP": "3,3,2,1,-"},{"HE": "Light, 1,1,1,1,1"}] 
+    "ammo": [{"AP": "3,3,2,1,-"},{"HE": "Light, 1,1,1,1,-"}] 
   },
  { 
     "equipmentId": "royal-dutch-centag-90mml40", 
@@ -2045,14 +1925,13 @@
     "infantryName": "MG Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
     "weapons": [{"rof": "Medium", "range": 30},{"weapon": "M72A2 LAW (1)", "equipmentId": "royal-dutch-centag-m72-law" }] 
-  },
-	
+  },	
 { 
     "equipmentId": "royal-dutch-centag-anti-tank-fire-team", 
     "type": "infantry", 
     "infantryName": "Anti-tank Fire Team", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Panzerfaust 44 (Lanze)", "equipmentId": "royal-dutch-centag-panzerfaust44" }] 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Carl Gustav (3)", "equipmentId": "royal-dutch-centag-carl-gustav" }] 
   },
 
 
@@ -2073,9 +1952,16 @@
 { 
     "equipmentId": "royal-dutch-centag-infantry-Weapons-team-redye", 
     "type": "infantry", 
-    "infantryName": "Infantry Weapons Team - MANPAD Redye (3)", 
+    "infantryName": "Infantry Weapons Team - Dragon ATGM (3)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
-    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Redeye (3)", "equipmentId": "royal-dutch-centag-redeye" }] 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "Dragon ATGM (3)", "equipmentId": "royal-dutch-centag-dragon" }] 
+  },
+		{ 
+    "equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger", 
+    "type": "infantry", 
+    "infantryName": "Infantry Weapons Team - MANPAD Stinger (3)", 
+    "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
+    "weapons": [{"rof": "Low", "range": 20},{"weapon": "MANPAD Stinger (3)", "equipmentId": "royal-dutch-centag-stinger" }] 
   },
 { 
     "equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg", 
