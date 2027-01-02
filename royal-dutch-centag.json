@@ -7,169 +7,26 @@
   "colour": "#3F5C34",
   "units": [
     {
-      "id": "royal-dutch-centag-fsu-iltis-jeep-patrol",
-      "name": "Iltis Jeep Patrol",
+      "id": "royal-dutch-centag-fsu-jeep-patrol",
+      "name": "Jeep Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 3,
-      "points": 12,
-      "br": 1,
-      "morale": "C",
+      "maxQty": 2,
+      "points": 26,
+      "br": 2,
+      "morale": "P",
       "unitComposition": [
-          {"qty": 2,"name": "MG-3 armed Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep-mg3"}
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-        {"name": "Mortar Spotter"}
-      ],
-		"options": [
-		{
-          "id": "royal-dutch-centag-fsu-iltis-jeep-patrol-1",
-          "name": "Upgrade 1 jeep to M40 recoiless Rifle",
-          "points": 3,
-          "br": 0,
-			"composition": 
-          [ 
-          {"qty": 1, "name": "M40 recoiless Rifle armed Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep-m40"},
-			  {"qty": 1,"name": "MG-3 armed Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep-mg3"}
-          ]
-}
-		]
-
-    },
- {
-      "id": "royal-dutch-centag-fsu-iltis-jeep-tow-anti-tank-section",
-      "name": "Iltis Jeep Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 34,
-      "br": 1,
-      "morale": "C",
-      "unitComposition": [
-          {"qty": 2,"name": "TOW (3) armed Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep-tow"}
-      ],
-      "specialRules": [
-        {"name": "Ambush"}
-      ]
-    },
-{
-      "id": "royal-dutch-centag-fsu-panzerjaeger-section",
-      "name": "Panzerjaeger Section",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 48,
-      "br": 4,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "Kanonen Jagdpanzer","equipmentId": "royal-dutch-centag-kanonen-jagdpanzer" }
-      ],
-      "specialRules": [
-        {"name": "Ambush"}
-      ],
-      "optionGroupLimits": [
-{ "groupName": "May replace both with:","options": ["royal-dutch-centag-fsu-panzerjaeger-section-1", "royal-dutch-centag-fsu-panzerjaeger-section-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-fsu-panzerjaeger-section-1",
-          "name": "Raketen Jagdpanzer 2",
-          "points": 8,
-          "br": 0,
-         "composition": [{"qty": 2, "name": "Raketen Jagdpanzer 2","equipmentId": "royal-dutch-centag-raketen-jagdpanzer","mode": "replace" }]
-          },
-			 {
-          "id": "royal-dutch-centag-fsu-panzerjaeger-section-2",
-          "name": "Jaguar 1",
-          "points": 16,
-          "br": 0,
-         "composition": [{"qty": 2, "name": "jaguar 1","equipmentId": "royal-dutch-centag-jaguar-1","mode": "replace" }
-		 ]
-
-    }
-	  ]
-},
-{
-      "id": "royal-dutch-centag-fsu-dismounted-panzer-grenadier-platoon",
-      "name": "Dismounted Panzer Grenadier Platoon",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 35,
-      "br": 5,
-      "morale": "C",
-      "unitComposition": [
-        {
-          "qty": 3,
-          "name": "Machine Gun Fire Teams in foxholes",
-          "equipmentId": "royal-dutch-centag-mg-fire-team" 
-        },
-		  {
-          "qty": 2,
-          "name": "Anti-tank Fire Teams in foxholes",
-          "equipmentId": "royal-dutch-centag-anti-tank-fire-team"
-        }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"}
-      ],
-            
-      "options": []
-    },
-{
-      "id": "royal-dutch-centag-fsu-armoured-jaeger-reconnaissance-patrol",
-      "name": "Armoured Jaeger Reconnaissance Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 3,
-      "points": 22,
-      "br": 3,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "MG Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" },
-		{"qty": 1, "name": "Anti-tank Fire Teams in foxholes","equipmentId": "royal-dutch-centag-anti-tank-fire-team-dragon"},
-         {"qty": 1, "name": "Fuchs","equipmentId": "royal-dutch-centag-fuchs"}
+          {"qty": 2,"name": "M38 Jeep","equipmentId": "royal-dutch-centag-m38-jeep"},
+		  {"qty": 1,"name": "Machine Gun Fire Team","equipmentId": "royal-dutch-centag-mg-fire-team"},
+		  {"qty": 1,"name": "Dragon Weapons Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
       ],
       "specialRules": [
         {"name": "Scout"}
       ],
-      
-      "options": []
-    },
-{
-      "id": "royal-dutch-centag-fsu-armoured-car-patrol",
-      "name": "Armoured Car Patrol",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 2,
-      "points": 18,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 2, "name": "Kurz Armoured Cars","equipmentId": "royal-dutch-centag-kurz" }
-      ],
-      "specialRules": [
-        {"name": "Scout"},
-		{"name": "Mortar Spotter"}
-      ],
-      
-      "optionGroupLimits": [
-{ "groupName": "May replace both with:","options": ["royal-dutch-centag-fsu-armoured-car-patrol-1"], "min": 0, "max": 1 }
+		"options": []
 
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-fsu-armoured-car-patrol-1",
-          "name": "Luchs Armoured Car",
-          "points": 3,
-          "br": 0,
-         "composition": [{"qty": 2, "name": "Luchs Armoured Car","equipmentId": "royal-dutch-centag-luchs"}]
-          }
-	  ]
     },
-{
+	  {
       "id": "royal-dutch-centag-fsu-bo-105m-scout-helicopter",
       "name": "Bo-105M Scout Helicopter",
       "category": "Forward Screen Units",
@@ -181,18 +38,27 @@
       "unitComposition": [{"qty": 1,"name": "Bo-105M Helicopter","equipmentId": "royal-dutch-centag-bo-105m"}],
       "specialRules": [{"name": "Helicopter"},{"name": "Scout 3"},{"name": "Artillery Spotter"}],
       
-"options": [
-		{
-          "id": "royal-dutch-centag-fsu-oh-6-cayuse-scout-helicopter-1",
-          "name": "Timed 155mm Artillery Strike",
-          "points": 24,
-          "br": 0,
-			"composition": 
-          [ 
-          {"qty": 1, "name": "Timed 155mm Artillery Strike", "mode": "append"}
-          ]
-}
-	]
+"options": []
+    },
+{
+      "id": "royal-dutch-centag-fsu-dismounted-infantry-platoon",
+      "name": "Dismounted Infnatry Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 63,
+      "br": 8,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4,"name": "Machine Gun Fire Teams in foxholes","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 3,"name": "Anti-tank Team (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"},
+		{"qty": 1,"name": "Dragon Weapons Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+            
+      "options": []
     },
 {
       "id": "royal-dutch-centag-fsu-mortar-observation-officer",
@@ -202,7 +68,7 @@
       "maxQty": 1,
       "points": 10,
       "br": 2,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "royal-dutch-centag-infantry-command-team" }
       ],
@@ -215,52 +81,6 @@
       "options": []
     },
 {
-      "id": "royal-dutch-centag-fsu-leopard-tank-platoon",
-      "name": "Leopard Tank Platoon",
-      "category": "Forward Screen Units",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 120,
-      "br": 12,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 4, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
-      ],
-      "specialRules": [
-        {"name": "Dug-in"},
-		  {"name": "Advanced Sights"}
-      ],
-      "optionGroupLimits": [
-{ "groupName": "Replace all 1A1A1s with:","options": ["royal-dutch-centag-fsu-leopard-tank-platoon-1","royal-dutch-centag-fsu-leopard-tank-platoon-2","royal-dutch-centag-fsu-leopard-tank-platoon-3"], "min": 0, "max": 1 }
-
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-fsu-leopard-tank-platoon-1",
-          "name": "Leopard 1A3",
-          "points": 8,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "royal-dutch-centag-leopard-1a3","mode": "replace" }]
-    },
-		  {
-          "id": "royal-dutch-centag-fsu-leopard-tank-platoon-2",
-          "name": "Leopard 1A4",
-          "points": 28,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "royal-dutch-centag-leopard-1a4","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    },
-		   {
-          "id": "royal-dutch-centag-fsu-leopard-tank-platoon-3",
-          "name": "Leopard 2",
-          "points": 8,
-          "br": -2,
-         "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "royal-dutch-centag-leopard-2","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
-},
-{
       "id": "royal-dutch-centag-fsu-artillery-observation-officer",
       "name": "Artillery Observation Officer",
       "category": "Forward Screen Units",
@@ -268,7 +88,7 @@
       "maxQty": 1,
       "points": 12,
       "br": 2,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team in Foxholes","equipmentId": "royal-dutch-centag-infantry-command-team" }
       ],
@@ -281,34 +101,128 @@
       "options": []
     },
 {
-      "id": "royal-dutch-centag-fsu-air-defence-battery",
-      "name": "Air Defence Battery",
+      "id": "royal-dutch-centag-fsu-reconnaissance-teams",
+      "name": "Reconnaissance Teams",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 48,
+      "br": 6,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "M113 C&V","equipmentId": "royal-dutch-centag-m113-candv"},
+		  {"qty": 2, "name": "MG Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" }
+         
+      ],
+      "specialRules": [
+        {"name": "Scout"},
+		  {"name": "Mortar Spotter"}
+      ],
+      
+      "options": []
+    },
+{
+      "id": "royal-dutch-centag-fsu-tank-group",
+      "name": "Tank Group",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 30,
-      "br": 2,
-      "morale": "C",
+      "points": 77,
+      "br": 9,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 2, "name": "Flakpanzer Gepard","equipmentId": "royal-dutch-centag-gepard" }
+        {"qty": 2, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" },
+		  {"qty": 1, "name": "M113","equipmentId": "royal-dutch-centag-m113"},
+		     {"qty": 1,"name": "Machine Gun Fire Team","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 1,"name": "Anti-tank Team (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"}
       ],
       "specialRules": [
-        {"name": "AA"}
+        {"name": "Scout"}
       ],
       "optionGroupLimits": [
-{ "groupName": "Replace both with:","options": ["royal-dutch-centag-fsu-air-defence-battery-1"], "min": 0, "max": 1 }
+{ "groupName": "Replace both Leopard 1A1A1s with:","options": ["royal-dutch-centag-fsu-tank-group-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
-		  {
-          "id": "royal-dutch-centag-fsu-air-defence-battery-1",
-          "name": "Marder Roland",
-          "points": 8,
-          "br": 0,
-         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "royal-dutch-centag-roland","mode": "replace" }]
+		   {
+          "id": "royal-dutch-centag-fsu-tank-group-1",
+          "name": "Leopard 2",
+          "points": 35,
+          "br": 2,
+         "composition": [{"qty": 2, "name": "Leopard 2","equipmentId": "royal-dutch-centag-leopard-2","mode": "modify", "replaces": "Leopard 1A1A1" }],
+		 "addSpecialRules": ["Advanced Sights"]
     }
-    	  ]
+	  ]
+},  
+{
+      "id": "royal-dutch-centag-fsu-tank-platoon-centurion",
+      "name": "Tank Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 115,
+      "br": 15,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 5, "name": "Centurion 5/2","equipmentId": "royal-dutch-centag-centurion-5-2" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ]  
 },
+	  {
+      "id": "royal-dutch-centag-fsu-tank-platoon-leopard",
+      "name": "Tank Platoon",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 150,
+      "br": 15,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 5, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ]  
+},
+{
+      "id": "royal-dutch-centag-fsu-anti-tank-battery",
+      "name": "Reconnaissance Teams",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 46,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "YP-765 PRAT","equipmentId": "royal-dutch-centag-yp=765-prat"}
+         
+      ],
+      "specialRules": [
+        {"name": "Ambush"}
+      ],
+      "options": []
+    },
+{
+      "id": "royal-dutch-centag-fsu-road-block",
+      "name": "Road Block",
+      "category": "Forward Screen Units",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 10,
+      "morale": "",
+      "br": 0,
+      "notes": "Rubble, trees, wrecks, tank traps, etc. that block a single road anywhere in your deployment zone or no-mans land. The road is impassable at the road-block unless the road-block is destoryed.",
+      "unitComposition": [],
+      "specialRules": [
+        {"name": "Forward Deployed"}
+      ],
+      
+      "options": []
+    },
 {
       "id": "royal-dutch-centag-fsu-bridge-demolition",
       "name": "Bridge Demolition",
@@ -329,12 +243,12 @@
       "name": "ATGM Dug-Out",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 2,
-      "points": 28,
+      "maxQty": 1,
+      "points": 17,
       "br": 1,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Weapons Team with a MILAN ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "royal-dutch-centag-infantry-Weapons-team-milan"}
+        {"qty": 1, "name": "Infantry Weapons Team with a Dragon ATGM deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
       ],
       "specialRules": [
         {"name": "Ambush"},
@@ -344,41 +258,43 @@
       "options": []
     },
 {
-      "id": "royal-dutch-centag-fsu-sniper-hideout",
-      "name": "Sniper-Hideout",
+      "id": "royal-dutch-centag-fsu-sgpmg-dug-out",
+      "name": "ATGM Dug-Out",
       "category": "Forward Screen Units",
       "minQty": 0,
-      "maxQty": 1,
-      "points": 16,
+      "maxQty": 2,
+      "points": 9,
       "br": 1,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "royal-dutch-centag-infantry-sniper-team"}
+        {"qty": 1, "name": "Infantry Weapons Team with a sGPMG deployed in a dug-out. The cover is lost of the unit moves (3 Ammo).","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg"}
       ],
       "specialRules": [
-        {"name": "Sniper"},
-         {"name": "Behind Enemy Lines"},
-         {"name": "Forward Deployed"},
-		  {"name": "Ambush"}
+        {"name": "Ambush"},
+         {"name": "Dug-in"}
       ],
-      
       "options": []
     },
 {
-      "id": "royal-dutch-centag-fsu-road-block",
-      "name": "Road Block",
+      "id": "royal-dutch-centag-fsu-long-range-reconnaissance-patrol",
+      "name": "Long Range Reconnaissance Patrol",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 10,
-      "morale": "",
-      "br": 0,
-      "notes": "Rubble, trees, wrecks, tank traps, etc. that block a single road anywhere in your deployment zone or no-mans land. The road is impassable at the road-block unless the road-block is destoryed.",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
+      "points": 32,
+      "br": 1,
+      "morale": "E",
+      "unitComposition": [
+        {"qty": 1,"name": "Machine Gun Fire Team","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		  {"qty": 1,"name": "Anti-tank Team (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"}
       ],
-      
+      "specialRules": [
+        {"name": "Ambush"},
+		  {"name": "Scout"},
+		  {"name": "Behind Enemy Lines"},
+		  {"name": "Artillery Spotter"},
+         {"name": "Dug-in (Optional)"}
+      ],
       "options": []
     },
 {
@@ -429,22 +345,23 @@
       
       "options": []
     },
-	  {
-      "id": "royal-dutch-centag-fsu-hidden-claymore-anti-personnel-minefield",
-      "name": "Hidden Claymore Anti-personnel Minefield",
+{
+      "id": "royal-dutch-centag-fsu-air-defence-team",
+      "name": "Air Defence Battery",
       "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 15,
-      "br": 0,
-      "notes": "A single, unmarked anti-personnel minefield . Note down on a sketch map where the centre of the claymore minefiled is.",
-      "unitComposition": [],
-      "specialRules": [
-        {"name": "Forward Deployed"}
+      "points": 12,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Weapons Team - MANPAD Stinger in a foxhole.","equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger"}
       ],
-      
-      "options": []
-    },
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+      "optionGroupLimits": []
+},
 {
       "id": "royal-dutch-centag-fsu-fortified-building",
       "name": "Fortified Building",
@@ -459,176 +376,189 @@
       "options": []
     },
 {
-      "id": "royal-dutch-centag-vu-leopard-tank-platoon",
-      "name": "Leopard Tank Platoon",
-      "category": "Vanguard Unit",
+      "id": "royal-dutch-centag-fsu-sniper-hideout",
+      "name": "Sniper-Hideout",
+      "category": "Forward Screen Units",
       "minQty": 0,
       "maxQty": 1,
-      "points": 120,
-      "br": 12,
-      "morale": "C",
+      "points": 16,
+      "br": 1,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 4, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
+        {"qty": 1, "name": "Infantry Sniper Team concealed and deployed in Reinforced Cover.","equipmentId": "royal-dutch-centag-infantry-sniper-team"}
       ],
       "specialRules": [
-		  {"name": "Advanced Sights"}
+        {"name": "Sniper"},
+         {"name": "Behind Enemy Lines"},
+         {"name": "Forward Deployed"},
+		  {"name": "Ambush"}
       ],
-      "optionGroupLimits": [
-{ "groupName": "Replace all 1A1A1s with:","options": ["royal-dutch-centag-vu-leopard-tank-platoon-1","royal-dutch-centag-vu-leopard-tank-platoon-2","royal-dutch-centag-vu-leopard-tank-platoon-3"], "min": 0, "max": 1 }
-
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-vu-leopard-tank-platoon-1",
-          "name": "Leopard 1A3",
-          "points": 8,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "royal-dutch-centag-leopard-1a3","mode": "replace" }]
+      
+      "options": []
     },
-		  {
-          "id": "royal-dutch-centag-vu-leopard-tank-platoon-2",
-          "name": "Leopard 1A4",
-          "points": 28,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "royal-dutch-centag-leopard-1a4","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    },
-		   {
-          "id": "royal-dutch-centag-vu-leopard-tank-platoon-3",
-          "name": "Leopard 2",
-          "points": 80,
-          "br": 4,
-         "composition": [{"qty": 4, "name": "Leopard 2","equipmentId": "royal-dutch-centag-leopard-2","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
-},
 {
-      "id": "royal-dutch-centag-vu-panzer-grenadier-platoon",
-      "name": "Panzer Grenadier Platoon",
+      "id": "royal-dutch-centag-vu-tank-platoon-centurion",
+      "name": "Tank Platoon",
       "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
-      "points": 49,
-      "br": 8,
-      "morale": "C",
+      "points": 115,
+      "br": 15,
+      "morale": "P",
       "unitComposition": [
-        {
-          "qty": 3,
-          "name": "Machine Gun Fire Teams",
-          "equipmentId": "royal-dutch-centag-mg-fire-team" 
-        },
-		  {
-          "qty": 2,
-          "name": "Anti-tank Fire Teams",
-          "equipmentId": "royal-dutch-centag-anti-tank-fire-team"
-        },
-		  {
-          "qty": 3,
-          "name": "M113A1G APC",
-          "equipmentId": "royal-dutch-centag-m113a1g" 
-        }
+        {"qty": 5, "name": "Centurion 5/2","equipmentId": "royal-dutch-centag-centurion-5-2" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ]  
+},
+	  {
+      "id": "royal-dutch-centag-vu-tank-platoon-leopard",
+      "name": "Tank Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 150,
+      "br": 15,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 5, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ]  
+},
+{
+      "id": "royal-dutch-centag-vu-armoured-infantry-platoon-yp-408",
+      "name": "Armoued Infantry Platoon (YP-408)",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 83,
+      "br": 12,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4,"name": "Yp-408","equipmentId": "royal-dutch-centag-yp-408" },
+		  {"qty": 4,"name": "Machine Gun Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 3,"name": "Anti-tank Fire Teams (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"},
+		{"qty": 1, "name": "Infantry Weapons Team with a Dragon ATGM","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
       ],
       "specialRules": [
         {"name": "Dug-in"}
       ],
        "optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["royal-dutch-centag-vu-panzer-grenadier-platoon-1","royal-dutch-centag-vu-panzer-grenadier-platoon-2","royal-dutch-centag-vu-panzer-grenadier-platoon-3","royal-dutch-centag-vu-panzer-grenadier-platoon-4"], "min": 0, "max": 1 },
-		   { "groupName": "Replace all M113A1Gs with:","options": ["royal-dutch-centag-vu-panzer-grenadier-platoon-5"], "min": 0, "max": 1 }
+{ "groupName": "Must add one of the following Infantry Weapons Teams and 1 YP-408:","options": ["royal-dutch-centag-vu-armoured-infantry-platoon-yp-408-1","royal-dutch-centag-vu-armoured-infantry-platoon-yp-408-2"], "min": 1, "max": 1 }
 
 ],     
       "options": [
 		  {
-          "id": "royal-dutch-centag-vu-panzer-grenadier-platoon-1",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
+          "id": "royal-dutch-centag-vu-armoured-infantry-platoon-yp-408-1",
+          "name": "Stinger MANPAD Team",
+          "points": 13,
+          "br": 2,
+		"morale": "P",
          "composition": [
-			 {"qty": 1, "name": "Sniper Team","equipmentId": "royal-dutch-centag-infantry-sniper-team", "mode": "append" }
+			 {"qty": 1, "name": "Infantry Weapons Team - MANPAD Stinger","equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger"},
+			 {"qty": 1,"name": "YP-408","equipmentId": "royal-dutch-centag-yp-408", "mode": "append" },
 						]
     },
 		  {
-          "id": "royal-dutch-centag-vu-panzer-grenadier-platoon-2",
-          "name": "MILAN ATGM Team",
-          "points": 18,
-          "br": 1,
-		"morale": "C",
+          "id": "royal-dutch-centag-vu-armoured-infantry-platoon-yp-408-2",
+          "name": "sGPMG Team",
+          "points": 9,
+          "br": 2,
+		"morale": "P",
          "composition": [
-			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-milan", "mode": "append" }
+			 {"qty": 1, "name": "sGPMGTeam","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg", "mode": "append" },
+			 {"qty": 1,"name": "YP-408","equipmentId": "royal-dutch-centag-yp-408", "mode": "append" },
 						]
+    }
+	  ]
     },
-		  {
-          "id": "royal-dutch-centag-vu-panzer-grenadier-platoon-3",
-          "name": "Redeye Manpad Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
-         "composition": [
-			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-redeye", "mode": "append" }
-						]
-    },
-		  {
-          "id": "royal-dutch-centag-vu-panzer-grenadier-platoon-4",
-          "name": "sMG-3 Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
-         "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg","mode": "append" }
-						]
-    },
+	  {
+      "id": "royal-dutch-centag-vu-armoured-infantry-platoon-ypr-765",
+      "name": "Armoued Infantry Platoon (YPR-765)",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 103,
+      "br": 12,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4,"name": "Yp-408","equipmentId": "royal-dutch-centag-yp-408" },
+		  {"qty": 4,"name": "Machine Gun Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 3,"name": "Anti-tank Fire Teams (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"},
+		{"qty": 1, "name": "Infantry Weapons Team with a Dragon ATGM","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+       "optionGroupLimits": [
+{ "groupName": "Must add one of the following Infantry Weapons Teams and 1 YPR-765:","options": ["royal-dutch-centag-vu-armoured-infantry-platoon-ypr-765-1","royal-dutch-centag-vu-armoured-infantry-platoon-ypr-765-2"], "min": 1, "max": 1 }
 
+],     
+      "options": [
 		  {
-          "id": "royal-dutch-centag-vu-panzer-grenadier-platoon-5",
-          "name": "Marder 1A1",
-          "points": 45,
-          "br": 3,
-		"morale": "C",
+          "id": "royal-dutch-centag-vu-armoured-infantry-platoon-ypr-765-1",
+          "name": "Stinger MANPAD Team",
+          "points": 13,
+          "br": 2,
+		"morale": "P",
          "composition": [
-			 {"qty": 1, "name": "Marder 1A1","equipmentId": "royal-dutch-centag-marder-1a1","mode": "modify", "replaces": "M113A1G APC" }
+			 {"qty": 1, "name": "Infantry Weapons Team - MANPAD Stinger","equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger"},
+			 {"qty": 1,"name": "YPR-765","equipmentId": "royal-dutch-centag-ypr-765", "mode": "append" },
+						]
+    },
+		  {
+          "id": "royal-dutch-centag-vu-armoured-infantry-platoon-ypr-765-2",
+          "name": "sGPMG Team",
+          "points": 9,
+          "br": 2,
+		"morale": "P",
+         "composition": [
+			 {"qty": 1, "name": "sGPMGTeam","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg", "mode": "append" },
+			 {"qty": 1,"name": "YR-765","equipmentId": "royal-dutch-centag-ypr-765", "mode": "append" },
 						]
     }
 	  ]
     },
 {
-      "id": "royal-dutch-centag-mc-leopard-tank-platoon",
-      "name": "Leopard Tank Platoon",
-      "category": "Main Column",
+      "id": "royal-dutch-centag-mc-tank-platoon-centurion",
+      "name": "Tank Platoon",
+      "category": "Vanguard Unit",
       "minQty": 0,
-      "maxQty": 2,
-      "points": 120,
-      "br": 12,
-      "morale": "C",
+      "maxQty": 1,
+      "points": 115,
+      "br": 15,
+      "morale": "P",
       "unitComposition": [
-        {"qty": 4, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
+        {"qty": 5, "name": "Centurion 5/2","equipmentId": "royal-dutch-centag-centurion-5-2" }
       ],
       "specialRules": [
+        {"name": "Dug-in"},
 		  {"name": "Advanced Sights"}
-      ],
-      "optionGroupLimits": [
-{ "groupName": "Replace all 1A1A1s with:","options": ["royal-dutch-centag-mc-leopard-tank-platoon-1","royal-dutch-centag-mc-leopard-tank-platoon-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-mc-leopard-tank-platoon-1",
-          "name": "Leopard 1A3",
-          "points": 8,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A3","equipmentId": "royal-dutch-centag-leopard-1a3","mode": "replace" }]
-    },
-		  {
-          "id": "royal-dutch-centag-mc-leopard-tank-platoon-2",
-          "name": "Leopard 1A4",
-          "points": 28,
-          "br": 0,
-         "composition": [{"qty": 4, "name": "Leopard 1A4","equipmentId": "royal-dutch-centag-leopard-1a4","mode": "replace" }],
-		 "addSpecialRules": ["Advanced Sights"]
-    }
-	  ]
+      ]  
 },
 	  {
+      "id": "royal-dutch-centag-mc-tank-platoon-leopard",
+      "name": "Tank Platoon",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 150,
+      "br": 15,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 5, "name": "Leopard 1A1A1","equipmentId": "royal-dutch-centag-leopard-1a1a1" }
+      ],
+      "specialRules": [
+        {"name": "Dug-in"},
+		  {"name": "Advanced Sights"}
+      ]  
+},
+	{
       "id": "royal-dutch-centag-mc-military-police-team",
       "name": "Military Police Team",
       "category": "Main Column",
@@ -638,103 +568,236 @@
       "br": 2,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" },
-        {"qty": 1, "name": "Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep"}
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" }
+       
       ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Traffic Control"}
       ],
-      
-      "options": []
+      "optionGroupLimits": [
+{ "groupName": "Choose Transport:","options": ["royal-dutch-centag-mc-military-police-team-1","royal-dutch-centag-mc-military-police-team-2"], "min": 1, "max": 1 }
+
+],     
+      "options": [
+		  {
+          "id": "royal-dutch-centag-mc-military-police-team-1",
+          "name": "M38 Jeep",
+          "points": 0,
+          "br": 0,
+		"morale": "P",
+         "composition": [
+		 {"qty": 1, "name": "M38 Jeep","equipmentId": "royal-dutch-centag-m38-jeep"}
+						]
     },
+		  {
+          "id": "royal-dutch-centag-mc-military-police-team-2",
+          "name": "Land Rover",
+          "points": 0,
+          "br": 0,
+		"morale": "P",
+         "composition": [
+			 {"qty": 1, "name": "Land Rover","equipmentId": "royal-dutch-centag-land-rover"}
+						]
+    }
+	  ]
+    },  
 {
-      "id": "royal-dutch-centag-mc-panzer-grenadier-platoon",
-      "name": "Panzer Grenadier Platoon",
-      "category": "Main Column",
+      "id": "royal-dutch-centag-mc-armoured-infantry-platoon-yp-408",
+      "name": "Armoued Infantry Platoon (YP-408)",
+      "category": "Vanguard Unit",
       "minQty": 0,
       "maxQty": 1,
-      "points": 49,
-      "br": 8,
-      "morale": "C",
+      "points": 83,
+      "br": 12,
+      "morale": "P",
       "unitComposition": [
-        {
-          "qty": 3,
-          "name": "Machine Gun Fire Teams",
-          "equipmentId": "royal-dutch-centag-mg-fire-team" 
-        },
-		  {
-          "qty": 2,
-          "name": "Anti-tank Fire Teams",
-          "equipmentId": "royal-dutch-centag-anti-tank-fire-team"
-        },
-		  {
-          "qty": 3,
-          "name": "M113A1G APC",
-          "equipmentId": "royal-dutch-centag-m113a1g" 
-        }
+        {"qty": 4,"name": "Yp-408","equipmentId": "royal-dutch-centag-yp-408" },
+		  {"qty": 4,"name": "Machine Gun Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 3,"name": "Anti-tank Fire Teams (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"},
+		{"qty": 1, "name": "Infantry Weapons Team with a Dragon ATGM","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
       ],
       "specialRules": [
         {"name": "Dug-in"}
       ],
        "optionGroupLimits": [
-{ "groupName": "May add 1 of the following Infantry Weapons Teams:","options": ["royal-dutch-centag-mc-panzer-grenadier-platoon-1","royal-dutch-centag-mc-panzer-grenadier-platoon-2","royal-dutch-centag-mc-panzer-grenadier-platoon-3","royal-dutch-centag-mc-panzer-grenadier-platoon-4"], "min": 0, "max": 1 },
-{ "groupName": "Replace all M113A1Gs with:","options": ["royal-dutch-centag-mc-panzer-grenadier-platoon-5"], "min": 0, "max": 1 }
+{ "groupName": "Must add one of the following Infantry Weapons Teams and 1 YP-408:","options": ["royal-dutch-centag-mc-armoured-infantry-platoon-yp-408-1","royal-dutch-centag-mc-armoured-infantry-platoon-yp-408-2"], "min": 1, "max": 1 }
 
 ],     
       "options": [
 		  {
-          "id": "royal-dutch-centag-mc-panzer-grenadier-platoon-1",
-          "name": "Sniper Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
+          "id": "royal-dutch-centag-mc-armoured-infantry-platoon-yp-408-1",
+          "name": "Stinger MANPAD Team",
+          "points": 13,
+          "br": 2,
+		"morale": "P",
          "composition": [
-			 {"qty": 1, "name": "Sniper Team","equipmentId": "royal-dutch-centag-infantry-sniper-team","mode": "append" }
+			 {"qty": 1, "name": "Infantry Weapons Team - MANPAD Stinger","equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger"},
+			 {"qty": 1,"name": "YP-408","equipmentId": "royal-dutch-centag-yp-408", "mode": "append" },
 						]
     },
 		  {
-          "id": "royal-dutch-centag-mc-panzer-grenadier-platoon-2",
-          "name": "MILAN ATGM Team",
-          "points": 18,
-          "br": 1,
-		"morale": "C",
+          "id": "royal-dutch-centag-mc-armoured-infantry-platoon-yp-408-2",
+          "name": "sGPMG Team",
+          "points": 9,
+          "br": 2,
+		"morale": "P",
          "composition": [
-			 {"qty": 1, "name": "MILAN ATGM Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-milan","mode": "append" }
-						]
-    },
-		  {
-          "id": "royal-dutch-centag-mc-panzer-grenadier-platoon-3",
-          "name": "Redeye Manpad Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
-         "composition": [
-			 {"qty": 1, "name": "Redeye Manpad Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-redeye","mode": "append" }
-						]
-    },
-		  {
-          "id": "royal-dutch-centag-mc-panzer-grenadier-platoon-4",
-          "name": "sMG-3 Team",
-          "points": 6,
-          "br": 1,
-		"morale": "C",
-         "composition": [
-			 {"qty": 1, "name": "sMG-3 Team","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg","mode": "append" }
-						]
-    },
-		  {
-          "id": "royal-dutch-centag-mc-panzer-grenadier-platoon-5",
-          "name": "Marder 1A1",
-          "points": 45,
-          "br": 3,
-		"morale": "C",
-         "composition": [
-			 {"qty": 1, "name": "Marder 1A1","equipmentId": "royal-dutch-centag-marder-1a1","mode": "modify", "replaces": "M113A1G APC" }
+			 {"qty": 1, "name": "sGPMGTeam","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg", "mode": "append" },
+			 {"qty": 1,"name": "YP-408","equipmentId": "royal-dutch-centag-yp-408", "mode": "append" },
 						]
     }
 	  ]
     },
+	  {
+      "id": "royal-dutch-centag-mc-armoured-infantry-platoon-ypr-765",
+      "name": "Armoued Infantry Platoon (YPR-765)",
+      "category": "Vanguard Unit",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 103,
+      "br": 12,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 4,"name": "Yp-408","equipmentId": "royal-dutch-centag-yp-408" },
+		  {"qty": 4,"name": "Machine Gun Fire Teams","equipmentId": "royal-dutch-centag-mg-fire-team" },
+		{"qty": 3,"name": "Anti-tank Fire Teams (Carl Gustav)","equipmentId": "royal-dutch-centag-anti-tank-fire-team"},
+		{"qty": 1, "name": "Infantry Weapons Team with a Dragon ATGM","equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon"}
+      ],
+      "specialRules": [
+        {"name": "Dug-in"}
+      ],
+       "optionGroupLimits": [
+{ "groupName": "Must add one of the following Infantry Weapons Teams and 1 YPR-765:","options": ["royal-dutch-centag-mc-armoured-infantry-platoon-ypr-765-1","royal-dutch-centag-mc-armoured-infantry-platoon-ypr-765-2"], "min": 1, "max": 1 }
+
+],     
+      "options": [
+		  {
+          "id": "royal-dutch-centag-mc-armoured-infantry-platoon-ypr-765-1",
+          "name": "Stinger MANPAD Team",
+          "points": 13,
+          "br": 2,
+		"morale": "P",
+         "composition": [
+			 {"qty": 1, "name": "Infantry Weapons Team - MANPAD Stinger","equipmentId": "royal-dutch-centag-infantry-Weapons-team-stinger"},
+			 {"qty": 1,"name": "YPR-765","equipmentId": "royal-dutch-centag-ypr-765", "mode": "append" },
+						]
+    },
+		  {
+          "id": "royal-dutch-centag-mc-armoured-infantry-platoon-ypr-765-2",
+          "name": "sGPMG Team",
+          "points": 9,
+          "br": 2,
+		"morale": "P",
+         "composition": [
+			 {"qty": 1, "name": "sGPMGTeam","equipmentId": "royal-dutch-centag-infantry-Weapons-team-sgpmg", "mode": "append" },
+			 {"qty": 1,"name": "YR-765","equipmentId": "royal-dutch-centag-ypr-765", "mode": "append" },
+						]
+    }
+	  ]
+    },
+{
+      "id": "royal-dutch-centag-mc-battlegroup-commander",
+      "name": "Battlegroup Commander",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 22,
+      "br": 4,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" },
+        {"qty": 1, "name": "YP-408","equipmentId": "royal-dutch-centag-yp-408" }
+      ],
+      "specialRules": [{"name": "Senior Officer"}],
+    
+"optionGroupLimits": [
+{ "groupName": "Replace YP-48 with:","options": ["royal-dutch-centag-mc-battlegroup-commander-1"], "min": 0, "max": 1 },
+{ "groupName": "Replace Infantry Command Team and Yp-408 with:","options": ["royal-dutch-centag-mc-battlegroup-commander-2","royal-dutch-centag-mc-battlegroup-commander-3"], "min": 0, "max": 1 }
+
+],
+	"options": [
+        {
+          "id": "royal-dutch-centag-mc-battlegroup-commander-1",
+          "name": "YPR-765",
+          "points": 5,
+          "br": 0,
+			"excludes": ["Leopard 1A1A1","Centurion 5/2",
+          "composition": [
+              {"qty": 1, "name": "YPR-765", "equipmentId": "royal-dutch-centag-ypr-765", "mode": "modify", "replaces": "YP-408"}  
+            ]
+          },
+		{
+          "id": "royal-dutch-centag-mc-battlegroup-commander-2",
+          "name": "Centurion 5/2",
+          "points": 10,
+          "br": 1,
+			"excludes": ["YPR-765"],
+          "composition": [
+              {"qty": 1, "name": "Centurion 5/2", "equipmentId": "royal-dutch-centag-centurion-5-2"}  
+            ]
+          },
+		{
+          "id": "royal-dutch-centag-mc-battlegroup-commander-3",
+          "name": "Leopard 1A1A1",
+          "points": 15,
+          "br": 1,
+			"excludes": ["YPR-765"],
+          "composition": [
+              {"qty": 1, "name": "Leopard 1A1A1", "equipmentId": "royal-dutch-centag-leopard-1a1a1"}  
+            ]
+          }
+	]
+    },
+{
+      "id": "royal-dutch-centag-mc-forward-observation-officer",
+      "name": "Forward Observation Officer",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 13,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" },
+        {"qty": 1, "name": "Land Rover","equipmentId": "royal-dutch-centag-land-rover"}
+      ],
+      "specialRules": [
+        {"name": "Officer"},
+         {"name": "Artillery Spotter"}
+      ],
+      
+      "optionGroupLimits": [
+
+{ "groupName": "Replace Land Rover with:","options": ["royal-dutch-centag-mc-forward-observation-officer-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "royal-dutch-centag-mc-forward-observation-officer-1",
+          "name": "Fuchs",
+          "points": 4,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "YPR-765 PRCO", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "royal-dutch-centag-ypr-765-prco" }  
+            ]
+		}
+          ]
+        },
+
+
+
+
+
+
+
+
+	  
+
+
+
+	  
+
 {
       "id": "royal-dutch-centag-mc-tactical-operations-centre",
       "name": "Tactical Operations Centre",
@@ -805,7 +868,7 @@
       "maxQty": 1,
       "points": 17,
       "br": 3,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team"}
        ],
@@ -887,7 +950,7 @@
       "maxQty": 1,
       "points": 10,
       "br": 0,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
 		  
        ],
@@ -920,103 +983,8 @@
           }
           ]
 },
-{
-      "id": "royal-dutch-centag-mc-battlegroup-commander",
-      "name": "Battlegroup Commander",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 23,
-      "br": 4,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" },
-        {"qty": 1, "name": "M113A1G","equipmentId": "royal-dutch-centag-m113a1g" }
-      ],
-      "specialRules": [{"name": "Senior Officer"}],
-    
-"optionGroupLimits": [
-{ "groupName": "Replace M113A1G with:","options": ["royal-dutch-centag-mc-battlegroup-commander-1","royal-dutch-centag-mc-battlegroup-commander-2"], "min": 0, "max": 1 },
-{ "groupName": "Replace Infantry Command Team and M113A1G with:","options": ["royal-dutch-centag-mc-battlegroup-commander-3"], "min": 0, "max": 1 }
 
-],
-	"options": [
-        {
-          "id": "royal-dutch-centag-mc-battlegroup-commander-1",
-          "name": "Fuchs",
-          "points": 0,
-          "br": 0,
-			"excludes": ["Leopard 1A4"],
-          "composition": [
-              {"qty": 1, "name": "Fuchs", "equipmentId": "royal-dutch-centag-fuchs", "mode": "modify", "replaces": "M113A1G"}  
-            ]
-          },
-		{
-          "id": "royal-dutch-centag-mc-battlegroup-commander-2",
-          "name": "Marder 1A1",
-          "points": 15,
-          "br": 1,
-			"excludes": ["Leopard 1A4"],
-          "composition": [
-              {"qty": 1, "name": "Marder 1A1", "equipmentId": "royal-dutch-centag-marder-1a1", "mode": "modify", "replaces": "M113A1G"}  
-            ]
-          },
-		{
-          "id": "royal-dutch-centag-mc-battlegroup-commander-3",
-          "name": "Leopard 1A4",
-          "points": 29,
-          "br": 1,
-			"excludes": ["Marder 1A1","Fuchs"],
-          "composition": [
-              {"qty": 1, "name": "Leopard 1A4", "equipmentId": "royal-dutch-centag-leopard-1a4"}  
-            ]
-          }
-	]
-    },
-{
-      "id": "royal-dutch-centag-mc-forward-observation-officer",
-      "name": "Forward Observation Officer",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 13,
-      "br": 2,
-      "morale": "C",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team" },
-        {"qty": 1, "name": "Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep"}
-      ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Artillery Spotter"}
-      ],
-      
-      "optionGroupLimits": [
 
-{ "groupName": "Replace Iltis Jeep with:","options": ["royal-dutch-centag-mc-forward-observation-officer-1","royal-dutch-centag-mc-forward-observation-officer-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-        {
-          "id": "royal-dutch-centag-mc-forward-observation-officer-1",
-          "name": "Fuchs",
-          "points": 4,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Fuchs", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "royal-dutch-centag-Fuchs" }  
-            ]
-		},
-		  {
-          "id": "royal-dutch-centag-mc-forward-observation-officer-1",
-          "name": "M113A1G",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "M113A1G", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "royal-dutch-centag-m113a1g" }  
-            ]
-		}
-          ]
-        },
 {
       "id": "royal-dutch-centag-mc-panzerjaeger-section",
       "name": "Panzerjaeger Section",
@@ -1025,7 +993,7 @@
       "maxQty": 1,
       "points": 48,
       "br": 4,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 2, "name": "Kanonen Jagdpanzer","equipmentId": "royal-dutch-centag-kanonen-jagdpanzer" }
       ],
@@ -1063,7 +1031,7 @@
       "maxQty": 1,
       "points": 30,
       "br": 2,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 2, "name": "Flakpanzer Gepard","equipmentId": "royal-dutch-centag-gepard" }
       ],
@@ -1092,7 +1060,7 @@
       "maxQty": 1,
       "points": 15,
       "br": 1,
-      "morale": "C",
+      "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Pioneerpanzer 1","equipmentId": "royal-dutch-centag-pioneerpanzer-1" }
       ],
@@ -1900,7 +1868,7 @@
     "weapons": [{"rof": "Low", "range": 20},{"weapon": "Milan (3)", "equipmentId": "royal-dutch-centag-milan" }] 
   },
 { 
-    "equipmentId": "royal-dutch-centag-infantry-Weapons-team-redye", 
+    "equipmentId": "royal-dutch-centag-infantry-Weapons-team-dragon", 
     "type": "infantry", 
     "infantryName": "Infantry Weapons Team - Dragon ATGM (3)", 
     "movement": [{"cat": "Infantry", "move": "4\"/4\""}], 
