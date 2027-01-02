@@ -1916,7 +1916,7 @@
     "ammo": [{"AP": "6,6,5,4,3"}, {"HE": "Light, 3,3,3,3,3"}] 
   },
  { 
-    "equipmentId": "bundeswehr-centag-105mml60", 
+    "equipmentId": "bundeswehr-centag-105mml52", 
     "type": "weapon", 
     "weaponName": "105mmL52", 
     "ammo": [{"AP": "7,7,6,5,4"}, {"HE": "Light, 3,3,3,3,3"}] 
