@@ -1003,7 +1003,7 @@
           "points": 4,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "Fuchs", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "bundeswehr-centag-Fuchs" }  
+              {"qty": 1, "name": "Fuchs", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "bundeswehr-centag-fuchs" }  
             ]
 		},
 		  {
