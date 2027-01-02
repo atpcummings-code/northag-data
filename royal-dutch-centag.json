@@ -775,41 +775,27 @@
       "options": [
         {
           "id": "royal-dutch-centag-mc-forward-observation-officer-1",
-          "name": "Fuchs",
-          "points": 4,
+          "name": "YPR-765 PRCO-C",
+          "points": 8,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "YPR-765 PRCO", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "royal-dutch-centag-ypr-765-prco" }  
+              {"qty": 1, "name": "YPR-765 PRCO-C", "mode": "modify", "replaces": "Iltis Jeep","equipmentId": "royal-dutch-centag-ypr-765-prco-c" }  
             ]
 		}
           ]
         },
-
-
-
-
-
-
-
-
-	  
-
-
-
-	  
-
 {
       "id": "royal-dutch-centag-mc-tactical-operations-centre",
       "name": "Tactical Operations Centre",
       "category": "Main Column",
       "minQty": 0,
       "maxQty": 1,
-      "points": 17,
+      "points": 16,
       "br": 3,
       "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team"},
-		  {"qty": 1, "name": "M577","equipmentId": "royal-dutch-centag-m577"}
+		{"qty": 1, "name": "YP-408 PWCO","equipmentId": "royal-dutch-centag-yp-408-pwco"}
       ],
       "specialRules": [
         {"name": "Officer"},
@@ -818,12 +804,26 @@
       "unlocks": ["royal-dutch-centag-mc-ambulance",
 "royal-dutch-centag-mc-supply-truck",
 "royal-dutch-centag-mc-ground-surveillance-radar-team",
-"royal-dutch-centag-mc-electronic-warfare-team",
 "royal-dutch-centag-mc-forward-air-controller"
       ],
-      
-      "options": []
+      "optionGroupLimits": [
+
+{ "groupName": "Replace YP-408 PWCO with:","options": ["royal-dutch-centag-mc-tactical-operations-centre-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "royal-dutch-centag-mc-tactical-operations-centre-1",
+          "name": "YPR-765 PRCO-C",
+          "points": 8,
+          "br": 1,
+          "composition": [
+              {"qty": 1, "name": "YPR-765 PRCO-C", "mode": "modify", "replaces": "YP-408 PWCO","equipmentId": "royal-dutch-centag-ypr-765-prco-c" }  
+            ]
+		}
+          ]
         },
+
 {
       "id": "royal-dutch-centag-mc-forward-air-controller",
       "name": "Forward Air Controller",
@@ -836,72 +836,15 @@
       "morale": "P",
       "unitComposition": [
         {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team"},
-        {"qty": 1, "name": "Iltis Jeep","equipmentId": "royal-dutch-centag-iltis-jeep"}
+        {"qty": 1, "name": "Land Rover","equipmentId": "royal-dutch-centag-land-rover"}
       ],
       "specialRules": [
         {"name": "Officer"},
          {"name": "Air Spotter"}
       ],
-      "optionGroupLimits": [
-
-{ "groupName": "Replace Iltis Jeep with M113A1G:","options": ["royal-dutch-centag-mc-forward-air-controller-1"], "min": 0, "max": 1 }
-
-],
-      "options": [
-        {
-          "id": "royal-dutch-centag-mc-forward-air-controller-1",
-          "name": "M113A1G",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "M113A1G", "mode": "modify", "replaces": "M38 Jeep",  "equipmentId": "royal-dutch-centag-m113a1g" }  
-            ]
-          }
-          ]
+      "options": []
   },
-{
-      "id": "royal-dutch-centag-mc-electronic-warfare-team",
-      "name": "Electronic Warfare Team",
-      "category": "Main Column",
-      "hiddenUntilUnlocked": true,
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 17,
-      "br": 3,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team","equipmentId": "royal-dutch-centag-infantry-command-team"}
-       ],
-      "specialRules": [
-        {"name": "Officer"},
-         {"name": "Electronic Warfare"}
-      ],
-      "optionGroupLimits": [
 
-{ "groupName": "Choose vehicle","options": ["royal-dutch-centag-mc-electronic-warfare-team-1", "royal-dutch-centag-mc-electronic-warfare-team-2"], "min": 0, "max": 1 }
-
-],
-      "options": [
-    {
-          "id": "royal-dutch-centag-mc-electronic-warfare-team-1",
-          "name": "Infantry Command Team rides in Fuchs",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "Fuchs", "mode": "append","equipmentId": "royal-dutch-centag-fuchs" }  
-            ]
-          },
-       {
-          "id": "royal-dutch-centag-mc-electronic-warfare-team-2",
-          "name": "Infantry Command Team rides in M113A1G",
-          "points": 0,
-          "br": 0,
-          "composition": [
-              {"qty": 1, "name": "M113A1G","mode": "append","equipmentId": "royal-dutch-centag-m113a1g" }
-          ]
-            }
-          ]
-},
 {
       "id": "royal-dutch-centag-mc-ground-surveillance-radar-team",
       "name": "Ground Surveillance Radar Team",
@@ -909,18 +852,31 @@
       "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
-      "points": 17,
+      "points": 14,
       "br": 3,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Infantry Command Team with ground surveillance radar ","equipmentId": "royal-dutch-centag-infantry-command-team"},
-        {"qty": 1, "name": "Fuchs RASIT","equipmentId": "royal-dutch-centag-fuchs" }
+          {"qty": 1, "name": "YP-408 PWRDR","equipmentId": "royal-dutch-centag-yp-408-pwrdr" }
        ],
       "specialRules": [
         {"name": "Officer"},{"name": "Ground Radar"}
       ],
-	
-	"options": []
+"optionGroupLimits": [
+
+{ "groupName": "Replace YP-408 PWRDR with:","options": ["royal-dutch-centag-mc-ground-surveillance-radar-team-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "royal-dutch-centag-mc-ground-surveillance-radar-team-1",
+          "name": "YPR-765 PRRDR",
+          "points": 4,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "YPR-765 PRRDR", "mode": "modify", "replaces": "YP-408 PWRDR","equipmentId": "royal-dutch-centag-ypr-765-prrdr" }  
+            ]
+		}
+          ]
 	
 },
 {
@@ -930,16 +886,31 @@
       "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
-      "points": 9,
+      "points": 8,
       "br": 0,
       "morale": "P",
       "unitComposition": [
-        {"qty": 1, "name": "Truck", "equipmentId": "royal-dutch-centag-man-kat-1"}
+        {"qty": 1, "name": "YP-408 PWV Armoured Cago Vehicle", "equipmentId": "royal-dutch-centag-yp-408-pwv"}
        ],
       "specialRules": [
         {"name": "Resupply"}
       ],
-	"options": []
+"optionGroupLimits": [
+
+{ "groupName": "Replace YP-408 PWV with:","options": ["royal-dutch-centag-mc-supply-truck-1"], "min": 0, "max": 1 }
+
+],
+      "options": [
+        {
+          "id": "royal-dutch-centag-mc-supply-truck-1",
+          "name": "YPR-765 PRV",
+          "points": 0,
+          "br": 0,
+          "composition": [
+              {"qty": 1, "name": "YPR-765 PRV", "mode": "modify", "replaces": "YP-408 PWR","equipmentId": "royal-dutch-centag-ypr-765-prv" }  
+            ]
+		}
+          ]
 },
 {
       "id": "royal-dutch-centag-mc-ambulance",
@@ -948,41 +919,95 @@
       "hiddenUntilUnlocked": true,
       "minQty": 0,
       "maxQty": 1,
-      "points": 10,
+      "points": 7,
       "br": 0,
       "morale": "P",
       "unitComposition": [
-		  
+		  {"qty": 1, "name": "YP-408 PWGWT Armoured Ambulance", "equipmentId": "royal-dutch-centag-yp-408-pwgwt"}
        ],
       "specialRules": [
         {"name": "Ambulance"}
       ],
 	"optionGroupLimits": [
 
-{ "groupName": "Choose Ambulance type:","options": ["royal-dutch-centag-mc-ambulance-1","royal-dutch-centag-mc-ambulance-2"], "min": 0, "max": 1 }
+{ "groupName": "Replace YP-408 PWGWT with:","options": ["royal-dutch-centag-mc-ambulance-1"], "min": 0, "max": 1 }
 
 ],
       "options": [
         {
           "id": "royal-dutch-centag-mc-ambulance-1",
-          "name": "M113 Ambulance",
+          "name": "YPR-765 PRGWT Armoured Ambulance",
           "points": 6,
           "br": 1,
           "composition": [
-              {"qty": 1, "name": "M113 Ambulance", "equipmentId": "royal-dutch-centag-m113-ambulance"}  
-            ]
-          },
-		  {
-          "id": "royal-dutch-centag-mc-ambulance-2",
-          "name": "Fuchs Ambulance",
-          "points": 6,
-          "br": 1,
-          "composition": [
-              {"qty": 1, "name": "Fuchs Ambulance", "equipmentId": "royal-dutch-centag-fuchs-ambulance"}  
+              {"qty": 1, "name": "YPR-765 PRGWT Armoured Ambulance", "equipmentId": "royal-dutch-centag-ypr-765-prgwt"}  
             ]
           }
           ]
 },
+{
+      "id": "royal-dutch-centag-mc-air-defence-battery",
+      "name": "Air Defence Battery",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 30,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "PRTL Pruttel SPAAs","equipmentId": "royal-dutch-centag-prtl-pruttel" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+       "options": []
+},
+	  {
+      "id": "royal-dutch-centag-mc-air-defence-gun",
+      "name": "Air Defence Gun",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 2,
+      "points": 5,
+      "br": 1,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 1, "name": "DAF YA-328 Truck","equipmentId": "royal-dutch-centag-daf-ya-328" }
+		{"qty": 1, "name": "M55 Quad AAHMG","equipmentId": "royal-dutch-centag-m55-quad" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+       "options": []
+},
+{
+      "id": "royal-dutch-centag-mc-combat-engineers",
+      "name": "Combat Engineers",
+      "category": "Main Column",
+      "minQty": 0,
+      "maxQty": 1,
+      "points": 24,
+      "br": 2,
+      "morale": "P",
+      "unitComposition": [
+        {"qty": 2, "name": "PRTL Pruttel SPAAs","equipmentId": "royal-dutch-centag-prtl-pruttel" }
+      ],
+      "specialRules": [
+        {"name": "AA"}
+      ],
+       "options": []
+},
+
+
+
+
+	  
+
+
+
+	  
+
+
 
 
 {
@@ -1023,35 +1048,7 @@
     }
 	  ]
 },
-{
-      "id": "royal-dutch-centag-mc-air-defence-battery",
-      "name": "Air Defence Battery",
-      "category": "Main Column",
-      "minQty": 0,
-      "maxQty": 1,
-      "points": 30,
-      "br": 2,
-      "morale": "P",
-      "unitComposition": [
-        {"qty": 2, "name": "Flakpanzer Gepard","equipmentId": "royal-dutch-centag-gepard" }
-      ],
-      "specialRules": [
-        {"name": "AA"}
-      ],
-      "optionGroupLimits": [
-{ "groupName": "May replace both with:","options": ["royal-dutch-centag-mc-air-defence-battery-1"], "min": 0, "max": 1 }
 
-],
-      "options": [
-		  {
-          "id": "royal-dutch-centag-mc-air-defence-battery-1",
-          "name": "Marder Roland",
-          "points": 4,
-          "br": 0,
-         "composition": [{"qty": 2, "name": "Marder Roland","equipmentId": "royal-dutch-centag-marder-roland","mode": "replace" }]
-          }
-	  ]
-},
 {
       "id": "royal-dutch-centag-mc-combat-engineering-vehicle",
       "name": "M728 CEV",
